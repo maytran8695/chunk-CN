@@ -6,57 +6,57 @@
       "id": 1,
       "ka": "everyday-practical",
       "kaName": "Everyday Practical",
-      "question": "You've hit it off with someone new and want to invite them to hang out. Which chunk fits best?",
+      "question": "Something has come up and you need to change the time you'd already agreed on with a friend. Which chunk fits best?",
       "options": {
-        "A": "临时有点事，得推迟一下。 (Línshí yǒudiǎn shì, děi tuīchí yíxià.)",
-        "B": "到时候我加你。 (Dào shíhou wǒ jiā nǐ.)",
-        "C": "你周末有空吗？ (Nǐ zhōumò yǒu kòng ma?)",
-        "D": "我到了给你发消息。 (Wǒ dàole gěi nǐ fā xiāoxi.)"
+        "A": "就约在地铁站门口吧。 (Jiù yuē zài dìtiězhàn ménkǒu ba.)",
+        "B": "周末一起去爬山吧。 (Zhōumò yìqǐ qù páshān ba.)",
+        "C": "那天我可能没空，换个时间行吗？ (Nà tiān wǒ kěnéng méi kòng, huàn ge shíjiān xíng ma?)",
+        "D": "到时候别忘了。 (Dào shíhou bié wàng le.)"
       },
       "correct": "C",
-      "explanation": "✗ 临时有点事，得推迟一下。 (Línshí yǒudiǎn shì, děi tuīchí yíxià.) — \"Something's come up, I need to push it back a bit\". This belongs to Rescheduling Plans — used to apologize for and propose changing a previously agreed time, or to push a plan back, not this context.\nSimilar chunks:\n- 不好意思，我可能要改一下时间。 (Bù hǎoyìsi, wǒ kěnéng yào gǎi yíxià shíjiān.)\n- 我们能不能改到明天？ (Wǒmen néng bu néng gǎi dào míngtiān?)\n- 那我们改天吧。 (Nà wǒmen gǎitiān ba.)\n\n✗ 到时候我加你。 (Dào shíhou wǒ jiā nǐ.) — \"I'll add you when the time comes\". This belongs to Exchanging Contact Info — used to ask for or offer a WeChat contact so two people can stay in touch after meeting, not this context.\nSimilar chunks:\n- 有事微信联系我。 (Yǒu shì Wēixìn liánxì wǒ.)\n- 加个微信吧。 (Jiā ge Wēixìn ba.)\n- 可以扫一下你的微信吗？ (Kěyǐ sǎo yíxià nǐ de Wēixìn ma?)\n\n✓ Correct — 你周末有空吗？ (Nǐ zhōumò yǒu kòng ma?) — \"Are you free this weekend?\". This is a chunk for Inviting Someone Out: used to invite someone to spend time together, whether for a meal, a movie, drinks, or a general get-together.\nSimilar chunks:\n- 有空的话一起出来喝一杯。 (Yǒu kòng dehuà yìqǐ chūlái hē yì bēi.)\n- 一起去吃饭怎么样？ (Yìqǐ qù chīfàn zěnmeyàng?)\n- 找个时间聚一下吧。 (Zhǎo ge shíjiān jù yíxià ba.)\n\n✗ 我到了给你发消息。 (Wǒ dàole gěi nǐ fā xiāoxi.) — \"I'll text you when I arrive\". This belongs to Confirming Plans — used to finalize a plan, remind the other person not to forget it, or confirm arrival on the day, not this context.\nSimilar chunks:\n- 明天见，不见不散。 (Míngtiān jiàn, bú jiàn bú sàn.)\n- 到时候别忘了。 (Dào shíhou bié wàng le.)\n- 那就这么说定了。 (Nà jiù zhème shuōdìng le.)"
+      "explanation": "✗ 就约在地铁站门口吧。 (Jiù yuē zài dìtiězhàn ménkǒu ba.) — \"Let's just meet outside the subway station\". This belongs to Proposing a Time and Place — used to negotiate the specific time and location of a meet-up, or to leave the choice up to the other person, not this context.\nSimilar chunks:\n- 你几点方便？ (Nǐ jǐ diǎn fāngbiàn?)\n- 你定地方吧，我都可以。 (Nǐ dìng dìfang ba, wǒ dōu kěyǐ.)\n- 下午三点怎么样？ (Xiàwǔ sān diǎn zěnmeyàng?)\n\n✗ 周末一起去爬山吧。 (Zhōumò yìqǐ qù páshān ba.) — \"Let's go hiking together this weekend\". This belongs to Inviting Someone Out — used to invite someone to spend time together, whether for a meal, a movie, drinks, or a general get-together, not this context.\nSimilar chunks:\n- 有空的话一起出来喝一杯。 (Yǒu kòng dehuà yìqǐ chūlái hē yì bēi.)\n- 要不要一起去逛街？ (Yào bu yào yìqǐ qù guàngjiē?)\n- 要不要一起去看电影？ (Yào bu yào yìqǐ qù kàn diànyǐng?)\n\n✓ Correct — 那天我可能没空，换个时间行吗？ (Nà tiān wǒ kěnéng méi kòng, huàn ge shíjiān xíng ma?) — \"I might not be free that day, can we change the time?\". This is a chunk for Rescheduling Plans: used to apologize for and propose changing a previously agreed time, or to push a plan back.\nSimilar chunks:\n- 能不能提前一点？ (Néng bu néng tíqián yìdiǎn?)\n- 不好意思，我可能要改一下时间。 (Bù hǎoyìsi, wǒ kěnéng yào gǎi yíxià shíjiān.)\n- 我们能不能改到明天？ (Wǒmen néng bu néng gǎi dào míngtiān?)\n\n✗ 到时候别忘了。 (Dào shíhou bié wàng le.) — \"Don't forget when the time comes\". This belongs to Confirming Plans — used to finalize a plan, remind the other person not to forget it, or confirm arrival on the day, not this context.\nSimilar chunks:\n- 明天见，不见不散。 (Míngtiān jiàn, bú jiàn bú sàn.)\n- 到时候我们老地方见。 (Dào shíhou wǒmen lǎo dìfang jiàn.)\n- 那就这么说定了。 (Nà jiù zhème shuōdìng le.)"
     },
     {
       "id": 2,
       "ka": "everyday-practical",
       "kaName": "Everyday Practical",
-      "question": "You've hit it off with someone new and want to invite them to hang out. Which chunk fits best?",
+      "question": "Something has come up and you need to change the time you'd already agreed on with a friend. Which chunk fits best?",
       "options": {
-        "A": "可以扫一下你的微信吗？ (Kěyǐ sǎo yíxià nǐ de Wēixìn ma?)",
-        "B": "明天见，不见不散。 (Míngtiān jiàn, bú jiàn bú sàn.)",
-        "C": "我们能不能改到明天？ (Wǒmen néng bu néng gǎi dào míngtiān?)",
-        "D": "一起去吃饭怎么样？ (Yìqǐ qù chīfàn zěnmeyàng?)"
+        "A": "我们互相关注一下吧。 (Wǒmen hùxiāng guānzhù yíxià ba.)",
+        "B": "下次再约。 (Xiàcì zài yuē.)",
+        "C": "不好意思，我可能要改一下时间。 (Bù hǎoyìsi, wǒ kěnéng yào gǎi yíxià shíjiān.)",
+        "D": "周末一起去爬山吧。 (Zhōumò yìqǐ qù páshān ba.)"
       },
-      "correct": "D",
-      "explanation": "✗ 可以扫一下你的微信吗？ (Kěyǐ sǎo yíxià nǐ de Wēixìn ma?) — \"Can I scan your WeChat?\". This belongs to Exchanging Contact Info — used to ask for or offer a WeChat contact so two people can stay in touch after meeting, not this context.\nSimilar chunks:\n- 加个微信吧。 (Jiā ge Wēixìn ba.)\n- 我的微信号是… (Wǒ de Wēixìnhào shì…)\n- 有事微信联系我。 (Yǒu shì Wēixìn liánxì wǒ.)\n\n✗ 明天见，不见不散。 (Míngtiān jiàn, bú jiàn bú sàn.) — \"See you tomorrow, and we're not leaving till we find each other\". This belongs to Confirming Plans — used to finalize a plan, remind the other person not to forget it, or confirm arrival on the day, not this context.\nSimilar chunks:\n- 我到了给你发消息。 (Wǒ dàole gěi nǐ fā xiāoxi.)\n- 到时候别忘了。 (Dào shíhou bié wàng le.)\n- 那就这么说定了。 (Nà jiù zhème shuōdìng le.)\n\n✗ 我们能不能改到明天？ (Wǒmen néng bu néng gǎi dào míngtiān?) — \"Could we move it to tomorrow?\". This belongs to Rescheduling Plans — used to apologize for and propose changing a previously agreed time, or to push a plan back, not this context.\nSimilar chunks:\n- 那我们改天吧。 (Nà wǒmen gǎitiān ba.)\n- 不好意思，我可能要改一下时间。 (Bù hǎoyìsi, wǒ kěnéng yào gǎi yíxià shíjiān.)\n- 临时有点事，得推迟一下。 (Línshí yǒudiǎn shì, děi tuīchí yíxià.)\n\n✓ Correct — 一起去吃饭怎么样？ (Yìqǐ qù chīfàn zěnmeyàng?) — \"How about we grab a meal together?\". This is a chunk for Inviting Someone Out: used to invite someone to spend time together, whether for a meal, a movie, drinks, or a general get-together.\nSimilar chunks:\n- 要不要一起去看电影？ (Yào bu yào yìqǐ qù kàn diànyǐng?)\n- 你周末有空吗？ (Nǐ zhōumò yǒu kòng ma?)\n- 找个时间聚一下吧。 (Zhǎo ge shíjiān jù yíxià ba.)"
+      "correct": "C",
+      "explanation": "✗ 我们互相关注一下吧。 (Wǒmen hùxiāng guānzhù yíxià ba.) — \"Let's follow each other\". This belongs to Exchanging Contact Info — used to ask for or offer a WeChat contact so two people can stay in touch after meeting, not this context.\nSimilar chunks:\n- 到时候我加你。 (Dào shíhou wǒ jiā nǐ.)\n- 你的手机号是多少？ (Nǐ de shǒujīhào shì duōshao?)\n- 可以扫一下你的微信吗？ (Kěyǐ sǎo yíxià nǐ de Wēixìn ma?)\n\n✗ 下次再约。 (Xiàcì zài yuē.) — \"Let's do this again sometime\". This belongs to Wrapping Up and Planning a Next Time — used at the end of a hangout to say it was fun, propose meeting again, and say goodbye, not this context.\nSimilar chunks:\n- 我们保持联系。 (Wǒmen bǎochí liánxì.)\n- 下次找机会再一起出来。 (Xiàcì zhǎo jīhuì zài yìqǐ chūlái.)\n- 那我先走了，回头聊。 (Nà wǒ xiān zǒu le, huítóu liáo.)\n\n✓ Correct — 不好意思，我可能要改一下时间。 (Bù hǎoyìsi, wǒ kěnéng yào gǎi yíxià shíjiān.) — \"Sorry, I might need to change the time\". This is a chunk for Rescheduling Plans: used to apologize for and propose changing a previously agreed time, or to push a plan back.\nSimilar chunks:\n- 那我们改天吧。 (Nà wǒmen gǎitiān ba.)\n- 能不能提前一点？ (Néng bu néng tíqián yìdiǎn?)\n- 那天我可能没空，换个时间行吗？ (Nà tiān wǒ kěnéng méi kòng, huàn ge shíjiān xíng ma?)\n\n✗ 周末一起去爬山吧。 (Zhōumò yìqǐ qù páshān ba.) — \"Let's go hiking together this weekend\". This belongs to Inviting Someone Out — used to invite someone to spend time together, whether for a meal, a movie, drinks, or a general get-together, not this context.\nSimilar chunks:\n- 有空的话一起出来喝一杯。 (Yǒu kòng dehuà yìqǐ chūlái hē yì bēi.)\n- 一起去吃饭怎么样？ (Yìqǐ qù chīfàn zěnmeyàng?)\n- 要不要一起去逛街？ (Yào bu yào yìqǐ qù guàngjiē?)"
     },
     {
       "id": 3,
       "ka": "everyday-practical",
       "kaName": "Everyday Practical",
-      "question": "You've agreed to meet up and now need to work out exactly when and where. Which chunk fits best?",
+      "question": "Something has come up and you need to change the time you'd already agreed on with a friend. Which chunk fits best?",
       "options": {
-        "A": "你定地方吧，我都可以。 (Nǐ dìng dìfang ba, wǒ dōu kěyǐ.)",
-        "B": "一起去吃饭怎么样？ (Yìqǐ qù chīfàn zěnmeyàng?)",
-        "C": "到时候我加你。 (Dào shíhou wǒ jiā nǐ.)",
-        "D": "找个时间聚一下吧。 (Zhǎo ge shíjiān jù yíxià ba.)"
+        "A": "我们能不能改到明天？ (Wǒmen néng bu néng gǎi dào míngtiān?)",
+        "B": "我到了给你发消息。 (Wǒ dàole gěi nǐ fā xiāoxi.)",
+        "C": "我们约在那家咖啡厅怎么样？ (Wǒmen yuē zài nà jiā kāfēitīng zěnmeyàng?)",
+        "D": "下次找机会再一起出来。 (Xiàcì zhǎo jīhuì zài yìqǐ chūlái.)"
       },
       "correct": "A",
-      "explanation": "✓ Correct — 你定地方吧，我都可以。 (Nǐ dìng dìfang ba, wǒ dōu kěyǐ.) — \"You pick the place, anywhere works for me\". This is a chunk for Proposing a Time and Place: used to negotiate the specific time and location of a meet-up, or to leave the choice up to the other person.\nSimilar chunks:\n- 那我们约几点？ (Nà wǒmen yuē jǐ diǎn?)\n- 下午三点怎么样？ (Xiàwǔ sān diǎn zěnmeyàng?)\n- 就约在地铁站门口吧。 (Jiù yuē zài dìtiězhàn ménkǒu ba.)\n\n✗ 一起去吃饭怎么样？ (Yìqǐ qù chīfàn zěnmeyàng?) — \"How about we grab a meal together?\". This belongs to Inviting Someone Out — used to invite someone to spend time together, whether for a meal, a movie, drinks, or a general get-together, not this context.\nSimilar chunks:\n- 你周末有空吗？ (Nǐ zhōumò yǒu kòng ma?)\n- 要不要一起去看电影？ (Yào bu yào yìqǐ qù kàn diànyǐng?)\n- 有空的话一起出来喝一杯。 (Yǒu kòng dehuà yìqǐ chūlái hē yì bēi.)\n\n✗ 到时候我加你。 (Dào shíhou wǒ jiā nǐ.) — \"I'll add you when the time comes\". This belongs to Exchanging Contact Info — used to ask for or offer a WeChat contact so two people can stay in touch after meeting, not this context.\nSimilar chunks:\n- 我的微信号是… (Wǒ de Wēixìnhào shì…)\n- 加个微信吧。 (Jiā ge Wēixìn ba.)\n- 有事微信联系我。 (Yǒu shì Wēixìn liánxì wǒ.)\n\n✗ 找个时间聚一下吧。 (Zhǎo ge shíjiān jù yíxià ba.) — \"Let's find a time to get together\". This belongs to Inviting Someone Out — used to invite someone to spend time together, whether for a meal, a movie, drinks, or a general get-together, not this context.\nSimilar chunks:\n- 你周末有空吗？ (Nǐ zhōumò yǒu kòng ma?)\n- 有空的话一起出来喝一杯。 (Yǒu kòng dehuà yìqǐ chūlái hē yì bēi.)\n- 要不要一起去看电影？ (Yào bu yào yìqǐ qù kàn diànyǐng?)"
+      "explanation": "✓ Correct — 我们能不能改到明天？ (Wǒmen néng bu néng gǎi dào míngtiān?) — \"Could we move it to tomorrow?\". This is a chunk for Rescheduling Plans: used to apologize for and propose changing a previously agreed time, or to push a plan back.\nSimilar chunks:\n- 那我们改天吧。 (Nà wǒmen gǎitiān ba.)\n- 临时有点事，得推迟一下。 (Línshí yǒudiǎn shì, děi tuīchí yíxià.)\n- 能不能提前一点？ (Néng bu néng tíqián yìdiǎn?)\n\n✗ 我到了给你发消息。 (Wǒ dàole gěi nǐ fā xiāoxi.) — \"I'll text you when I arrive\". This belongs to Confirming Plans — used to finalize a plan, remind the other person not to forget it, or confirm arrival on the day, not this context.\nSimilar chunks:\n- 到时候我们老地方见。 (Dào shíhou wǒmen lǎo dìfang jiàn.)\n- 那就这么说定了。 (Nà jiù zhème shuōdìng le.)\n- 就这么说定了，别爽约啊。 (Jiù zhème shuōdìng le, bié shuǎngyuē a.)\n\n✗ 我们约在那家咖啡厅怎么样？ (Wǒmen yuē zài nà jiā kāfēitīng zěnmeyàng?) — \"How about we meet at that café?\". This belongs to Proposing a Time and Place — used to negotiate the specific time and location of a meet-up, or to leave the choice up to the other person, not this context.\nSimilar chunks:\n- 那我们约几点？ (Nà wǒmen yuē jǐ diǎn?)\n- 你几点方便？ (Nǐ jǐ diǎn fāngbiàn?)\n- 下午三点怎么样？ (Xiàwǔ sān diǎn zěnmeyàng?)\n\n✗ 下次找机会再一起出来。 (Xiàcì zhǎo jīhuì zài yìqǐ chūlái.) — \"Let's find a chance to hang out again next time\". This belongs to Wrapping Up and Planning a Next Time — used at the end of a hangout to say it was fun, propose meeting again, and say goodbye, not this context.\nSimilar chunks:\n- 谢谢你今天陪我。 (Xièxie nǐ jīntiān péi wǒ.)\n- 我们保持联系。 (Wǒmen bǎochí liánxì.)\n- 今天玩得很开心。 (Jīntiān wánr de hěn kāixīn.)"
     },
     {
       "id": 4,
       "ka": "everyday-practical",
       "kaName": "Everyday Practical",
-      "question": "You've agreed to meet up and now need to work out exactly when and where. Which chunk fits best?",
+      "question": "You've just made a new friend and want to swap contact details so you can stay in touch. Which chunk fits best?",
       "options": {
-        "A": "明天见，不见不散。 (Míngtiān jiàn, bú jiàn bú sàn.)",
-        "B": "到时候我加你。 (Dào shíhou wǒ jiā nǐ.)",
-        "C": "下次再约。 (Xiàcì zài yuē.)",
-        "D": "下午三点怎么样？ (Xiàwǔ sān diǎn zěnmeyàng?)"
+        "A": "那我们改天吧。 (Nà wǒmen gǎitiān ba.)",
+        "B": "周末一起去爬山吧。 (Zhōumò yìqǐ qù páshān ba.)",
+        "C": "明天见，不见不散。 (Míngtiān jiàn, bú jiàn bú sàn.)",
+        "D": "可以扫一下你的微信吗？ (Kěyǐ sǎo yíxià nǐ de Wēixìn ma?)"
       },
       "correct": "D",
-      "explanation": "✗ 明天见，不见不散。 (Míngtiān jiàn, bú jiàn bú sàn.) — \"See you tomorrow, and we're not leaving till we find each other\". This belongs to Confirming Plans — used to finalize a plan, remind the other person not to forget it, or confirm arrival on the day, not this context.\nSimilar chunks:\n- 那就这么说定了。 (Nà jiù zhème shuōdìng le.)\n- 到时候别忘了。 (Dào shíhou bié wàng le.)\n- 我到了给你发消息。 (Wǒ dàole gěi nǐ fā xiāoxi.)\n\n✗ 到时候我加你。 (Dào shíhou wǒ jiā nǐ.) — \"I'll add you when the time comes\". This belongs to Exchanging Contact Info — used to ask for or offer a WeChat contact so two people can stay in touch after meeting, not this context.\nSimilar chunks:\n- 有事微信联系我。 (Yǒu shì Wēixìn liánxì wǒ.)\n- 可以扫一下你的微信吗？ (Kěyǐ sǎo yíxià nǐ de Wēixìn ma?)\n- 加个微信吧。 (Jiā ge Wēixìn ba.)\n\n✗ 下次再约。 (Xiàcì zài yuē.) — \"Let's do this again sometime\". This belongs to Wrapping Up and Planning a Next Time — used at the end of a hangout to say it was fun, propose meeting again, and say goodbye, not this context.\nSimilar chunks:\n- 那我先走了，回头聊。 (Nà wǒ xiān zǒu le, huítóu liáo.)\n- 我们保持联系。 (Wǒmen bǎochí liánxì.)\n- 今天玩得很开心。 (Jīntiān wánr de hěn kāixīn.)\n\n✓ Correct — 下午三点怎么样？ (Xiàwǔ sān diǎn zěnmeyàng?) — \"How about 3pm?\". This is a chunk for Proposing a Time and Place: used to negotiate the specific time and location of a meet-up, or to leave the choice up to the other person.\nSimilar chunks:\n- 你定地方吧，我都可以。 (Nǐ dìng dìfang ba, wǒ dōu kěyǐ.)\n- 在哪儿见面比较方便？ (Zài nǎr jiànmiàn bǐjiào fāngbiàn?)\n- 就约在地铁站门口吧。 (Jiù yuē zài dìtiězhàn ménkǒu ba.)"
+      "explanation": "✗ 那我们改天吧。 (Nà wǒmen gǎitiān ba.) — \"Let's do it another day then\". This belongs to Rescheduling Plans — used to apologize for and propose changing a previously agreed time, or to push a plan back, not this context.\nSimilar chunks:\n- 那天我可能没空，换个时间行吗？ (Nà tiān wǒ kěnéng méi kòng, huàn ge shíjiān xíng ma?)\n- 临时有点事，得推迟一下。 (Línshí yǒudiǎn shì, děi tuīchí yíxià.)\n- 不好意思，我可能要改一下时间。 (Bù hǎoyìsi, wǒ kěnéng yào gǎi yíxià shíjiān.)\n\n✗ 周末一起去爬山吧。 (Zhōumò yìqǐ qù páshān ba.) — \"Let's go hiking together this weekend\". This belongs to Inviting Someone Out — used to invite someone to spend time together, whether for a meal, a movie, drinks, or a general get-together, not this context.\nSimilar chunks:\n- 一起去吃饭怎么样？ (Yìqǐ qù chīfàn zěnmeyàng?)\n- 要不要一起去逛街？ (Yào bu yào yìqǐ qù guàngjiē?)\n- 你周末有空吗？ (Nǐ zhōumò yǒu kòng ma?)\n\n✗ 明天见，不见不散。 (Míngtiān jiàn, bú jiàn bú sàn.) — \"See you tomorrow, and we're not leaving till we find each other\". This belongs to Confirming Plans — used to finalize a plan, remind the other person not to forget it, or confirm arrival on the day, not this context.\nSimilar chunks:\n- 我到了给你发消息。 (Wǒ dàole gěi nǐ fā xiāoxi.)\n- 那就这么说定了。 (Nà jiù zhème shuōdìng le.)\n- 到时候我们老地方见。 (Dào shíhou wǒmen lǎo dìfang jiàn.)\n\n✓ Correct — 可以扫一下你的微信吗？ (Kěyǐ sǎo yíxià nǐ de Wēixìn ma?) — \"Can I scan your WeChat?\". This is a chunk for Exchanging Contact Info: used to ask for or offer a WeChat contact so two people can stay in touch after meeting.\nSimilar chunks:\n- 到时候我加你。 (Dào shíhou wǒ jiā nǐ.)\n- 我们互相关注一下吧。 (Wǒmen hùxiāng guānzhù yíxià ba.)\n- 你的手机号是多少？ (Nǐ de shǒujīhào shì duōshao?)"
     },
     {
       "id": 5,
@@ -64,111 +64,181 @@
       "kaName": "Everyday Practical",
       "question": "You've just made a new friend and want to swap contact details so you can stay in touch. Which chunk fits best?",
       "options": {
-        "A": "我们能不能改到明天？ (Wǒmen néng bu néng gǎi dào míngtiān?)",
-        "B": "到时候我加你。 (Dào shíhou wǒ jiā nǐ.)",
-        "C": "我们保持联系。 (Wǒmen bǎochí liánxì.)",
-        "D": "一起去吃饭怎么样？ (Yìqǐ qù chīfàn zěnmeyàng?)"
+        "A": "到时候别忘了。 (Dào shíhou bié wàng le.)",
+        "B": "明天见，不见不散。 (Míngtiān jiàn, bú jiàn bú sàn.)",
+        "C": "到时候我加你。 (Dào shíhou wǒ jiā nǐ.)",
+        "D": "下午三点怎么样？ (Xiàwǔ sān diǎn zěnmeyàng?)"
       },
-      "correct": "B",
-      "explanation": "✗ 我们能不能改到明天？ (Wǒmen néng bu néng gǎi dào míngtiān?) — \"Could we move it to tomorrow?\". This belongs to Rescheduling Plans — used to apologize for and propose changing a previously agreed time, or to push a plan back, not this context.\nSimilar chunks:\n- 那我们改天吧。 (Nà wǒmen gǎitiān ba.)\n- 临时有点事，得推迟一下。 (Línshí yǒudiǎn shì, děi tuīchí yíxià.)\n- 不好意思，我可能要改一下时间。 (Bù hǎoyìsi, wǒ kěnéng yào gǎi yíxià shíjiān.)\n\n✓ Correct — 到时候我加你。 (Dào shíhou wǒ jiā nǐ.) — \"I'll add you when the time comes\". This is a chunk for Exchanging Contact Info: used to ask for or offer a WeChat contact so two people can stay in touch after meeting.\nSimilar chunks:\n- 可以扫一下你的微信吗？ (Kěyǐ sǎo yíxià nǐ de Wēixìn ma?)\n- 有事微信联系我。 (Yǒu shì Wēixìn liánxì wǒ.)\n- 我的微信号是… (Wǒ de Wēixìnhào shì…)\n\n✗ 我们保持联系。 (Wǒmen bǎochí liánxì.) — \"Let's keep in touch\". This belongs to Wrapping Up and Planning a Next Time — used at the end of a hangout to say it was fun, propose meeting again, and say goodbye, not this context.\nSimilar chunks:\n- 今天玩得很开心。 (Jīntiān wánr de hěn kāixīn.)\n- 路上小心，到家发个消息。 (Lùshang xiǎoxīn, dào jiā fā ge xiāoxi.)\n- 那我先走了，回头聊。 (Nà wǒ xiān zǒu le, huítóu liáo.)\n\n✗ 一起去吃饭怎么样？ (Yìqǐ qù chīfàn zěnmeyàng?) — \"How about we grab a meal together?\". This belongs to Inviting Someone Out — used to invite someone to spend time together, whether for a meal, a movie, drinks, or a general get-together, not this context.\nSimilar chunks:\n- 你周末有空吗？ (Nǐ zhōumò yǒu kòng ma?)\n- 有空的话一起出来喝一杯。 (Yǒu kòng dehuà yìqǐ chūlái hē yì bēi.)\n- 找个时间聚一下吧。 (Zhǎo ge shíjiān jù yíxià ba.)"
+      "correct": "C",
+      "explanation": "✗ 到时候别忘了。 (Dào shíhou bié wàng le.) — \"Don't forget when the time comes\". This belongs to Confirming Plans — used to finalize a plan, remind the other person not to forget it, or confirm arrival on the day, not this context.\nSimilar chunks:\n- 到时候我们老地方见。 (Dào shíhou wǒmen lǎo dìfang jiàn.)\n- 那就这么说定了。 (Nà jiù zhème shuōdìng le.)\n- 明天见，不见不散。 (Míngtiān jiàn, bú jiàn bú sàn.)\n\n✗ 明天见，不见不散。 (Míngtiān jiàn, bú jiàn bú sàn.) — \"See you tomorrow, and we're not leaving till we find each other\". This belongs to Confirming Plans — used to finalize a plan, remind the other person not to forget it, or confirm arrival on the day, not this context.\nSimilar chunks:\n- 那就这么说定了。 (Nà jiù zhème shuōdìng le.)\n- 我到了给你发消息。 (Wǒ dàole gěi nǐ fā xiāoxi.)\n- 到时候别忘了。 (Dào shíhou bié wàng le.)\n\n✓ Correct — 到时候我加你。 (Dào shíhou wǒ jiā nǐ.) — \"I'll add you when the time comes\". This is a chunk for Exchanging Contact Info: used to ask for or offer a WeChat contact so two people can stay in touch after meeting.\nSimilar chunks:\n- 你的手机号是多少？ (Nǐ de shǒujīhào shì duōshao?)\n- 可以扫一下你的微信吗？ (Kěyǐ sǎo yíxià nǐ de Wēixìn ma?)\n- 我们互相关注一下吧。 (Wǒmen hùxiāng guānzhù yíxià ba.)\n\n✗ 下午三点怎么样？ (Xiàwǔ sān diǎn zěnmeyàng?) — \"How about 3pm?\". This belongs to Proposing a Time and Place — used to negotiate the specific time and location of a meet-up, or to leave the choice up to the other person, not this context.\nSimilar chunks:\n- 你几点方便？ (Nǐ jǐ diǎn fāngbiàn?)\n- 就约在地铁站门口吧。 (Jiù yuē zài dìtiězhàn ménkǒu ba.)\n- 那我们约几点？ (Nà wǒmen yuē jǐ diǎn?)"
     },
     {
       "id": 6,
       "ka": "everyday-practical",
       "kaName": "Everyday Practical",
-      "question": "You've just made a new friend and want to swap contact details so you can stay in touch. Which chunk fits best?",
+      "question": "You've hit it off with someone new and want to invite them to hang out. Which chunk fits best?",
       "options": {
-        "A": "要不要一起去看电影？ (Yào bu yào yìqǐ qù kàn diànyǐng?)",
-        "B": "就约在地铁站门口吧。 (Jiù yuē zài dìtiězhàn ménkǒu ba.)",
-        "C": "可以扫一下你的微信吗？ (Kěyǐ sǎo yíxià nǐ de Wēixìn ma?)",
-        "D": "那就这么说定了。 (Nà jiù zhème shuōdìng le.)"
+        "A": "那我们改天吧。 (Nà wǒmen gǎitiān ba.)",
+        "B": "周末一起去爬山吧。 (Zhōumò yìqǐ qù páshān ba.)",
+        "C": "我们约在那家咖啡厅怎么样？ (Wǒmen yuē zài nà jiā kāfēitīng zěnmeyàng?)",
+        "D": "我们保持联系。 (Wǒmen bǎochí liánxì.)"
       },
-      "correct": "C",
-      "explanation": "✗ 要不要一起去看电影？ (Yào bu yào yìqǐ qù kàn diànyǐng?) — \"Want to catch a movie together?\". This belongs to Inviting Someone Out — used to invite someone to spend time together, whether for a meal, a movie, drinks, or a general get-together, not this context.\nSimilar chunks:\n- 一起去吃饭怎么样？ (Yìqǐ qù chīfàn zěnmeyàng?)\n- 找个时间聚一下吧。 (Zhǎo ge shíjiān jù yíxià ba.)\n- 你周末有空吗？ (Nǐ zhōumò yǒu kòng ma?)\n\n✗ 就约在地铁站门口吧。 (Jiù yuē zài dìtiězhàn ménkǒu ba.) — \"Let's just meet outside the subway station\". This belongs to Proposing a Time and Place — used to negotiate the specific time and location of a meet-up, or to leave the choice up to the other person, not this context.\nSimilar chunks:\n- 那我们约几点？ (Nà wǒmen yuē jǐ diǎn?)\n- 在哪儿见面比较方便？ (Zài nǎr jiànmiàn bǐjiào fāngbiàn?)\n- 你定地方吧，我都可以。 (Nǐ dìng dìfang ba, wǒ dōu kěyǐ.)\n\n✓ Correct — 可以扫一下你的微信吗？ (Kěyǐ sǎo yíxià nǐ de Wēixìn ma?) — \"Can I scan your WeChat?\". This is a chunk for Exchanging Contact Info: used to ask for or offer a WeChat contact so two people can stay in touch after meeting.\nSimilar chunks:\n- 到时候我加你。 (Dào shíhou wǒ jiā nǐ.)\n- 加个微信吧。 (Jiā ge Wēixìn ba.)\n- 有事微信联系我。 (Yǒu shì Wēixìn liánxì wǒ.)\n\n✗ 那就这么说定了。 (Nà jiù zhème shuōdìng le.) — \"Alright, it's settled then\". This belongs to Confirming Plans — used to finalize a plan, remind the other person not to forget it, or confirm arrival on the day, not this context.\nSimilar chunks:\n- 到时候别忘了。 (Dào shíhou bié wàng le.)\n- 我到了给你发消息。 (Wǒ dàole gěi nǐ fā xiāoxi.)\n- 明天见，不见不散。 (Míngtiān jiàn, bú jiàn bú sàn.)"
+      "correct": "B",
+      "explanation": "✗ 那我们改天吧。 (Nà wǒmen gǎitiān ba.) — \"Let's do it another day then\". This belongs to Rescheduling Plans — used to apologize for and propose changing a previously agreed time, or to push a plan back, not this context.\nSimilar chunks:\n- 不好意思，我可能要改一下时间。 (Bù hǎoyìsi, wǒ kěnéng yào gǎi yíxià shíjiān.)\n- 那天我可能没空，换个时间行吗？ (Nà tiān wǒ kěnéng méi kòng, huàn ge shíjiān xíng ma?)\n- 临时有点事，得推迟一下。 (Línshí yǒudiǎn shì, děi tuīchí yíxià.)\n\n✓ Correct — 周末一起去爬山吧。 (Zhōumò yìqǐ qù páshān ba.) — \"Let's go hiking together this weekend\". This is a chunk for Inviting Someone Out: used to invite someone to spend time together, whether for a meal, a movie, drinks, or a general get-together.\nSimilar chunks:\n- 你周末有空吗？ (Nǐ zhōumò yǒu kòng ma?)\n- 有空的话一起出来喝一杯。 (Yǒu kòng dehuà yìqǐ chūlái hē yì bēi.)\n- 一起去吃饭怎么样？ (Yìqǐ qù chīfàn zěnmeyàng?)\n\n✗ 我们约在那家咖啡厅怎么样？ (Wǒmen yuē zài nà jiā kāfēitīng zěnmeyàng?) — \"How about we meet at that café?\". This belongs to Proposing a Time and Place — used to negotiate the specific time and location of a meet-up, or to leave the choice up to the other person, not this context.\nSimilar chunks:\n- 就约在地铁站门口吧。 (Jiù yuē zài dìtiězhàn ménkǒu ba.)\n- 你定地方吧，我都可以。 (Nǐ dìng dìfang ba, wǒ dōu kěyǐ.)\n- 那我们约几点？ (Nà wǒmen yuē jǐ diǎn?)\n\n✗ 我们保持联系。 (Wǒmen bǎochí liánxì.) — \"Let's keep in touch\". This belongs to Wrapping Up and Planning a Next Time — used at the end of a hangout to say it was fun, propose meeting again, and say goodbye, not this context.\nSimilar chunks:\n- 下次找机会再一起出来。 (Xiàcì zhǎo jīhuì zài yìqǐ chūlái.)\n- 今天玩得很开心。 (Jīntiān wánr de hěn kāixīn.)\n- 那我先走了，回头聊。 (Nà wǒ xiān zǒu le, huítóu liáo.)"
     },
     {
       "id": 7,
       "ka": "everyday-practical",
       "kaName": "Everyday Practical",
-      "question": "You've settled on the details of a meet-up and want to lock it in before you go your separate ways. Which chunk fits best?",
+      "question": "You've hit it off with someone new and want to invite them to hang out. Which chunk fits best?",
       "options": {
-        "A": "到时候我加你。 (Dào shíhou wǒ jiā nǐ.)",
-        "B": "今天玩得很开心。 (Jīntiān wánr de hěn kāixīn.)",
-        "C": "到时候别忘了。 (Dào shíhou bié wàng le.)",
-        "D": "找个时间聚一下吧。 (Zhǎo ge shíjiān jù yíxià ba.)"
+        "A": "那我先走了，回头聊。 (Nà wǒ xiān zǒu le, huítóu liáo.)",
+        "B": "就这么说定了，别爽约啊。 (Jiù zhème shuōdìng le, bié shuǎngyuē a.)",
+        "C": "你周末有空吗？ (Nǐ zhōumò yǒu kòng ma?)",
+        "D": "你的手机号是多少？ (Nǐ de shǒujīhào shì duōshao?)"
       },
       "correct": "C",
-      "explanation": "✗ 到时候我加你。 (Dào shíhou wǒ jiā nǐ.) — \"I'll add you when the time comes\". This belongs to Exchanging Contact Info — used to ask for or offer a WeChat contact so two people can stay in touch after meeting, not this context.\nSimilar chunks:\n- 加个微信吧。 (Jiā ge Wēixìn ba.)\n- 我的微信号是… (Wǒ de Wēixìnhào shì…)\n- 有事微信联系我。 (Yǒu shì Wēixìn liánxì wǒ.)\n\n✗ 今天玩得很开心。 (Jīntiān wánr de hěn kāixīn.) — \"I had a lot of fun today\". This belongs to Wrapping Up and Planning a Next Time — used at the end of a hangout to say it was fun, propose meeting again, and say goodbye, not this context.\nSimilar chunks:\n- 那我先走了，回头聊。 (Nà wǒ xiān zǒu le, huítóu liáo.)\n- 路上小心，到家发个消息。 (Lùshang xiǎoxīn, dào jiā fā ge xiāoxi.)\n- 下次再约。 (Xiàcì zài yuē.)\n\n✓ Correct — 到时候别忘了。 (Dào shíhou bié wàng le.) — \"Don't forget when the time comes\". This is a chunk for Confirming Plans: used to finalize a plan, remind the other person not to forget it, or confirm arrival on the day.\nSimilar chunks:\n- 我到了给你发消息。 (Wǒ dàole gěi nǐ fā xiāoxi.)\n- 那就这么说定了。 (Nà jiù zhème shuōdìng le.)\n- 明天见，不见不散。 (Míngtiān jiàn, bú jiàn bú sàn.)\n\n✗ 找个时间聚一下吧。 (Zhǎo ge shíjiān jù yíxià ba.) — \"Let's find a time to get together\". This belongs to Inviting Someone Out — used to invite someone to spend time together, whether for a meal, a movie, drinks, or a general get-together, not this context.\nSimilar chunks:\n- 一起去吃饭怎么样？ (Yìqǐ qù chīfàn zěnmeyàng?)\n- 有空的话一起出来喝一杯。 (Yǒu kòng dehuà yìqǐ chūlái hē yì bēi.)\n- 要不要一起去看电影？ (Yào bu yào yìqǐ qù kàn diànyǐng?)"
+      "explanation": "✗ 那我先走了，回头聊。 (Nà wǒ xiān zǒu le, huítóu liáo.) — \"I'm gonna head out, talk later\". This belongs to Wrapping Up and Planning a Next Time — used at the end of a hangout to say it was fun, propose meeting again, and say goodbye, not this context.\nSimilar chunks:\n- 下次再约。 (Xiàcì zài yuē.)\n- 谢谢你今天陪我。 (Xièxie nǐ jīntiān péi wǒ.)\n- 今天玩得很开心。 (Jīntiān wánr de hěn kāixīn.)\n\n✗ 就这么说定了，别爽约啊。 (Jiù zhème shuōdìng le, bié shuǎngyuē a.) — \"It's settled then, don't stand me up\". This belongs to Confirming Plans — used to finalize a plan, remind the other person not to forget it, or confirm arrival on the day, not this context.\nSimilar chunks:\n- 明天见，不见不散。 (Míngtiān jiàn, bú jiàn bú sàn.)\n- 到时候我们老地方见。 (Dào shíhou wǒmen lǎo dìfang jiàn.)\n- 我到了给你发消息。 (Wǒ dàole gěi nǐ fā xiāoxi.)\n\n✓ Correct — 你周末有空吗？ (Nǐ zhōumò yǒu kòng ma?) — \"Are you free this weekend?\". This is a chunk for Inviting Someone Out: used to invite someone to spend time together, whether for a meal, a movie, drinks, or a general get-together.\nSimilar chunks:\n- 找个时间聚一下吧。 (Zhǎo ge shíjiān jù yíxià ba.)\n- 要不要一起去看电影？ (Yào bu yào yìqǐ qù kàn diànyǐng?)\n- 周末一起去爬山吧。 (Zhōumò yìqǐ qù páshān ba.)\n\n✗ 你的手机号是多少？ (Nǐ de shǒujīhào shì duōshao?) — \"What's your phone number?\". This belongs to Exchanging Contact Info — used to ask for or offer a WeChat contact so two people can stay in touch after meeting, not this context.\nSimilar chunks:\n- 到时候我加你。 (Dào shíhou wǒ jiā nǐ.)\n- 可以扫一下你的微信吗？ (Kěyǐ sǎo yíxià nǐ de Wēixìn ma?)\n- 我们互相关注一下吧。 (Wǒmen hùxiāng guānzhù yíxià ba.)"
     },
     {
       "id": 8,
       "ka": "everyday-practical",
       "kaName": "Everyday Practical",
-      "question": "You've settled on the details of a meet-up and want to lock it in before you go your separate ways. Which chunk fits best?",
+      "question": "You've hit it off with someone new and want to invite them to hang out. Which chunk fits best?",
       "options": {
-        "A": "有空的话一起出来喝一杯。 (Yǒu kòng dehuà yìqǐ chūlái hē yì bēi.)",
-        "B": "我们保持联系。 (Wǒmen bǎochí liánxì.)",
-        "C": "那就这么说定了。 (Nà jiù zhème shuōdìng le.)",
-        "D": "你定地方吧，我都可以。 (Nǐ dìng dìfang ba, wǒ dōu kěyǐ.)"
+        "A": "下次再约。 (Xiàcì zài yuē.)",
+        "B": "找个时间聚一下吧。 (Zhǎo ge shíjiān jù yíxià ba.)",
+        "C": "到时候我们老地方见。 (Dào shíhou wǒmen lǎo dìfang jiàn.)",
+        "D": "我们约在那家咖啡厅怎么样？ (Wǒmen yuē zài nà jiā kāfēitīng zěnmeyàng?)"
       },
-      "correct": "C",
-      "explanation": "✗ 有空的话一起出来喝一杯。 (Yǒu kòng dehuà yìqǐ chūlái hē yì bēi.) — \"If you're free, let's grab a drink sometime\". This belongs to Inviting Someone Out — used to invite someone to spend time together, whether for a meal, a movie, drinks, or a general get-together, not this context.\nSimilar chunks:\n- 一起去吃饭怎么样？ (Yìqǐ qù chīfàn zěnmeyàng?)\n- 你周末有空吗？ (Nǐ zhōumò yǒu kòng ma?)\n- 要不要一起去看电影？ (Yào bu yào yìqǐ qù kàn diànyǐng?)\n\n✗ 我们保持联系。 (Wǒmen bǎochí liánxì.) — \"Let's keep in touch\". This belongs to Wrapping Up and Planning a Next Time — used at the end of a hangout to say it was fun, propose meeting again, and say goodbye, not this context.\nSimilar chunks:\n- 下次再约。 (Xiàcì zài yuē.)\n- 路上小心，到家发个消息。 (Lùshang xiǎoxīn, dào jiā fā ge xiāoxi.)\n- 那我先走了，回头聊。 (Nà wǒ xiān zǒu le, huítóu liáo.)\n\n✓ Correct — 那就这么说定了。 (Nà jiù zhème shuōdìng le.) — \"Alright, it's settled then\". This is a chunk for Confirming Plans: used to finalize a plan, remind the other person not to forget it, or confirm arrival on the day.\nSimilar chunks:\n- 我到了给你发消息。 (Wǒ dàole gěi nǐ fā xiāoxi.)\n- 明天见，不见不散。 (Míngtiān jiàn, bú jiàn bú sàn.)\n- 到时候别忘了。 (Dào shíhou bié wàng le.)\n\n✗ 你定地方吧，我都可以。 (Nǐ dìng dìfang ba, wǒ dōu kěyǐ.) — \"You pick the place, anywhere works for me\". This belongs to Proposing a Time and Place — used to negotiate the specific time and location of a meet-up, or to leave the choice up to the other person, not this context.\nSimilar chunks:\n- 在哪儿见面比较方便？ (Zài nǎr jiànmiàn bǐjiào fāngbiàn?)\n- 下午三点怎么样？ (Xiàwǔ sān diǎn zěnmeyàng?)\n- 就约在地铁站门口吧。 (Jiù yuē zài dìtiězhàn ménkǒu ba.)"
+      "correct": "B",
+      "explanation": "✗ 下次再约。 (Xiàcì zài yuē.) — \"Let's do this again sometime\". This belongs to Wrapping Up and Planning a Next Time — used at the end of a hangout to say it was fun, propose meeting again, and say goodbye, not this context.\nSimilar chunks:\n- 那我先走了，回头聊。 (Nà wǒ xiān zǒu le, huítóu liáo.)\n- 谢谢你今天陪我。 (Xièxie nǐ jīntiān péi wǒ.)\n- 今天玩得很开心。 (Jīntiān wánr de hěn kāixīn.)\n\n✓ Correct — 找个时间聚一下吧。 (Zhǎo ge shíjiān jù yíxià ba.) — \"Let's find a time to get together\". This is a chunk for Inviting Someone Out: used to invite someone to spend time together, whether for a meal, a movie, drinks, or a general get-together.\nSimilar chunks:\n- 周末一起去爬山吧。 (Zhōumò yìqǐ qù páshān ba.)\n- 有空的话一起出来喝一杯。 (Yǒu kòng dehuà yìqǐ chūlái hē yì bēi.)\n- 要不要一起去逛街？ (Yào bu yào yìqǐ qù guàngjiē?)\n\n✗ 到时候我们老地方见。 (Dào shíhou wǒmen lǎo dìfang jiàn.) — \"Let's meet at our usual spot\". This belongs to Confirming Plans — used to finalize a plan, remind the other person not to forget it, or confirm arrival on the day, not this context.\nSimilar chunks:\n- 我到了给你发消息。 (Wǒ dàole gěi nǐ fā xiāoxi.)\n- 就这么说定了，别爽约啊。 (Jiù zhème shuōdìng le, bié shuǎngyuē a.)\n- 那就这么说定了。 (Nà jiù zhème shuōdìng le.)\n\n✗ 我们约在那家咖啡厅怎么样？ (Wǒmen yuē zài nà jiā kāfēitīng zěnmeyàng?) — \"How about we meet at that café?\". This belongs to Proposing a Time and Place — used to negotiate the specific time and location of a meet-up, or to leave the choice up to the other person, not this context.\nSimilar chunks:\n- 下午三点怎么样？ (Xiàwǔ sān diǎn zěnmeyàng?)\n- 就约在地铁站门口吧。 (Jiù yuē zài dìtiězhàn ménkǒu ba.)\n- 那我们约几点？ (Nà wǒmen yuē jǐ diǎn?)"
     },
     {
       "id": 9,
       "ka": "everyday-practical",
       "kaName": "Everyday Practical",
-      "question": "Something has come up and you need to change the time you'd already agreed on with a friend. Which chunk fits best?",
+      "question": "You've settled on the details of a meet-up and want to lock it in before you go your separate ways. Which chunk fits best?",
       "options": {
-        "A": "你周末有空吗？ (Nǐ zhōumò yǒu kòng ma?)",
-        "B": "我们保持联系。 (Wǒmen bǎochí liánxì.)",
-        "C": "下午三点怎么样？ (Xiàwǔ sān diǎn zěnmeyàng?)",
-        "D": "那我们改天吧。 (Nà wǒmen gǎitiān ba.)"
+        "A": "周末一起去爬山吧。 (Zhōumò yìqǐ qù páshān ba.)",
+        "B": "那我们改天吧。 (Nà wǒmen gǎitiān ba.)",
+        "C": "到时候我们老地方见。 (Dào shíhou wǒmen lǎo dìfang jiàn.)",
+        "D": "临时有点事，得推迟一下。 (Línshí yǒudiǎn shì, děi tuīchí yíxià.)"
       },
-      "correct": "D",
-      "explanation": "✗ 你周末有空吗？ (Nǐ zhōumò yǒu kòng ma?) — \"Are you free this weekend?\". This belongs to Inviting Someone Out — used to invite someone to spend time together, whether for a meal, a movie, drinks, or a general get-together, not this context.\nSimilar chunks:\n- 要不要一起去看电影？ (Yào bu yào yìqǐ qù kàn diànyǐng?)\n- 找个时间聚一下吧。 (Zhǎo ge shíjiān jù yíxià ba.)\n- 有空的话一起出来喝一杯。 (Yǒu kòng dehuà yìqǐ chūlái hē yì bēi.)\n\n✗ 我们保持联系。 (Wǒmen bǎochí liánxì.) — \"Let's keep in touch\". This belongs to Wrapping Up and Planning a Next Time — used at the end of a hangout to say it was fun, propose meeting again, and say goodbye, not this context.\nSimilar chunks:\n- 路上小心，到家发个消息。 (Lùshang xiǎoxīn, dào jiā fā ge xiāoxi.)\n- 下次再约。 (Xiàcì zài yuē.)\n- 今天玩得很开心。 (Jīntiān wánr de hěn kāixīn.)\n\n✗ 下午三点怎么样？ (Xiàwǔ sān diǎn zěnmeyàng?) — \"How about 3pm?\". This belongs to Proposing a Time and Place — used to negotiate the specific time and location of a meet-up, or to leave the choice up to the other person, not this context.\nSimilar chunks:\n- 就约在地铁站门口吧。 (Jiù yuē zài dìtiězhàn ménkǒu ba.)\n- 在哪儿见面比较方便？ (Zài nǎr jiànmiàn bǐjiào fāngbiàn?)\n- 你定地方吧，我都可以。 (Nǐ dìng dìfang ba, wǒ dōu kěyǐ.)\n\n✓ Correct — 那我们改天吧。 (Nà wǒmen gǎitiān ba.) — \"Let's do it another day then\". This is a chunk for Rescheduling Plans: used to apologize for and propose changing a previously agreed time, or to push a plan back.\nSimilar chunks:\n- 临时有点事，得推迟一下。 (Línshí yǒudiǎn shì, děi tuīchí yíxià.)\n- 不好意思，我可能要改一下时间。 (Bù hǎoyìsi, wǒ kěnéng yào gǎi yíxià shíjiān.)\n- 我们能不能改到明天？ (Wǒmen néng bu néng gǎi dào míngtiān?)"
+      "correct": "C",
+      "explanation": "✗ 周末一起去爬山吧。 (Zhōumò yìqǐ qù páshān ba.) — \"Let's go hiking together this weekend\". This belongs to Inviting Someone Out — used to invite someone to spend time together, whether for a meal, a movie, drinks, or a general get-together, not this context.\nSimilar chunks:\n- 一起去吃饭怎么样？ (Yìqǐ qù chīfàn zěnmeyàng?)\n- 你周末有空吗？ (Nǐ zhōumò yǒu kòng ma?)\n- 有空的话一起出来喝一杯。 (Yǒu kòng dehuà yìqǐ chūlái hē yì bēi.)\n\n✗ 那我们改天吧。 (Nà wǒmen gǎitiān ba.) — \"Let's do it another day then\". This belongs to Rescheduling Plans — used to apologize for and propose changing a previously agreed time, or to push a plan back, not this context.\nSimilar chunks:\n- 能不能提前一点？ (Néng bu néng tíqián yìdiǎn?)\n- 临时有点事，得推迟一下。 (Línshí yǒudiǎn shì, děi tuīchí yíxià.)\n- 那天我可能没空，换个时间行吗？ (Nà tiān wǒ kěnéng méi kòng, huàn ge shíjiān xíng ma?)\n\n✓ Correct — 到时候我们老地方见。 (Dào shíhou wǒmen lǎo dìfang jiàn.) — \"Let's meet at our usual spot\". This is a chunk for Confirming Plans: used to finalize a plan, remind the other person not to forget it, or confirm arrival on the day.\nSimilar chunks:\n- 那就这么说定了。 (Nà jiù zhème shuōdìng le.)\n- 就这么说定了，别爽约啊。 (Jiù zhème shuōdìng le, bié shuǎngyuē a.)\n- 明天见，不见不散。 (Míngtiān jiàn, bú jiàn bú sàn.)\n\n✗ 临时有点事，得推迟一下。 (Línshí yǒudiǎn shì, děi tuīchí yíxià.) — \"Something's come up, I need to push it back a bit\". This belongs to Rescheduling Plans — used to apologize for and propose changing a previously agreed time, or to push a plan back, not this context.\nSimilar chunks:\n- 我们能不能改到明天？ (Wǒmen néng bu néng gǎi dào míngtiān?)\n- 不好意思，我可能要改一下时间。 (Bù hǎoyìsi, wǒ kěnéng yào gǎi yíxià shíjiān.)\n- 那天我可能没空，换个时间行吗？ (Nà tiān wǒ kěnéng méi kòng, huàn ge shíjiān xíng ma?)"
     },
     {
       "id": 10,
       "ka": "everyday-practical",
       "kaName": "Everyday Practical",
-      "question": "Something has come up and you need to change the time you'd already agreed on with a friend. Which chunk fits best?",
+      "question": "You've settled on the details of a meet-up and want to lock it in before you go your separate ways. Which chunk fits best?",
       "options": {
         "A": "那我们约几点？ (Nà wǒmen yuē jǐ diǎn?)",
-        "B": "我们能不能改到明天？ (Wǒmen néng bu néng gǎi dào míngtiān?)",
-        "C": "那就这么说定了。 (Nà jiù zhème shuōdìng le.)",
-        "D": "明天见，不见不散。 (Míngtiān jiàn, bú jiàn bú sàn.)"
+        "B": "明天见，不见不散。 (Míngtiān jiàn, bú jiàn bú sàn.)",
+        "C": "就约在地铁站门口吧。 (Jiù yuē zài dìtiězhàn ménkǒu ba.)",
+        "D": "下午三点怎么样？ (Xiàwǔ sān diǎn zěnmeyàng?)"
       },
       "correct": "B",
-      "explanation": "✗ 那我们约几点？ (Nà wǒmen yuē jǐ diǎn?) — \"So what time should we meet?\". This belongs to Proposing a Time and Place — used to negotiate the specific time and location of a meet-up, or to leave the choice up to the other person, not this context.\nSimilar chunks:\n- 你定地方吧，我都可以。 (Nǐ dìng dìfang ba, wǒ dōu kěyǐ.)\n- 就约在地铁站门口吧。 (Jiù yuē zài dìtiězhàn ménkǒu ba.)\n- 下午三点怎么样？ (Xiàwǔ sān diǎn zěnmeyàng?)\n\n✓ Correct — 我们能不能改到明天？ (Wǒmen néng bu néng gǎi dào míngtiān?) — \"Could we move it to tomorrow?\". This is a chunk for Rescheduling Plans: used to apologize for and propose changing a previously agreed time, or to push a plan back.\nSimilar chunks:\n- 那我们改天吧。 (Nà wǒmen gǎitiān ba.)\n- 不好意思，我可能要改一下时间。 (Bù hǎoyìsi, wǒ kěnéng yào gǎi yíxià shíjiān.)\n- 临时有点事，得推迟一下。 (Línshí yǒudiǎn shì, děi tuīchí yíxià.)\n\n✗ 那就这么说定了。 (Nà jiù zhème shuōdìng le.) — \"Alright, it's settled then\". This belongs to Confirming Plans — used to finalize a plan, remind the other person not to forget it, or confirm arrival on the day, not this context.\nSimilar chunks:\n- 明天见，不见不散。 (Míngtiān jiàn, bú jiàn bú sàn.)\n- 我到了给你发消息。 (Wǒ dàole gěi nǐ fā xiāoxi.)\n- 到时候别忘了。 (Dào shíhou bié wàng le.)\n\n✗ 明天见，不见不散。 (Míngtiān jiàn, bú jiàn bú sàn.) — \"See you tomorrow, and we're not leaving till we find each other\". This belongs to Confirming Plans — used to finalize a plan, remind the other person not to forget it, or confirm arrival on the day, not this context.\nSimilar chunks:\n- 我到了给你发消息。 (Wǒ dàole gěi nǐ fā xiāoxi.)\n- 到时候别忘了。 (Dào shíhou bié wàng le.)\n- 那就这么说定了。 (Nà jiù zhème shuōdìng le.)"
+      "explanation": "✗ 那我们约几点？ (Nà wǒmen yuē jǐ diǎn?) — \"So what time should we meet?\". This belongs to Proposing a Time and Place — used to negotiate the specific time and location of a meet-up, or to leave the choice up to the other person, not this context.\nSimilar chunks:\n- 我们约在那家咖啡厅怎么样？ (Wǒmen yuē zài nà jiā kāfēitīng zěnmeyàng?)\n- 下午三点怎么样？ (Xiàwǔ sān diǎn zěnmeyàng?)\n- 你几点方便？ (Nǐ jǐ diǎn fāngbiàn?)\n\n✓ Correct — 明天见，不见不散。 (Míngtiān jiàn, bú jiàn bú sàn.) — \"See you tomorrow, and we're not leaving till we find each other\". This is a chunk for Confirming Plans: used to finalize a plan, remind the other person not to forget it, or confirm arrival on the day.\nSimilar chunks:\n- 到时候我们老地方见。 (Dào shíhou wǒmen lǎo dìfang jiàn.)\n- 到时候别忘了。 (Dào shíhou bié wàng le.)\n- 就这么说定了，别爽约啊。 (Jiù zhème shuōdìng le, bié shuǎngyuē a.)\n\n✗ 就约在地铁站门口吧。 (Jiù yuē zài dìtiězhàn ménkǒu ba.) — \"Let's just meet outside the subway station\". This belongs to Proposing a Time and Place — used to negotiate the specific time and location of a meet-up, or to leave the choice up to the other person, not this context.\nSimilar chunks:\n- 你几点方便？ (Nǐ jǐ diǎn fāngbiàn?)\n- 下午三点怎么样？ (Xiàwǔ sān diǎn zěnmeyàng?)\n- 我们约在那家咖啡厅怎么样？ (Wǒmen yuē zài nà jiā kāfēitīng zěnmeyàng?)\n\n✗ 下午三点怎么样？ (Xiàwǔ sān diǎn zěnmeyàng?) — \"How about 3pm?\". This belongs to Proposing a Time and Place — used to negotiate the specific time and location of a meet-up, or to leave the choice up to the other person, not this context.\nSimilar chunks:\n- 你几点方便？ (Nǐ jǐ diǎn fāngbiàn?)\n- 就约在地铁站门口吧。 (Jiù yuē zài dìtiězhàn ménkǒu ba.)\n- 我们约在那家咖啡厅怎么样？ (Wǒmen yuē zài nà jiā kāfēitīng zěnmeyàng?)"
     },
     {
       "id": 11,
       "ka": "everyday-practical",
       "kaName": "Everyday Practical",
-      "question": "The get-together is coming to an end and you're saying goodbye to a friend. Which chunk fits best?",
+      "question": "You've settled on the details of a meet-up and want to lock it in before you go your separate ways. Which chunk fits best?",
       "options": {
-        "A": "一起去吃饭怎么样？ (Yìqǐ qù chīfàn zěnmeyàng?)",
-        "B": "下次再约。 (Xiàcì zài yuē.)",
-        "C": "不好意思，我可能要改一下时间。 (Bù hǎoyìsi, wǒ kěnéng yào gǎi yíxià shíjiān.)",
-        "D": "那就这么说定了。 (Nà jiù zhème shuōdìng le.)"
+        "A": "那我们改天吧。 (Nà wǒmen gǎitiān ba.)",
+        "B": "要不要一起去逛街？ (Yào bu yào yìqǐ qù guàngjiē?)",
+        "C": "我们约在那家咖啡厅怎么样？ (Wǒmen yuē zài nà jiā kāfēitīng zěnmeyàng?)",
+        "D": "就这么说定了，别爽约啊。 (Jiù zhème shuōdìng le, bié shuǎngyuē a.)"
       },
-      "correct": "B",
-      "explanation": "✗ 一起去吃饭怎么样？ (Yìqǐ qù chīfàn zěnmeyàng?) — \"How about we grab a meal together?\". This belongs to Inviting Someone Out — used to invite someone to spend time together, whether for a meal, a movie, drinks, or a general get-together, not this context.\nSimilar chunks:\n- 你周末有空吗？ (Nǐ zhōumò yǒu kòng ma?)\n- 要不要一起去看电影？ (Yào bu yào yìqǐ qù kàn diànyǐng?)\n- 找个时间聚一下吧。 (Zhǎo ge shíjiān jù yíxià ba.)\n\n✓ Correct — 下次再约。 (Xiàcì zài yuē.) — \"Let's do this again sometime\". This is a chunk for Wrapping Up and Planning a Next Time: used at the end of a hangout to say it was fun, propose meeting again, and say goodbye.\nSimilar chunks:\n- 路上小心，到家发个消息。 (Lùshang xiǎoxīn, dào jiā fā ge xiāoxi.)\n- 那我先走了，回头聊。 (Nà wǒ xiān zǒu le, huítóu liáo.)\n- 今天玩得很开心。 (Jīntiān wánr de hěn kāixīn.)\n\n✗ 不好意思，我可能要改一下时间。 (Bù hǎoyìsi, wǒ kěnéng yào gǎi yíxià shíjiān.) — \"Sorry, I might need to change the time\". This belongs to Rescheduling Plans — used to apologize for and propose changing a previously agreed time, or to push a plan back, not this context.\nSimilar chunks:\n- 那我们改天吧。 (Nà wǒmen gǎitiān ba.)\n- 临时有点事，得推迟一下。 (Línshí yǒudiǎn shì, děi tuīchí yíxià.)\n- 我们能不能改到明天？ (Wǒmen néng bu néng gǎi dào míngtiān?)\n\n✗ 那就这么说定了。 (Nà jiù zhème shuōdìng le.) — \"Alright, it's settled then\". This belongs to Confirming Plans — used to finalize a plan, remind the other person not to forget it, or confirm arrival on the day, not this context.\nSimilar chunks:\n- 我到了给你发消息。 (Wǒ dàole gěi nǐ fā xiāoxi.)\n- 明天见，不见不散。 (Míngtiān jiàn, bú jiàn bú sàn.)\n- 到时候别忘了。 (Dào shíhou bié wàng le.)"
+      "correct": "D",
+      "explanation": "✗ 那我们改天吧。 (Nà wǒmen gǎitiān ba.) — \"Let's do it another day then\". This belongs to Rescheduling Plans — used to apologize for and propose changing a previously agreed time, or to push a plan back, not this context.\nSimilar chunks:\n- 那天我可能没空，换个时间行吗？ (Nà tiān wǒ kěnéng méi kòng, huàn ge shíjiān xíng ma?)\n- 能不能提前一点？ (Néng bu néng tíqián yìdiǎn?)\n- 不好意思，我可能要改一下时间。 (Bù hǎoyìsi, wǒ kěnéng yào gǎi yíxià shíjiān.)\n\n✗ 要不要一起去逛街？ (Yào bu yào yìqǐ qù guàngjiē?) — \"Want to go shopping together?\". This belongs to Inviting Someone Out — used to invite someone to spend time together, whether for a meal, a movie, drinks, or a general get-together, not this context.\nSimilar chunks:\n- 要不要一起去看电影？ (Yào bu yào yìqǐ qù kàn diànyǐng?)\n- 找个时间聚一下吧。 (Zhǎo ge shíjiān jù yíxià ba.)\n- 你周末有空吗？ (Nǐ zhōumò yǒu kòng ma?)\n\n✗ 我们约在那家咖啡厅怎么样？ (Wǒmen yuē zài nà jiā kāfēitīng zěnmeyàng?) — \"How about we meet at that café?\". This belongs to Proposing a Time and Place — used to negotiate the specific time and location of a meet-up, or to leave the choice up to the other person, not this context.\nSimilar chunks:\n- 你几点方便？ (Nǐ jǐ diǎn fāngbiàn?)\n- 你定地方吧，我都可以。 (Nǐ dìng dìfang ba, wǒ dōu kěyǐ.)\n- 就约在地铁站门口吧。 (Jiù yuē zài dìtiězhàn ménkǒu ba.)\n\n✓ Correct — 就这么说定了，别爽约啊。 (Jiù zhème shuōdìng le, bié shuǎngyuē a.) — \"It's settled then, don't stand me up\". This is a chunk for Confirming Plans: used to finalize a plan, remind the other person not to forget it, or confirm arrival on the day.\nSimilar chunks:\n- 明天见，不见不散。 (Míngtiān jiàn, bú jiàn bú sàn.)\n- 我到了给你发消息。 (Wǒ dàole gěi nǐ fā xiāoxi.)\n- 那就这么说定了。 (Nà jiù zhème shuōdìng le.)"
     },
     {
       "id": 12,
       "ka": "everyday-practical",
       "kaName": "Everyday Practical",
-      "question": "The get-together is coming to an end and you're saying goodbye to a friend. Which chunk fits best?",
+      "question": "You've agreed to meet up and now need to work out exactly when and where. Which chunk fits best?",
       "options": {
-        "A": "不好意思，我可能要改一下时间。 (Bù hǎoyìsi, wǒ kěnéng yào gǎi yíxià shíjiān.)",
-        "B": "要不要一起去看电影？ (Yào bu yào yìqǐ qù kàn diànyǐng?)",
-        "C": "你定地方吧，我都可以。 (Nǐ dìng dìfang ba, wǒ dōu kěyǐ.)",
+        "A": "你几点方便？ (Nǐ jǐ diǎn fāngbiàn?)",
+        "B": "我们互相关注一下吧。 (Wǒmen hùxiāng guānzhù yíxià ba.)",
+        "C": "一起去吃饭怎么样？ (Yìqǐ qù chīfàn zěnmeyàng?)",
         "D": "那我先走了，回头聊。 (Nà wǒ xiān zǒu le, huítóu liáo.)"
       },
-      "correct": "D",
-      "explanation": "✗ 不好意思，我可能要改一下时间。 (Bù hǎoyìsi, wǒ kěnéng yào gǎi yíxià shíjiān.) — \"Sorry, I might need to change the time\". This belongs to Rescheduling Plans — used to apologize for and propose changing a previously agreed time, or to push a plan back, not this context.\nSimilar chunks:\n- 我们能不能改到明天？ (Wǒmen néng bu néng gǎi dào míngtiān?)\n- 临时有点事，得推迟一下。 (Línshí yǒudiǎn shì, děi tuīchí yíxià.)\n- 那我们改天吧。 (Nà wǒmen gǎitiān ba.)\n\n✗ 要不要一起去看电影？ (Yào bu yào yìqǐ qù kàn diànyǐng?) — \"Want to catch a movie together?\". This belongs to Inviting Someone Out — used to invite someone to spend time together, whether for a meal, a movie, drinks, or a general get-together, not this context.\nSimilar chunks:\n- 一起去吃饭怎么样？ (Yìqǐ qù chīfàn zěnmeyàng?)\n- 找个时间聚一下吧。 (Zhǎo ge shíjiān jù yíxià ba.)\n- 你周末有空吗？ (Nǐ zhōumò yǒu kòng ma?)\n\n✗ 你定地方吧，我都可以。 (Nǐ dìng dìfang ba, wǒ dōu kěyǐ.) — \"You pick the place, anywhere works for me\". This belongs to Proposing a Time and Place — used to negotiate the specific time and location of a meet-up, or to leave the choice up to the other person, not this context.\nSimilar chunks:\n- 下午三点怎么样？ (Xiàwǔ sān diǎn zěnmeyàng?)\n- 在哪儿见面比较方便？ (Zài nǎr jiànmiàn bǐjiào fāngbiàn?)\n- 那我们约几点？ (Nà wǒmen yuē jǐ diǎn?)\n\n✓ Correct — 那我先走了，回头聊。 (Nà wǒ xiān zǒu le, huítóu liáo.) — \"I'm gonna head out, talk later\". This is a chunk for Wrapping Up and Planning a Next Time: used at the end of a hangout to say it was fun, propose meeting again, and say goodbye.\nSimilar chunks:\n- 我们保持联系。 (Wǒmen bǎochí liánxì.)\n- 下次再约。 (Xiàcì zài yuē.)\n- 路上小心，到家发个消息。 (Lùshang xiǎoxīn, dào jiā fā ge xiāoxi.)"
+      "correct": "A",
+      "explanation": "✓ Correct — 你几点方便？ (Nǐ jǐ diǎn fāngbiàn?) — \"What time works for you?\". This is a chunk for Proposing a Time and Place: used to negotiate the specific time and location of a meet-up, or to leave the choice up to the other person.\nSimilar chunks:\n- 我们约在那家咖啡厅怎么样？ (Wǒmen yuē zài nà jiā kāfēitīng zěnmeyàng?)\n- 下午三点怎么样？ (Xiàwǔ sān diǎn zěnmeyàng?)\n- 你定地方吧，我都可以。 (Nǐ dìng dìfang ba, wǒ dōu kěyǐ.)\n\n✗ 我们互相关注一下吧。 (Wǒmen hùxiāng guānzhù yíxià ba.) — \"Let's follow each other\". This belongs to Exchanging Contact Info — used to ask for or offer a WeChat contact so two people can stay in touch after meeting, not this context.\nSimilar chunks:\n- 到时候我加你。 (Dào shíhou wǒ jiā nǐ.)\n- 可以扫一下你的微信吗？ (Kěyǐ sǎo yíxià nǐ de Wēixìn ma?)\n- 你的手机号是多少？ (Nǐ de shǒujīhào shì duōshao?)\n\n✗ 一起去吃饭怎么样？ (Yìqǐ qù chīfàn zěnmeyàng?) — \"How about we grab a meal together?\". This belongs to Inviting Someone Out — used to invite someone to spend time together, whether for a meal, a movie, drinks, or a general get-together, not this context.\nSimilar chunks:\n- 有空的话一起出来喝一杯。 (Yǒu kòng dehuà yìqǐ chūlái hē yì bēi.)\n- 你周末有空吗？ (Nǐ zhōumò yǒu kòng ma?)\n- 要不要一起去逛街？ (Yào bu yào yìqǐ qù guàngjiē?)\n\n✗ 那我先走了，回头聊。 (Nà wǒ xiān zǒu le, huítóu liáo.) — \"I'm gonna head out, talk later\". This belongs to Wrapping Up and Planning a Next Time — used at the end of a hangout to say it was fun, propose meeting again, and say goodbye, not this context.\nSimilar chunks:\n- 下次再约。 (Xiàcì zài yuē.)\n- 谢谢你今天陪我。 (Xièxie nǐ jīntiān péi wǒ.)\n- 下次找机会再一起出来。 (Xiàcì zhǎo jīhuì zài yìqǐ chūlái.)"
+    },
+    {
+      "id": 13,
+      "ka": "everyday-practical",
+      "kaName": "Everyday Practical",
+      "question": "You've agreed to meet up and now need to work out exactly when and where. Which chunk fits best?",
+      "options": {
+        "A": "下次再约。 (Xiàcì zài yuē.)",
+        "B": "就约在地铁站门口吧。 (Jiù yuē zài dìtiězhàn ménkǒu ba.)",
+        "C": "我们能不能改到明天？ (Wǒmen néng bu néng gǎi dào míngtiān?)",
+        "D": "那天我可能没空，换个时间行吗？ (Nà tiān wǒ kěnéng méi kòng, huàn ge shíjiān xíng ma?)"
+      },
+      "correct": "B",
+      "explanation": "✗ 下次再约。 (Xiàcì zài yuē.) — \"Let's do this again sometime\". This belongs to Wrapping Up and Planning a Next Time — used at the end of a hangout to say it was fun, propose meeting again, and say goodbye, not this context.\nSimilar chunks:\n- 谢谢你今天陪我。 (Xièxie nǐ jīntiān péi wǒ.)\n- 我们保持联系。 (Wǒmen bǎochí liánxì.)\n- 今天玩得很开心。 (Jīntiān wánr de hěn kāixīn.)\n\n✓ Correct — 就约在地铁站门口吧。 (Jiù yuē zài dìtiězhàn ménkǒu ba.) — \"Let's just meet outside the subway station\". This is a chunk for Proposing a Time and Place: used to negotiate the specific time and location of a meet-up, or to leave the choice up to the other person.\nSimilar chunks:\n- 你定地方吧，我都可以。 (Nǐ dìng dìfang ba, wǒ dōu kěyǐ.)\n- 下午三点怎么样？ (Xiàwǔ sān diǎn zěnmeyàng?)\n- 你几点方便？ (Nǐ jǐ diǎn fāngbiàn?)\n\n✗ 我们能不能改到明天？ (Wǒmen néng bu néng gǎi dào míngtiān?) — \"Could we move it to tomorrow?\". This belongs to Rescheduling Plans — used to apologize for and propose changing a previously agreed time, or to push a plan back, not this context.\nSimilar chunks:\n- 那天我可能没空，换个时间行吗？ (Nà tiān wǒ kěnéng méi kòng, huàn ge shíjiān xíng ma?)\n- 不好意思，我可能要改一下时间。 (Bù hǎoyìsi, wǒ kěnéng yào gǎi yíxià shíjiān.)\n- 临时有点事，得推迟一下。 (Línshí yǒudiǎn shì, děi tuīchí yíxià.)\n\n✗ 那天我可能没空，换个时间行吗？ (Nà tiān wǒ kěnéng méi kòng, huàn ge shíjiān xíng ma?) — \"I might not be free that day, can we change the time?\". This belongs to Rescheduling Plans — used to apologize for and propose changing a previously agreed time, or to push a plan back, not this context.\nSimilar chunks:\n- 那我们改天吧。 (Nà wǒmen gǎitiān ba.)\n- 我们能不能改到明天？ (Wǒmen néng bu néng gǎi dào míngtiān?)\n- 能不能提前一点？ (Néng bu néng tíqián yìdiǎn?)"
+    },
+    {
+      "id": 14,
+      "ka": "everyday-practical",
+      "kaName": "Everyday Practical",
+      "question": "You've agreed to meet up and now need to work out exactly when and where. Which chunk fits best?",
+      "options": {
+        "A": "不好意思，我可能要改一下时间。 (Bù hǎoyìsi, wǒ kěnéng yào gǎi yíxià shíjiān.)",
+        "B": "那我们改天吧。 (Nà wǒmen gǎitiān ba.)",
+        "C": "下午三点怎么样？ (Xiàwǔ sān diǎn zěnmeyàng?)",
+        "D": "就这么说定了，别爽约啊。 (Jiù zhème shuōdìng le, bié shuǎngyuē a.)"
+      },
+      "correct": "C",
+      "explanation": "✗ 不好意思，我可能要改一下时间。 (Bù hǎoyìsi, wǒ kěnéng yào gǎi yíxià shíjiān.) — \"Sorry, I might need to change the time\". This belongs to Rescheduling Plans — used to apologize for and propose changing a previously agreed time, or to push a plan back, not this context.\nSimilar chunks:\n- 那我们改天吧。 (Nà wǒmen gǎitiān ba.)\n- 临时有点事，得推迟一下。 (Línshí yǒudiǎn shì, děi tuīchí yíxià.)\n- 能不能提前一点？ (Néng bu néng tíqián yìdiǎn?)\n\n✗ 那我们改天吧。 (Nà wǒmen gǎitiān ba.) — \"Let's do it another day then\". This belongs to Rescheduling Plans — used to apologize for and propose changing a previously agreed time, or to push a plan back, not this context.\nSimilar chunks:\n- 临时有点事，得推迟一下。 (Línshí yǒudiǎn shì, děi tuīchí yíxià.)\n- 不好意思，我可能要改一下时间。 (Bù hǎoyìsi, wǒ kěnéng yào gǎi yíxià shíjiān.)\n- 能不能提前一点？ (Néng bu néng tíqián yìdiǎn?)\n\n✓ Correct — 下午三点怎么样？ (Xiàwǔ sān diǎn zěnmeyàng?) — \"How about 3pm?\". This is a chunk for Proposing a Time and Place: used to negotiate the specific time and location of a meet-up, or to leave the choice up to the other person.\nSimilar chunks:\n- 我们约在那家咖啡厅怎么样？ (Wǒmen yuē zài nà jiā kāfēitīng zěnmeyàng?)\n- 你定地方吧，我都可以。 (Nǐ dìng dìfang ba, wǒ dōu kěyǐ.)\n- 你几点方便？ (Nǐ jǐ diǎn fāngbiàn?)\n\n✗ 就这么说定了，别爽约啊。 (Jiù zhème shuōdìng le, bié shuǎngyuē a.) — \"It's settled then, don't stand me up\". This belongs to Confirming Plans — used to finalize a plan, remind the other person not to forget it, or confirm arrival on the day, not this context.\nSimilar chunks:\n- 到时候我们老地方见。 (Dào shíhou wǒmen lǎo dìfang jiàn.)\n- 到时候别忘了。 (Dào shíhou bié wàng le.)\n- 我到了给你发消息。 (Wǒ dàole gěi nǐ fā xiāoxi.)"
+    },
+    {
+      "id": 15,
+      "ka": "everyday-practical",
+      "kaName": "Everyday Practical",
+      "question": "The get-together is coming to an end and you're saying goodbye to a friend. Which chunk fits best?",
+      "options": {
+        "A": "能不能提前一点？ (Néng bu néng tíqián yìdiǎn?)",
+        "B": "今天玩得很开心。 (Jīntiān wánr de hěn kāixīn.)",
+        "C": "下午三点怎么样？ (Xiàwǔ sān diǎn zěnmeyàng?)",
+        "D": "我到了给你发消息。 (Wǒ dàole gěi nǐ fā xiāoxi.)"
+      },
+      "correct": "B",
+      "explanation": "✗ 能不能提前一点？ (Néng bu néng tíqián yìdiǎn?) — \"Could we move it up a bit?\". This belongs to Rescheduling Plans — used to apologize for and propose changing a previously agreed time, or to push a plan back, not this context.\nSimilar chunks:\n- 临时有点事，得推迟一下。 (Línshí yǒudiǎn shì, děi tuīchí yíxià.)\n- 那天我可能没空，换个时间行吗？ (Nà tiān wǒ kěnéng méi kòng, huàn ge shíjiān xíng ma?)\n- 那我们改天吧。 (Nà wǒmen gǎitiān ba.)\n\n✓ Correct — 今天玩得很开心。 (Jīntiān wánr de hěn kāixīn.) — \"I had a lot of fun today\". This is a chunk for Wrapping Up and Planning a Next Time: used at the end of a hangout to say it was fun, propose meeting again, and say goodbye.\nSimilar chunks:\n- 下次再约。 (Xiàcì zài yuē.)\n- 那我先走了，回头聊。 (Nà wǒ xiān zǒu le, huítóu liáo.)\n- 我们保持联系。 (Wǒmen bǎochí liánxì.)\n\n✗ 下午三点怎么样？ (Xiàwǔ sān diǎn zěnmeyàng?) — \"How about 3pm?\". This belongs to Proposing a Time and Place — used to negotiate the specific time and location of a meet-up, or to leave the choice up to the other person, not this context.\nSimilar chunks:\n- 我们约在那家咖啡厅怎么样？ (Wǒmen yuē zài nà jiā kāfēitīng zěnmeyàng?)\n- 你定地方吧，我都可以。 (Nǐ dìng dìfang ba, wǒ dōu kěyǐ.)\n- 就约在地铁站门口吧。 (Jiù yuē zài dìtiězhàn ménkǒu ba.)\n\n✗ 我到了给你发消息。 (Wǒ dàole gěi nǐ fā xiāoxi.) — \"I'll text you when I arrive\". This belongs to Confirming Plans — used to finalize a plan, remind the other person not to forget it, or confirm arrival on the day, not this context.\nSimilar chunks:\n- 就这么说定了，别爽约啊。 (Jiù zhème shuōdìng le, bié shuǎngyuē a.)\n- 到时候我们老地方见。 (Dào shíhou wǒmen lǎo dìfang jiàn.)\n- 那就这么说定了。 (Nà jiù zhème shuōdìng le.)"
+    },
+    {
+      "id": 16,
+      "ka": "everyday-practical",
+      "kaName": "Everyday Practical",
+      "question": "The get-together is coming to an end and you're saying goodbye to a friend. Which chunk fits best?",
+      "options": {
+        "A": "下次找机会再一起出来。 (Xiàcì zhǎo jīhuì zài yìqǐ chūlái.)",
+        "B": "到时候别忘了。 (Dào shíhou bié wàng le.)",
+        "C": "你几点方便？ (Nǐ jǐ diǎn fāngbiàn?)",
+        "D": "那我们改天吧。 (Nà wǒmen gǎitiān ba.)"
+      },
+      "correct": "A",
+      "explanation": "✓ Correct — 下次找机会再一起出来。 (Xiàcì zhǎo jīhuì zài yìqǐ chūlái.) — \"Let's find a chance to hang out again next time\". This is a chunk for Wrapping Up and Planning a Next Time: used at the end of a hangout to say it was fun, propose meeting again, and say goodbye.\nSimilar chunks:\n- 今天玩得很开心。 (Jīntiān wánr de hěn kāixīn.)\n- 我们保持联系。 (Wǒmen bǎochí liánxì.)\n- 谢谢你今天陪我。 (Xièxie nǐ jīntiān péi wǒ.)\n\n✗ 到时候别忘了。 (Dào shíhou bié wàng le.) — \"Don't forget when the time comes\". This belongs to Confirming Plans — used to finalize a plan, remind the other person not to forget it, or confirm arrival on the day, not this context.\nSimilar chunks:\n- 到时候我们老地方见。 (Dào shíhou wǒmen lǎo dìfang jiàn.)\n- 我到了给你发消息。 (Wǒ dàole gěi nǐ fā xiāoxi.)\n- 那就这么说定了。 (Nà jiù zhème shuōdìng le.)\n\n✗ 你几点方便？ (Nǐ jǐ diǎn fāngbiàn?) — \"What time works for you?\". This belongs to Proposing a Time and Place — used to negotiate the specific time and location of a meet-up, or to leave the choice up to the other person, not this context.\nSimilar chunks:\n- 你定地方吧，我都可以。 (Nǐ dìng dìfang ba, wǒ dōu kěyǐ.)\n- 那我们约几点？ (Nà wǒmen yuē jǐ diǎn?)\n- 下午三点怎么样？ (Xiàwǔ sān diǎn zěnmeyàng?)\n\n✗ 那我们改天吧。 (Nà wǒmen gǎitiān ba.) — \"Let's do it another day then\". This belongs to Rescheduling Plans — used to apologize for and propose changing a previously agreed time, or to push a plan back, not this context.\nSimilar chunks:\n- 临时有点事，得推迟一下。 (Línshí yǒudiǎn shì, děi tuīchí yíxià.)\n- 那天我可能没空，换个时间行吗？ (Nà tiān wǒ kěnéng méi kòng, huàn ge shíjiān xíng ma?)\n- 我们能不能改到明天？ (Wǒmen néng bu néng gǎi dào míngtiān?)"
+    },
+    {
+      "id": 17,
+      "ka": "everyday-practical",
+      "kaName": "Everyday Practical",
+      "question": "The get-together is coming to an end and you're saying goodbye to a friend. Which chunk fits best?",
+      "options": {
+        "A": "临时有点事，得推迟一下。 (Línshí yǒudiǎn shì, děi tuīchí yíxià.)",
+        "B": "那我先走了，回头聊。 (Nà wǒ xiān zǒu le, huítóu liáo.)",
+        "C": "那我们约几点？ (Nà wǒmen yuē jǐ diǎn?)",
+        "D": "到时候我们老地方见。 (Dào shíhou wǒmen lǎo dìfang jiàn.)"
+      },
+      "correct": "B",
+      "explanation": "✗ 临时有点事，得推迟一下。 (Línshí yǒudiǎn shì, děi tuīchí yíxià.) — \"Something's come up, I need to push it back a bit\". This belongs to Rescheduling Plans — used to apologize for and propose changing a previously agreed time, or to push a plan back, not this context.\nSimilar chunks:\n- 那我们改天吧。 (Nà wǒmen gǎitiān ba.)\n- 那天我可能没空，换个时间行吗？ (Nà tiān wǒ kěnéng méi kòng, huàn ge shíjiān xíng ma?)\n- 能不能提前一点？ (Néng bu néng tíqián yìdiǎn?)\n\n✓ Correct — 那我先走了，回头聊。 (Nà wǒ xiān zǒu le, huítóu liáo.) — \"I'm gonna head out, talk later\". This is a chunk for Wrapping Up and Planning a Next Time: used at the end of a hangout to say it was fun, propose meeting again, and say goodbye.\nSimilar chunks:\n- 今天玩得很开心。 (Jīntiān wánr de hěn kāixīn.)\n- 我们保持联系。 (Wǒmen bǎochí liánxì.)\n- 谢谢你今天陪我。 (Xièxie nǐ jīntiān péi wǒ.)\n\n✗ 那我们约几点？ (Nà wǒmen yuē jǐ diǎn?) — \"So what time should we meet?\". This belongs to Proposing a Time and Place — used to negotiate the specific time and location of a meet-up, or to leave the choice up to the other person, not this context.\nSimilar chunks:\n- 你定地方吧，我都可以。 (Nǐ dìng dìfang ba, wǒ dōu kěyǐ.)\n- 就约在地铁站门口吧。 (Jiù yuē zài dìtiězhàn ménkǒu ba.)\n- 下午三点怎么样？ (Xiàwǔ sān diǎn zěnmeyàng?)\n\n✗ 到时候我们老地方见。 (Dào shíhou wǒmen lǎo dìfang jiàn.) — \"Let's meet at our usual spot\". This belongs to Confirming Plans — used to finalize a plan, remind the other person not to forget it, or confirm arrival on the day, not this context.\nSimilar chunks:\n- 到时候别忘了。 (Dào shíhou bié wàng le.)\n- 那就这么说定了。 (Nà jiù zhème shuōdìng le.)\n- 就这么说定了，别爽约啊。 (Jiù zhème shuōdìng le, bié shuǎngyuē a.)"
     }
   ]
 }

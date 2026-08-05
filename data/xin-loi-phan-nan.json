@@ -6,29 +6,29 @@
       "id": 1,
       "ka": "social-culture",
       "kaName": "Social & Culture",
-      "question": "You've made a mistake or caused an inconvenience and need to apologize. Which chunk fits best?",
+      "question": "You're a little unhappy about something but want to express it tactfully, without sounding too harsh. Which chunk fits best?",
       "options": {
-        "A": "这样是不是不太合适？ (Zhèyàng shì bú shì bú tài héshì?)",
-        "B": "这不是什么大事。 (Zhè bú shì shénme dàshì.)",
+        "A": "这个订单好像出错了。 (Zhège dìngdān hǎoxiàng chūcuò le.)",
+        "B": "可以退换吗？ (Kěyǐ tuìhuàn ma?)",
         "C": "我不是故意挑毛病，只是想提醒你一下。 (Wǒ bú shì gùyì tiāo máobìng, zhǐ shì xiǎng tíxǐng nǐ yíxià.)",
         "D": "真的很抱歉。 (Zhēn de hěn bàoqiàn.)"
       },
-      "correct": "D",
-      "explanation": "✗ 这样是不是不太合适？ (Zhèyàng shì bú shì bú tài héshì?) — \"Isn't this maybe not quite appropriate?\". This belongs to Expressing Mild Dissatisfaction Politely — used to express mild dissatisfaction in a polite, face-saving way, not this context.\nSimilar chunks:\n- 可以麻烦你注意一下吗？ (Kěyǐ máfan nǐ zhùyì yíxià ma?)\n- 我不是故意挑毛病，只是想提醒你一下。 (Wǒ bú shì gùyì tiāo máobìng, zhǐ shì xiǎng tíxǐng nǐ yíxià.)\n\n✗ 这不是什么大事。 (Zhè bú shì shénme dàshì.) — \"It's not a big deal\". This belongs to Accepting an Apology — used when accepting someone's apology and reassuring them, not this context.\nSimilar chunks:\n- 谁都会犯错。 (Shéi dōu huì fàn cuò.)\n- 没关系，别放在心上。 (Méi guānxi, bié fàng zài xīn shàng.)\n\n✗ 我不是故意挑毛病，只是想提醒你一下。 (Wǒ bú shì gùyì tiāo máobìng, zhǐ shì xiǎng tíxǐng nǐ yíxià.) — \"I don't mean to nitpick, I just want to give you a heads-up\". This belongs to Expressing Mild Dissatisfaction Politely — used to express mild dissatisfaction in a polite, face-saving way, not this context.\nSimilar chunks:\n- 可以麻烦你注意一下吗？ (Kěyǐ máfan nǐ zhùyì yíxià ma?)\n- 这样是不是不太合适？ (Zhèyàng shì bú shì bú tài héshì?)\n\n✓ Correct — 真的很抱歉。 (Zhēn de hěn bàoqiàn.) — \"I'm really sorry\". This is a chunk for Apologizing: used when apologizing for a mistake, delay, or inconvenience.\nSimilar chunks:\n- 是我的错，我向你道歉。 (Shì wǒ de cuò, wǒ xiàng nǐ dàoqiàn.)\n- 不好意思，让你久等了。 (Bù hǎoyìsi, ràng nǐ jiǔ děng le.)\n- 下次我一定注意。 (Xiàcì wǒ yídìng zhùyì.)"
+      "correct": "C",
+      "explanation": "✗ 这个订单好像出错了。 (Zhège dìngdān hǎoxiàng chūcuò le.) — \"This order seems to have an error\". This belongs to Raising a Problem — used when raising a problem or making a complaint about something, not this context.\nSimilar chunks:\n- 我要投诉一下这个服务。 (Wǒ yào tóusù yíxià zhège fúwù.)\n- 这个东西好像有问题。 (Zhège dōngxi hǎoxiàng yǒu wèntí.)\n- 我想反映一个情况。 (Wǒ xiǎng fǎnyìng yí ge qíngkuàng.)\n\n✗ 可以退换吗？ (Kěyǐ tuìhuàn ma?) — \"Can this be returned or exchanged?\". This belongs to Asking for a Resolution — used when asking how a problem will be resolved or what happens next, not this context.\nSimilar chunks:\n- 可以给我一个说法吗？ (Kěyǐ gěi wǒ yí ge shuōfa ma?)\n- 这个问题打算怎么解决？ (Zhège wèntí dǎsuàn zěnme jiějué?)\n- 这种情况一般怎么处理？ (Zhè zhǒng qíngkuàng yìbān zěnme chǔlǐ?)\n\n✓ Correct — 我不是故意挑毛病，只是想提醒你一下。 (Wǒ bú shì gùyì tiāo máobìng, zhǐ shì xiǎng tíxǐng nǐ yíxià.) — \"I don't mean to nitpick, I just want to give you a heads-up\". This is a chunk for Expressing Mild Dissatisfaction Politely: used to express mild dissatisfaction in a polite, face-saving way.\nSimilar chunks:\n- 说实话，我有点不太满意。 (Shuō shíhuà, wǒ yǒudiǎn bú tài mǎnyì.)\n- 这个可能需要再改进一下。 (Zhège kěnéng xūyào zài gǎijìn yíxià.)\n- 可以麻烦你注意一下吗？ (Kěyǐ máfan nǐ zhùyì yíxià ma?)\n\n✗ 真的很抱歉。 (Zhēn de hěn bàoqiàn.) — \"I'm really sorry\". This belongs to Apologizing — used when apologizing for a mistake, delay, or inconvenience, not this context.\nSimilar chunks:\n- 不好意思，让你久等了。 (Bù hǎoyìsi, ràng nǐ jiǔ děng le.)\n- 是我的错，我向你道歉。 (Shì wǒ de cuò, wǒ xiàng nǐ dàoqiàn.)\n- 给你添麻烦了。 (Gěi nǐ tiān máfan le.)"
     },
     {
       "id": 2,
       "ka": "social-culture",
       "kaName": "Social & Culture",
-      "question": "You've made a mistake or caused an inconvenience and need to apologize. Which chunk fits best?",
+      "question": "You're a little unhappy about something but want to express it tactfully, without sounding too harsh. Which chunk fits best?",
       "options": {
-        "A": "这跟我想的不一样。 (Zhè gēn wǒ xiǎng de bù yíyàng.)",
+        "A": "真的很抱歉。 (Zhēn de hěn bàoqiàn.)",
         "B": "下次我一定注意。 (Xiàcì wǒ yídìng zhùyì.)",
-        "C": "可以麻烦你注意一下吗？ (Kěyǐ máfan nǐ zhùyì yíxià ma?)",
-        "D": "什么时候能有结果？ (Shénme shíhou néng yǒu jiéguǒ?)"
+        "C": "这样是不是不太合适？ (Zhèyàng shì bú shì bú tài héshì?)",
+        "D": "可以给我一个说法吗？ (Kěyǐ gěi wǒ yí ge shuōfa ma?)"
       },
-      "correct": "B",
-      "explanation": "✗ 这跟我想的不一样。 (Zhè gēn wǒ xiǎng de bù yíyàng.) — \"This isn't what I expected\". This belongs to Raising a Problem — used when raising a problem or making a complaint about something, not this context.\nSimilar chunks:\n- 能不能帮我处理一下？ (Néng bù néng bāng wǒ chǔlǐ yíxià?)\n- 我想反映一个情况。 (Wǒ xiǎng fǎnyìng yí ge qíngkuàng.)\n- 这个东西好像有问题。 (Zhège dōngxi hǎoxiàng yǒu wèntí.)\n\n✓ Correct — 下次我一定注意。 (Xiàcì wǒ yídìng zhùyì.) — \"I'll definitely be careful next time\". This is a chunk for Apologizing: used when apologizing for a mistake, delay, or inconvenience.\nSimilar chunks:\n- 不好意思，让你久等了。 (Bù hǎoyìsi, ràng nǐ jiǔ děng le.)\n- 是我的错，我向你道歉。 (Shì wǒ de cuò, wǒ xiàng nǐ dàoqiàn.)\n- 真的很抱歉。 (Zhēn de hěn bàoqiàn.)\n\n✗ 可以麻烦你注意一下吗？ (Kěyǐ máfan nǐ zhùyì yíxià ma?) — \"Could I trouble you to pay a bit more attention to this?\". This belongs to Expressing Mild Dissatisfaction Politely — used to express mild dissatisfaction in a polite, face-saving way, not this context.\nSimilar chunks:\n- 我不是故意挑毛病，只是想提醒你一下。 (Wǒ bú shì gùyì tiāo máobìng, zhǐ shì xiǎng tíxǐng nǐ yíxià.)\n- 这样是不是不太合适？ (Zhèyàng shì bú shì bú tài héshì?)\n\n✗ 什么时候能有结果？ (Shénme shíhou néng yǒu jiéguǒ?) — \"When will there be a resolution?\". This belongs to Asking for a Resolution — used when asking how a problem will be resolved or what happens next, not this context.\nSimilar chunks:\n- 可以退换吗？ (Kěyǐ tuìhuàn ma?)\n- 这个问题打算怎么解决？ (Zhège wèntí dǎsuàn zěnme jiějué?)"
+      "correct": "C",
+      "explanation": "✗ 真的很抱歉。 (Zhēn de hěn bàoqiàn.) — \"I'm really sorry\". This belongs to Apologizing — used when apologizing for a mistake, delay, or inconvenience, not this context.\nSimilar chunks:\n- 不好意思，让你久等了。 (Bù hǎoyìsi, ràng nǐ jiǔ děng le.)\n- 给你添麻烦了。 (Gěi nǐ tiān máfan le.)\n- 我马上处理，非常抱歉。 (Wǒ mǎshàng chǔlǐ, fēicháng bàoqiàn.)\n\n✗ 下次我一定注意。 (Xiàcì wǒ yídìng zhùyì.) — \"I'll definitely be careful next time\". This belongs to Apologizing — used when apologizing for a mistake, delay, or inconvenience, not this context.\nSimilar chunks:\n- 给你添麻烦了。 (Gěi nǐ tiān máfan le.)\n- 我马上处理，非常抱歉。 (Wǒ mǎshàng chǔlǐ, fēicháng bàoqiàn.)\n- 是我的错，我向你道歉。 (Shì wǒ de cuò, wǒ xiàng nǐ dàoqiàn.)\n\n✓ Correct — 这样是不是不太合适？ (Zhèyàng shì bú shì bú tài héshì?) — \"Isn't this maybe not quite appropriate?\". This is a chunk for Expressing Mild Dissatisfaction Politely: used to express mild dissatisfaction in a polite, face-saving way.\nSimilar chunks:\n- 我不是故意挑毛病，只是想提醒你一下。 (Wǒ bú shì gùyì tiāo máobìng, zhǐ shì xiǎng tíxǐng nǐ yíxià.)\n- 说实话，我有点不太满意。 (Shuō shíhuà, wǒ yǒudiǎn bú tài mǎnyì.)\n- 这个可能需要再改进一下。 (Zhège kěnéng xūyào zài gǎijìn yíxià.)\n\n✗ 可以给我一个说法吗？ (Kěyǐ gěi wǒ yí ge shuōfa ma?) — \"Could you give me an explanation?\". This belongs to Asking for a Resolution — used when asking how a problem will be resolved or what happens next, not this context.\nSimilar chunks:\n- 可以退换吗？ (Kěyǐ tuìhuàn ma?)\n- 这个问题打算怎么解决？ (Zhège wèntí dǎsuàn zěnme jiějué?)\n- 这种情况一般怎么处理？ (Zhè zhǒng qíngkuàng yìbān zěnme chǔlǐ?)"
     },
     {
       "id": 3,
@@ -36,13 +36,13 @@
       "kaName": "Social & Culture",
       "question": "Someone has apologized to you and you want to reassure them it's fine. Which chunk fits best?",
       "options": {
-        "A": "这跟我想的不一样。 (Zhè gēn wǒ xiǎng de bù yíyàng.)",
-        "B": "这不是什么大事。 (Zhè bú shì shénme dàshì.)",
-        "C": "我不是故意挑毛病，只是想提醒你一下。 (Wǒ bú shì gùyì tiāo máobìng, zhǐ shì xiǎng tíxǐng nǐ yíxià.)",
-        "D": "可以退换吗？ (Kěyǐ tuìhuàn ma?)"
+        "A": "谁都会犯错。 (Shéi dōu huì fàn cuò.)",
+        "B": "我不是故意挑毛病，只是想提醒你一下。 (Wǒ bú shì gùyì tiāo máobìng, zhǐ shì xiǎng tíxǐng nǐ yíxià.)",
+        "C": "可以退换吗？ (Kěyǐ tuìhuàn ma?)",
+        "D": "这个问题打算怎么解决？ (Zhège wèntí dǎsuàn zěnme jiějué?)"
       },
-      "correct": "B",
-      "explanation": "✗ 这跟我想的不一样。 (Zhè gēn wǒ xiǎng de bù yíyàng.) — \"This isn't what I expected\". This belongs to Raising a Problem — used when raising a problem or making a complaint about something, not this context.\nSimilar chunks:\n- 我想反映一个情况。 (Wǒ xiǎng fǎnyìng yí ge qíngkuàng.)\n- 能不能帮我处理一下？ (Néng bù néng bāng wǒ chǔlǐ yíxià?)\n- 这个东西好像有问题。 (Zhège dōngxi hǎoxiàng yǒu wèntí.)\n\n✓ Correct — 这不是什么大事。 (Zhè bú shì shénme dàshì.) — \"It's not a big deal\". This is a chunk for Accepting an Apology: used when accepting someone's apology and reassuring them.\nSimilar chunks:\n- 没关系，别放在心上。 (Méi guānxi, bié fàng zài xīn shàng.)\n- 谁都会犯错。 (Shéi dōu huì fàn cuò.)\n\n✗ 我不是故意挑毛病，只是想提醒你一下。 (Wǒ bú shì gùyì tiāo máobìng, zhǐ shì xiǎng tíxǐng nǐ yíxià.) — \"I don't mean to nitpick, I just want to give you a heads-up\". This belongs to Expressing Mild Dissatisfaction Politely — used to express mild dissatisfaction in a polite, face-saving way, not this context.\nSimilar chunks:\n- 可以麻烦你注意一下吗？ (Kěyǐ máfan nǐ zhùyì yíxià ma?)\n- 这样是不是不太合适？ (Zhèyàng shì bú shì bú tài héshì?)\n\n✗ 可以退换吗？ (Kěyǐ tuìhuàn ma?) — \"Can this be returned or exchanged?\". This belongs to Asking for a Resolution — used when asking how a problem will be resolved or what happens next, not this context.\nSimilar chunks:\n- 什么时候能有结果？ (Shénme shíhou néng yǒu jiéguǒ?)\n- 这个问题打算怎么解决？ (Zhège wèntí dǎsuàn zěnme jiějué?)"
+      "correct": "A",
+      "explanation": "✓ Correct — 谁都会犯错。 (Shéi dōu huì fàn cuò.) — \"Everyone makes mistakes\". This is a chunk for Accepting an Apology: used when accepting someone's apology and reassuring them.\nSimilar chunks:\n- 这不是什么大事。 (Zhè bú shì shénme dàshì.)\n- 下次注意就好了。 (Xiàcì zhùyì jiù hǎo le.)\n- 没关系，别放在心上。 (Méi guānxi, bié fàng zài xīn shàng.)\n\n✗ 我不是故意挑毛病，只是想提醒你一下。 (Wǒ bú shì gùyì tiāo máobìng, zhǐ shì xiǎng tíxǐng nǐ yíxià.) — \"I don't mean to nitpick, I just want to give you a heads-up\". This belongs to Expressing Mild Dissatisfaction Politely — used to express mild dissatisfaction in a polite, face-saving way, not this context.\nSimilar chunks:\n- 可以麻烦你注意一下吗？ (Kěyǐ máfan nǐ zhùyì yíxià ma?)\n- 说实话，我有点不太满意。 (Shuō shíhuà, wǒ yǒudiǎn bú tài mǎnyì.)\n- 这样是不是不太合适？ (Zhèyàng shì bú shì bú tài héshì?)\n\n✗ 可以退换吗？ (Kěyǐ tuìhuàn ma?) — \"Can this be returned or exchanged?\". This belongs to Asking for a Resolution — used when asking how a problem will be resolved or what happens next, not this context.\nSimilar chunks:\n- 什么时候能有结果？ (Shénme shíhou néng yǒu jiéguǒ?)\n- 可以给我一个说法吗？ (Kěyǐ gěi wǒ yí ge shuōfa ma?)\n- 这种情况一般怎么处理？ (Zhè zhǒng qíngkuàng yìbān zěnme chǔlǐ?)\n\n✗ 这个问题打算怎么解决？ (Zhège wèntí dǎsuàn zěnme jiějué?) — \"How do you plan to resolve this issue?\". This belongs to Asking for a Resolution — used when asking how a problem will be resolved or what happens next, not this context.\nSimilar chunks:\n- 什么时候能有结果？ (Shénme shíhou néng yǒu jiéguǒ?)\n- 可以退换吗？ (Kěyǐ tuìhuàn ma?)\n- 可以给我一个说法吗？ (Kěyǐ gěi wǒ yí ge shuōfa ma?)"
     },
     {
       "id": 4,
@@ -50,97 +50,125 @@
       "kaName": "Social & Culture",
       "question": "Someone has apologized to you and you want to reassure them it's fine. Which chunk fits best?",
       "options": {
-        "A": "下次我一定注意。 (Xiàcì wǒ yídìng zhùyì.)",
-        "B": "可以退换吗？ (Kěyǐ tuìhuàn ma?)",
-        "C": "没关系，别放在心上。 (Méi guānxi, bié fàng zài xīn shàng.)",
-        "D": "这个问题打算怎么解决？ (Zhège wèntí dǎsuàn zěnme jiějué?)"
+        "A": "可以麻烦你注意一下吗？ (Kěyǐ máfan nǐ zhùyì yíxià ma?)",
+        "B": "下次注意就好了。 (Xiàcì zhùyì jiù hǎo le.)",
+        "C": "给你添麻烦了。 (Gěi nǐ tiān máfan le.)",
+        "D": "是我的错，我向你道歉。 (Shì wǒ de cuò, wǒ xiàng nǐ dàoqiàn.)"
       },
-      "correct": "C",
-      "explanation": "✗ 下次我一定注意。 (Xiàcì wǒ yídìng zhùyì.) — \"I'll definitely be careful next time\". This belongs to Apologizing — used when apologizing for a mistake, delay, or inconvenience, not this context.\nSimilar chunks:\n- 真的很抱歉。 (Zhēn de hěn bàoqiàn.)\n- 是我的错，我向你道歉。 (Shì wǒ de cuò, wǒ xiàng nǐ dàoqiàn.)\n- 不好意思，让你久等了。 (Bù hǎoyìsi, ràng nǐ jiǔ děng le.)\n\n✗ 可以退换吗？ (Kěyǐ tuìhuàn ma?) — \"Can this be returned or exchanged?\". This belongs to Asking for a Resolution — used when asking how a problem will be resolved or what happens next, not this context.\nSimilar chunks:\n- 什么时候能有结果？ (Shénme shíhou néng yǒu jiéguǒ?)\n- 这个问题打算怎么解决？ (Zhège wèntí dǎsuàn zěnme jiějué?)\n\n✓ Correct — 没关系，别放在心上。 (Méi guānxi, bié fàng zài xīn shàng.) — \"It's fine, don't take it to heart\". This is a chunk for Accepting an Apology: used when accepting someone's apology and reassuring them.\nSimilar chunks:\n- 这不是什么大事。 (Zhè bú shì shénme dàshì.)\n- 谁都会犯错。 (Shéi dōu huì fàn cuò.)\n\n✗ 这个问题打算怎么解决？ (Zhège wèntí dǎsuàn zěnme jiějué?) — \"How do you plan to resolve this issue?\". This belongs to Asking for a Resolution — used when asking how a problem will be resolved or what happens next, not this context.\nSimilar chunks:\n- 什么时候能有结果？ (Shénme shíhou néng yǒu jiéguǒ?)\n- 可以退换吗？ (Kěyǐ tuìhuàn ma?)"
+      "correct": "B",
+      "explanation": "✗ 可以麻烦你注意一下吗？ (Kěyǐ máfan nǐ zhùyì yíxià ma?) — \"Could I trouble you to pay a bit more attention to this?\". This belongs to Expressing Mild Dissatisfaction Politely — used to express mild dissatisfaction in a polite, face-saving way, not this context.\nSimilar chunks:\n- 这样是不是不太合适？ (Zhèyàng shì bú shì bú tài héshì?)\n- 我不是故意挑毛病，只是想提醒你一下。 (Wǒ bú shì gùyì tiāo máobìng, zhǐ shì xiǎng tíxǐng nǐ yíxià.)\n- 这个可能需要再改进一下。 (Zhège kěnéng xūyào zài gǎijìn yíxià.)\n\n✓ Correct — 下次注意就好了。 (Xiàcì zhùyì jiù hǎo le.) — \"Just be more careful next time, it's fine\". This is a chunk for Accepting an Apology: used when accepting someone's apology and reassuring them.\nSimilar chunks:\n- 谁都会犯错。 (Shéi dōu huì fàn cuò.)\n- 没关系，别放在心上。 (Méi guānxi, bié fàng zài xīn shàng.)\n- 你不用太自责。 (Nǐ búyòng tài zìzé.)\n\n✗ 给你添麻烦了。 (Gěi nǐ tiān máfan le.) — \"I've caused you trouble\". This belongs to Apologizing — used when apologizing for a mistake, delay, or inconvenience, not this context.\nSimilar chunks:\n- 下次我一定注意。 (Xiàcì wǒ yídìng zhùyì.)\n- 不好意思，让你久等了。 (Bù hǎoyìsi, ràng nǐ jiǔ děng le.)\n- 是我的错，我向你道歉。 (Shì wǒ de cuò, wǒ xiàng nǐ dàoqiàn.)\n\n✗ 是我的错，我向你道歉。 (Shì wǒ de cuò, wǒ xiàng nǐ dàoqiàn.) — \"It's my fault, I apologize to you\". This belongs to Apologizing — used when apologizing for a mistake, delay, or inconvenience, not this context.\nSimilar chunks:\n- 下次我一定注意。 (Xiàcì wǒ yídìng zhùyì.)\n- 不好意思，让你久等了。 (Bù hǎoyìsi, ràng nǐ jiǔ děng le.)\n- 我马上处理，非常抱歉。 (Wǒ mǎshàng chǔlǐ, fēicháng bàoqiàn.)"
     },
     {
       "id": 5,
       "ka": "social-culture",
       "kaName": "Social & Culture",
-      "question": "You need to point out a problem or make a complaint, e.g. about a product or service. Which chunk fits best?",
+      "question": "You've made a mistake or caused an inconvenience and need to apologize. Which chunk fits best?",
       "options": {
-        "A": "我想反映一个情况。 (Wǒ xiǎng fǎnyìng yí ge qíngkuàng.)",
-        "B": "什么时候能有结果？ (Shénme shíhou néng yǒu jiéguǒ?)",
-        "C": "我不是故意挑毛病，只是想提醒你一下。 (Wǒ bú shì gùyì tiāo máobìng, zhǐ shì xiǎng tíxǐng nǐ yíxià.)",
-        "D": "这个问题打算怎么解决？ (Zhège wèntí dǎsuàn zěnme jiějué?)"
+        "A": "是我的错，我向你道歉。 (Shì wǒ de cuò, wǒ xiàng nǐ dàoqiàn.)",
+        "B": "我不是故意挑毛病，只是想提醒你一下。 (Wǒ bú shì gùyì tiāo máobìng, zhǐ shì xiǎng tíxǐng nǐ yíxià.)",
+        "C": "这个订单好像出错了。 (Zhège dìngdān hǎoxiàng chūcuò le.)",
+        "D": "这不是什么大事。 (Zhè bú shì shénme dàshì.)"
       },
       "correct": "A",
-      "explanation": "✓ Correct — 我想反映一个情况。 (Wǒ xiǎng fǎnyìng yí ge qíngkuàng.) — \"I'd like to raise an issue\". This is a chunk for Raising a Problem: used when raising a problem or making a complaint about something.\nSimilar chunks:\n- 能不能帮我处理一下？ (Néng bù néng bāng wǒ chǔlǐ yíxià?)\n- 这跟我想的不一样。 (Zhè gēn wǒ xiǎng de bù yíyàng.)\n- 这个东西好像有问题。 (Zhège dōngxi hǎoxiàng yǒu wèntí.)\n\n✗ 什么时候能有结果？ (Shénme shíhou néng yǒu jiéguǒ?) — \"When will there be a resolution?\". This belongs to Asking for a Resolution — used when asking how a problem will be resolved or what happens next, not this context.\nSimilar chunks:\n- 可以退换吗？ (Kěyǐ tuìhuàn ma?)\n- 这个问题打算怎么解决？ (Zhège wèntí dǎsuàn zěnme jiějué?)\n\n✗ 我不是故意挑毛病，只是想提醒你一下。 (Wǒ bú shì gùyì tiāo máobìng, zhǐ shì xiǎng tíxǐng nǐ yíxià.) — \"I don't mean to nitpick, I just want to give you a heads-up\". This belongs to Expressing Mild Dissatisfaction Politely — used to express mild dissatisfaction in a polite, face-saving way, not this context.\nSimilar chunks:\n- 可以麻烦你注意一下吗？ (Kěyǐ máfan nǐ zhùyì yíxià ma?)\n- 这样是不是不太合适？ (Zhèyàng shì bú shì bú tài héshì?)\n\n✗ 这个问题打算怎么解决？ (Zhège wèntí dǎsuàn zěnme jiějué?) — \"How do you plan to resolve this issue?\". This belongs to Asking for a Resolution — used when asking how a problem will be resolved or what happens next, not this context.\nSimilar chunks:\n- 可以退换吗？ (Kěyǐ tuìhuàn ma?)\n- 什么时候能有结果？ (Shénme shíhou néng yǒu jiéguǒ?)"
+      "explanation": "✓ Correct — 是我的错，我向你道歉。 (Shì wǒ de cuò, wǒ xiàng nǐ dàoqiàn.) — \"It's my fault, I apologize to you\". This is a chunk for Apologizing: used when apologizing for a mistake, delay, or inconvenience.\nSimilar chunks:\n- 不好意思，让你久等了。 (Bù hǎoyìsi, ràng nǐ jiǔ děng le.)\n- 下次我一定注意。 (Xiàcì wǒ yídìng zhùyì.)\n- 真的很抱歉。 (Zhēn de hěn bàoqiàn.)\n\n✗ 我不是故意挑毛病，只是想提醒你一下。 (Wǒ bú shì gùyì tiāo máobìng, zhǐ shì xiǎng tíxǐng nǐ yíxià.) — \"I don't mean to nitpick, I just want to give you a heads-up\". This belongs to Expressing Mild Dissatisfaction Politely — used to express mild dissatisfaction in a polite, face-saving way, not this context.\nSimilar chunks:\n- 说实话，我有点不太满意。 (Shuō shíhuà, wǒ yǒudiǎn bú tài mǎnyì.)\n- 这个可能需要再改进一下。 (Zhège kěnéng xūyào zài gǎijìn yíxià.)\n- 这样是不是不太合适？ (Zhèyàng shì bú shì bú tài héshì?)\n\n✗ 这个订单好像出错了。 (Zhège dìngdān hǎoxiàng chūcuò le.) — \"This order seems to have an error\". This belongs to Raising a Problem — used when raising a problem or making a complaint about something, not this context.\nSimilar chunks:\n- 能不能帮我处理一下？ (Néng bù néng bāng wǒ chǔlǐ yíxià?)\n- 我要投诉一下这个服务。 (Wǒ yào tóusù yíxià zhège fúwù.)\n- 这跟我想的不一样。 (Zhè gēn wǒ xiǎng de bù yíyàng.)\n\n✗ 这不是什么大事。 (Zhè bú shì shénme dàshì.) — \"It's not a big deal\". This belongs to Accepting an Apology — used when accepting someone's apology and reassuring them, not this context.\nSimilar chunks:\n- 谁都会犯错。 (Shéi dōu huì fàn cuò.)\n- 你不用太自责。 (Nǐ búyòng tài zìzé.)\n- 下次注意就好了。 (Xiàcì zhùyì jiù hǎo le.)"
     },
     {
       "id": 6,
       "ka": "social-culture",
       "kaName": "Social & Culture",
-      "question": "You need to point out a problem or make a complaint, e.g. about a product or service. Which chunk fits best?",
+      "question": "You've made a mistake or caused an inconvenience and need to apologize. Which chunk fits best?",
       "options": {
-        "A": "这样是不是不太合适？ (Zhèyàng shì bú shì bú tài héshì?)",
-        "B": "能不能帮我处理一下？ (Néng bù néng bāng wǒ chǔlǐ yíxià?)",
-        "C": "是我的错，我向你道歉。 (Shì wǒ de cuò, wǒ xiàng nǐ dàoqiàn.)",
-        "D": "这个问题打算怎么解决？ (Zhège wèntí dǎsuàn zěnme jiějué?)"
+        "A": "不好意思，让你久等了。 (Bù hǎoyìsi, ràng nǐ jiǔ děng le.)",
+        "B": "下次注意就好了。 (Xiàcì zhùyì jiù hǎo le.)",
+        "C": "这个订单好像出错了。 (Zhège dìngdān hǎoxiàng chūcuò le.)",
+        "D": "我不是故意挑毛病，只是想提醒你一下。 (Wǒ bú shì gùyì tiāo máobìng, zhǐ shì xiǎng tíxǐng nǐ yíxià.)"
       },
-      "correct": "B",
-      "explanation": "✗ 这样是不是不太合适？ (Zhèyàng shì bú shì bú tài héshì?) — \"Isn't this maybe not quite appropriate?\". This belongs to Expressing Mild Dissatisfaction Politely — used to express mild dissatisfaction in a polite, face-saving way, not this context.\nSimilar chunks:\n- 我不是故意挑毛病，只是想提醒你一下。 (Wǒ bú shì gùyì tiāo máobìng, zhǐ shì xiǎng tíxǐng nǐ yíxià.)\n- 可以麻烦你注意一下吗？ (Kěyǐ máfan nǐ zhùyì yíxià ma?)\n\n✓ Correct — 能不能帮我处理一下？ (Néng bù néng bāng wǒ chǔlǐ yíxià?) — \"Could you help me deal with this?\". This is a chunk for Raising a Problem: used when raising a problem or making a complaint about something.\nSimilar chunks:\n- 我想反映一个情况。 (Wǒ xiǎng fǎnyìng yí ge qíngkuàng.)\n- 这个东西好像有问题。 (Zhège dōngxi hǎoxiàng yǒu wèntí.)\n- 这跟我想的不一样。 (Zhè gēn wǒ xiǎng de bù yíyàng.)\n\n✗ 是我的错，我向你道歉。 (Shì wǒ de cuò, wǒ xiàng nǐ dàoqiàn.) — \"It's my fault, I apologize to you\". This belongs to Apologizing — used when apologizing for a mistake, delay, or inconvenience, not this context.\nSimilar chunks:\n- 真的很抱歉。 (Zhēn de hěn bàoqiàn.)\n- 下次我一定注意。 (Xiàcì wǒ yídìng zhùyì.)\n- 不好意思，让你久等了。 (Bù hǎoyìsi, ràng nǐ jiǔ děng le.)\n\n✗ 这个问题打算怎么解决？ (Zhège wèntí dǎsuàn zěnme jiějué?) — \"How do you plan to resolve this issue?\". This belongs to Asking for a Resolution — used when asking how a problem will be resolved or what happens next, not this context.\nSimilar chunks:\n- 可以退换吗？ (Kěyǐ tuìhuàn ma?)\n- 什么时候能有结果？ (Shénme shíhou néng yǒu jiéguǒ?)"
+      "correct": "A",
+      "explanation": "✓ Correct — 不好意思，让你久等了。 (Bù hǎoyìsi, ràng nǐ jiǔ děng le.) — \"Sorry to have kept you waiting so long\". This is a chunk for Apologizing: used when apologizing for a mistake, delay, or inconvenience.\nSimilar chunks:\n- 是我的错，我向你道歉。 (Shì wǒ de cuò, wǒ xiàng nǐ dàoqiàn.)\n- 真的很抱歉。 (Zhēn de hěn bàoqiàn.)\n- 下次我一定注意。 (Xiàcì wǒ yídìng zhùyì.)\n\n✗ 下次注意就好了。 (Xiàcì zhùyì jiù hǎo le.) — \"Just be more careful next time, it's fine\". This belongs to Accepting an Apology — used when accepting someone's apology and reassuring them, not this context.\nSimilar chunks:\n- 谁都会犯错。 (Shéi dōu huì fàn cuò.)\n- 这不是什么大事。 (Zhè bú shì shénme dàshì.)\n- 你不用太自责。 (Nǐ búyòng tài zìzé.)\n\n✗ 这个订单好像出错了。 (Zhège dìngdān hǎoxiàng chūcuò le.) — \"This order seems to have an error\". This belongs to Raising a Problem — used when raising a problem or making a complaint about something, not this context.\nSimilar chunks:\n- 我想反映一个情况。 (Wǒ xiǎng fǎnyìng yí ge qíngkuàng.)\n- 我要投诉一下这个服务。 (Wǒ yào tóusù yíxià zhège fúwù.)\n- 能不能帮我处理一下？ (Néng bù néng bāng wǒ chǔlǐ yíxià?)\n\n✗ 我不是故意挑毛病，只是想提醒你一下。 (Wǒ bú shì gùyì tiāo máobìng, zhǐ shì xiǎng tíxǐng nǐ yíxià.) — \"I don't mean to nitpick, I just want to give you a heads-up\". This belongs to Expressing Mild Dissatisfaction Politely — used to express mild dissatisfaction in a polite, face-saving way, not this context.\nSimilar chunks:\n- 这样是不是不太合适？ (Zhèyàng shì bú shì bú tài héshì?)\n- 这个可能需要再改进一下。 (Zhège kěnéng xūyào zài gǎijìn yíxià.)\n- 说实话，我有点不太满意。 (Shuō shíhuà, wǒ yǒudiǎn bú tài mǎnyì.)"
     },
     {
       "id": 7,
       "ka": "social-culture",
       "kaName": "Social & Culture",
-      "question": "You're a little unhappy about something but want to express it tactfully, without sounding too harsh. Which chunk fits best?",
+      "question": "You've made a mistake or caused an inconvenience and need to apologize. Which chunk fits best?",
       "options": {
-        "A": "这个东西好像有问题。 (Zhège dōngxi hǎoxiàng yǒu wèntí.)",
-        "B": "可以麻烦你注意一下吗？ (Kěyǐ máfan nǐ zhùyì yíxià ma?)",
-        "C": "这跟我想的不一样。 (Zhè gēn wǒ xiǎng de bù yíyàng.)",
-        "D": "下次我一定注意。 (Xiàcì wǒ yídìng zhùyì.)"
+        "A": "我要投诉一下这个服务。 (Wǒ yào tóusù yíxià zhège fúwù.)",
+        "B": "下次我一定注意。 (Xiàcì wǒ yídìng zhùyì.)",
+        "C": "这个可能需要再改进一下。 (Zhège kěnéng xūyào zài gǎijìn yíxià.)",
+        "D": "下次注意就好了。 (Xiàcì zhùyì jiù hǎo le.)"
       },
       "correct": "B",
-      "explanation": "✗ 这个东西好像有问题。 (Zhège dōngxi hǎoxiàng yǒu wèntí.) — \"This thing seems to have a problem\". This belongs to Raising a Problem — used when raising a problem or making a complaint about something, not this context.\nSimilar chunks:\n- 我想反映一个情况。 (Wǒ xiǎng fǎnyìng yí ge qíngkuàng.)\n- 这跟我想的不一样。 (Zhè gēn wǒ xiǎng de bù yíyàng.)\n- 能不能帮我处理一下？ (Néng bù néng bāng wǒ chǔlǐ yíxià?)\n\n✓ Correct — 可以麻烦你注意一下吗？ (Kěyǐ máfan nǐ zhùyì yíxià ma?) — \"Could I trouble you to pay a bit more attention to this?\". This is a chunk for Expressing Mild Dissatisfaction Politely: used to express mild dissatisfaction in a polite, face-saving way.\nSimilar chunks:\n- 这样是不是不太合适？ (Zhèyàng shì bú shì bú tài héshì?)\n- 我不是故意挑毛病，只是想提醒你一下。 (Wǒ bú shì gùyì tiāo máobìng, zhǐ shì xiǎng tíxǐng nǐ yíxià.)\n\n✗ 这跟我想的不一样。 (Zhè gēn wǒ xiǎng de bù yíyàng.) — \"This isn't what I expected\". This belongs to Raising a Problem — used when raising a problem or making a complaint about something, not this context.\nSimilar chunks:\n- 我想反映一个情况。 (Wǒ xiǎng fǎnyìng yí ge qíngkuàng.)\n- 这个东西好像有问题。 (Zhège dōngxi hǎoxiàng yǒu wèntí.)\n- 能不能帮我处理一下？ (Néng bù néng bāng wǒ chǔlǐ yíxià?)\n\n✗ 下次我一定注意。 (Xiàcì wǒ yídìng zhùyì.) — \"I'll definitely be careful next time\". This belongs to Apologizing — used when apologizing for a mistake, delay, or inconvenience, not this context.\nSimilar chunks:\n- 真的很抱歉。 (Zhēn de hěn bàoqiàn.)\n- 不好意思，让你久等了。 (Bù hǎoyìsi, ràng nǐ jiǔ děng le.)\n- 是我的错，我向你道歉。 (Shì wǒ de cuò, wǒ xiàng nǐ dàoqiàn.)"
+      "explanation": "✗ 我要投诉一下这个服务。 (Wǒ yào tóusù yíxià zhège fúwù.) — \"I'd like to file a complaint about this service\". This belongs to Raising a Problem — used when raising a problem or making a complaint about something, not this context.\nSimilar chunks:\n- 这跟我想的不一样。 (Zhè gēn wǒ xiǎng de bù yíyàng.)\n- 这个订单好像出错了。 (Zhège dìngdān hǎoxiàng chūcuò le.)\n- 这个东西好像有问题。 (Zhège dōngxi hǎoxiàng yǒu wèntí.)\n\n✓ Correct — 下次我一定注意。 (Xiàcì wǒ yídìng zhùyì.) — \"I'll definitely be careful next time\". This is a chunk for Apologizing: used when apologizing for a mistake, delay, or inconvenience.\nSimilar chunks:\n- 真的很抱歉。 (Zhēn de hěn bàoqiàn.)\n- 我马上处理，非常抱歉。 (Wǒ mǎshàng chǔlǐ, fēicháng bàoqiàn.)\n- 不好意思，让你久等了。 (Bù hǎoyìsi, ràng nǐ jiǔ děng le.)\n\n✗ 这个可能需要再改进一下。 (Zhège kěnéng xūyào zài gǎijìn yíxià.) — \"This could probably use some improvement\". This belongs to Expressing Mild Dissatisfaction Politely — used to express mild dissatisfaction in a polite, face-saving way, not this context.\nSimilar chunks:\n- 这样是不是不太合适？ (Zhèyàng shì bú shì bú tài héshì?)\n- 可以麻烦你注意一下吗？ (Kěyǐ máfan nǐ zhùyì yíxià ma?)\n- 我不是故意挑毛病，只是想提醒你一下。 (Wǒ bú shì gùyì tiāo máobìng, zhǐ shì xiǎng tíxǐng nǐ yíxià.)\n\n✗ 下次注意就好了。 (Xiàcì zhùyì jiù hǎo le.) — \"Just be more careful next time, it's fine\". This belongs to Accepting an Apology — used when accepting someone's apology and reassuring them, not this context.\nSimilar chunks:\n- 这不是什么大事。 (Zhè bú shì shénme dàshì.)\n- 你不用太自责。 (Nǐ búyòng tài zìzé.)\n- 没关系，别放在心上。 (Méi guānxi, bié fàng zài xīn shàng.)"
     },
     {
       "id": 8,
       "ka": "social-culture",
       "kaName": "Social & Culture",
-      "question": "You're a little unhappy about something but want to express it tactfully, without sounding too harsh. Which chunk fits best?",
+      "question": "You need to point out a problem or make a complaint, e.g. about a product or service. Which chunk fits best?",
       "options": {
-        "A": "谁都会犯错。 (Shéi dōu huì fàn cuò.)",
-        "B": "没关系，别放在心上。 (Méi guānxi, bié fàng zài xīn shàng.)",
-        "C": "不好意思，让你久等了。 (Bù hǎoyìsi, ràng nǐ jiǔ děng le.)",
-        "D": "我不是故意挑毛病，只是想提醒你一下。 (Wǒ bú shì gùyì tiāo máobìng, zhǐ shì xiǎng tíxǐng nǐ yíxià.)"
+        "A": "说实话，我有点不太满意。 (Shuō shíhuà, wǒ yǒudiǎn bú tài mǎnyì.)",
+        "B": "这个订单好像出错了。 (Zhège dìngdān hǎoxiàng chūcuò le.)",
+        "C": "没关系，别放在心上。 (Méi guānxi, bié fàng zài xīn shàng.)",
+        "D": "谁都会犯错。 (Shéi dōu huì fàn cuò.)"
       },
-      "correct": "D",
-      "explanation": "✗ 谁都会犯错。 (Shéi dōu huì fàn cuò.) — \"Everyone makes mistakes\". This belongs to Accepting an Apology — used when accepting someone's apology and reassuring them, not this context.\nSimilar chunks:\n- 这不是什么大事。 (Zhè bú shì shénme dàshì.)\n- 没关系，别放在心上。 (Méi guānxi, bié fàng zài xīn shàng.)\n\n✗ 没关系，别放在心上。 (Méi guānxi, bié fàng zài xīn shàng.) — \"It's fine, don't take it to heart\". This belongs to Accepting an Apology — used when accepting someone's apology and reassuring them, not this context.\nSimilar chunks:\n- 这不是什么大事。 (Zhè bú shì shénme dàshì.)\n- 谁都会犯错。 (Shéi dōu huì fàn cuò.)\n\n✗ 不好意思，让你久等了。 (Bù hǎoyìsi, ràng nǐ jiǔ děng le.) — \"Sorry to have kept you waiting so long\". This belongs to Apologizing — used when apologizing for a mistake, delay, or inconvenience, not this context.\nSimilar chunks:\n- 是我的错，我向你道歉。 (Shì wǒ de cuò, wǒ xiàng nǐ dàoqiàn.)\n- 下次我一定注意。 (Xiàcì wǒ yídìng zhùyì.)\n- 真的很抱歉。 (Zhēn de hěn bàoqiàn.)\n\n✓ Correct — 我不是故意挑毛病，只是想提醒你一下。 (Wǒ bú shì gùyì tiāo máobìng, zhǐ shì xiǎng tíxǐng nǐ yíxià.) — \"I don't mean to nitpick, I just want to give you a heads-up\". This is a chunk for Expressing Mild Dissatisfaction Politely: used to express mild dissatisfaction in a polite, face-saving way.\nSimilar chunks:\n- 可以麻烦你注意一下吗？ (Kěyǐ máfan nǐ zhùyì yíxià ma?)\n- 这样是不是不太合适？ (Zhèyàng shì bú shì bú tài héshì?)"
+      "correct": "B",
+      "explanation": "✗ 说实话，我有点不太满意。 (Shuō shíhuà, wǒ yǒudiǎn bú tài mǎnyì.) — \"To be honest, I'm a bit dissatisfied\". This belongs to Expressing Mild Dissatisfaction Politely — used to express mild dissatisfaction in a polite, face-saving way, not this context.\nSimilar chunks:\n- 这个可能需要再改进一下。 (Zhège kěnéng xūyào zài gǎijìn yíxià.)\n- 可以麻烦你注意一下吗？ (Kěyǐ máfan nǐ zhùyì yíxià ma?)\n- 这样是不是不太合适？ (Zhèyàng shì bú shì bú tài héshì?)\n\n✓ Correct — 这个订单好像出错了。 (Zhège dìngdān hǎoxiàng chūcuò le.) — \"This order seems to have an error\". This is a chunk for Raising a Problem: used when raising a problem or making a complaint about something.\nSimilar chunks:\n- 这个东西好像有问题。 (Zhège dōngxi hǎoxiàng yǒu wèntí.)\n- 能不能帮我处理一下？ (Néng bù néng bāng wǒ chǔlǐ yíxià?)\n- 我要投诉一下这个服务。 (Wǒ yào tóusù yíxià zhège fúwù.)\n\n✗ 没关系，别放在心上。 (Méi guānxi, bié fàng zài xīn shàng.) — \"It's fine, don't take it to heart\". This belongs to Accepting an Apology — used when accepting someone's apology and reassuring them, not this context.\nSimilar chunks:\n- 这不是什么大事。 (Zhè bú shì shénme dàshì.)\n- 你不用太自责。 (Nǐ búyòng tài zìzé.)\n- 下次注意就好了。 (Xiàcì zhùyì jiù hǎo le.)\n\n✗ 谁都会犯错。 (Shéi dōu huì fàn cuò.) — \"Everyone makes mistakes\". This belongs to Accepting an Apology — used when accepting someone's apology and reassuring them, not this context.\nSimilar chunks:\n- 没关系，别放在心上。 (Méi guānxi, bié fàng zài xīn shàng.)\n- 下次注意就好了。 (Xiàcì zhùyì jiù hǎo le.)\n- 你不用太自责。 (Nǐ búyòng tài zìzé.)"
     },
     {
       "id": 9,
       "ka": "social-culture",
       "kaName": "Social & Culture",
-      "question": "You want to know what will be done to fix the problem you've raised. Which chunk fits best?",
+      "question": "You need to point out a problem or make a complaint, e.g. about a product or service. Which chunk fits best?",
       "options": {
-        "A": "什么时候能有结果？ (Shénme shíhou néng yǒu jiéguǒ?)",
-        "B": "真的很抱歉。 (Zhēn de hěn bàoqiàn.)",
-        "C": "可以麻烦你注意一下吗？ (Kěyǐ máfan nǐ zhùyì yíxià ma?)",
-        "D": "这跟我想的不一样。 (Zhè gēn wǒ xiǎng de bù yíyàng.)"
+        "A": "下次注意就好了。 (Xiàcì zhùyì jiù hǎo le.)",
+        "B": "什么时候能有结果？ (Shénme shíhou néng yǒu jiéguǒ?)",
+        "C": "不好意思，让你久等了。 (Bù hǎoyìsi, ràng nǐ jiǔ děng le.)",
+        "D": "能不能帮我处理一下？ (Néng bù néng bāng wǒ chǔlǐ yíxià?)"
       },
-      "correct": "A",
-      "explanation": "✓ Correct — 什么时候能有结果？ (Shénme shíhou néng yǒu jiéguǒ?) — \"When will there be a resolution?\". This is a chunk for Asking for a Resolution: used when asking how a problem will be resolved or what happens next.\nSimilar chunks:\n- 可以退换吗？ (Kěyǐ tuìhuàn ma?)\n- 这个问题打算怎么解决？ (Zhège wèntí dǎsuàn zěnme jiějué?)\n\n✗ 真的很抱歉。 (Zhēn de hěn bàoqiàn.) — \"I'm really sorry\". This belongs to Apologizing — used when apologizing for a mistake, delay, or inconvenience, not this context.\nSimilar chunks:\n- 是我的错，我向你道歉。 (Shì wǒ de cuò, wǒ xiàng nǐ dàoqiàn.)\n- 下次我一定注意。 (Xiàcì wǒ yídìng zhùyì.)\n- 不好意思，让你久等了。 (Bù hǎoyìsi, ràng nǐ jiǔ děng le.)\n\n✗ 可以麻烦你注意一下吗？ (Kěyǐ máfan nǐ zhùyì yíxià ma?) — \"Could I trouble you to pay a bit more attention to this?\". This belongs to Expressing Mild Dissatisfaction Politely — used to express mild dissatisfaction in a polite, face-saving way, not this context.\nSimilar chunks:\n- 这样是不是不太合适？ (Zhèyàng shì bú shì bú tài héshì?)\n- 我不是故意挑毛病，只是想提醒你一下。 (Wǒ bú shì gùyì tiāo máobìng, zhǐ shì xiǎng tíxǐng nǐ yíxià.)\n\n✗ 这跟我想的不一样。 (Zhè gēn wǒ xiǎng de bù yíyàng.) — \"This isn't what I expected\". This belongs to Raising a Problem — used when raising a problem or making a complaint about something, not this context.\nSimilar chunks:\n- 能不能帮我处理一下？ (Néng bù néng bāng wǒ chǔlǐ yíxià?)\n- 这个东西好像有问题。 (Zhège dōngxi hǎoxiàng yǒu wèntí.)\n- 我想反映一个情况。 (Wǒ xiǎng fǎnyìng yí ge qíngkuàng.)"
+      "correct": "D",
+      "explanation": "✗ 下次注意就好了。 (Xiàcì zhùyì jiù hǎo le.) — \"Just be more careful next time, it's fine\". This belongs to Accepting an Apology — used when accepting someone's apology and reassuring them, not this context.\nSimilar chunks:\n- 谁都会犯错。 (Shéi dōu huì fàn cuò.)\n- 这不是什么大事。 (Zhè bú shì shénme dàshì.)\n- 你不用太自责。 (Nǐ búyòng tài zìzé.)\n\n✗ 什么时候能有结果？ (Shénme shíhou néng yǒu jiéguǒ?) — \"When will there be a resolution?\". This belongs to Asking for a Resolution — used when asking how a problem will be resolved or what happens next, not this context.\nSimilar chunks:\n- 可以退换吗？ (Kěyǐ tuìhuàn ma?)\n- 可以给我一个说法吗？ (Kěyǐ gěi wǒ yí ge shuōfa ma?)\n- 这种情况一般怎么处理？ (Zhè zhǒng qíngkuàng yìbān zěnme chǔlǐ?)\n\n✗ 不好意思，让你久等了。 (Bù hǎoyìsi, ràng nǐ jiǔ děng le.) — \"Sorry to have kept you waiting so long\". This belongs to Apologizing — used when apologizing for a mistake, delay, or inconvenience, not this context.\nSimilar chunks:\n- 是我的错，我向你道歉。 (Shì wǒ de cuò, wǒ xiàng nǐ dàoqiàn.)\n- 真的很抱歉。 (Zhēn de hěn bàoqiàn.)\n- 给你添麻烦了。 (Gěi nǐ tiān máfan le.)\n\n✓ Correct — 能不能帮我处理一下？ (Néng bù néng bāng wǒ chǔlǐ yíxià?) — \"Could you help me deal with this?\". This is a chunk for Raising a Problem: used when raising a problem or making a complaint about something.\nSimilar chunks:\n- 这个东西好像有问题。 (Zhège dōngxi hǎoxiàng yǒu wèntí.)\n- 这个订单好像出错了。 (Zhège dìngdān hǎoxiàng chūcuò le.)\n- 我要投诉一下这个服务。 (Wǒ yào tóusù yíxià zhège fúwù.)"
     },
     {
       "id": 10,
       "ka": "social-culture",
       "kaName": "Social & Culture",
-      "question": "You want to know what will be done to fix the problem you've raised. Which chunk fits best?",
+      "question": "You need to point out a problem or make a complaint, e.g. about a product or service. Which chunk fits best?",
       "options": {
-        "A": "我想反映一个情况。 (Wǒ xiǎng fǎnyìng yí ge qíngkuàng.)",
-        "B": "这个问题打算怎么解决？ (Zhège wèntí dǎsuàn zěnme jiějué?)",
-        "C": "这不是什么大事。 (Zhè bú shì shénme dàshì.)",
-        "D": "没关系，别放在心上。 (Méi guānxi, bié fàng zài xīn shàng.)"
+        "A": "这不是什么大事。 (Zhè bú shì shénme dàshì.)",
+        "B": "我要投诉一下这个服务。 (Wǒ yào tóusù yíxià zhège fúwù.)",
+        "C": "这个问题打算怎么解决？ (Zhège wèntí dǎsuàn zěnme jiějué?)",
+        "D": "我马上处理，非常抱歉。 (Wǒ mǎshàng chǔlǐ, fēicháng bàoqiàn.)"
       },
       "correct": "B",
-      "explanation": "✗ 我想反映一个情况。 (Wǒ xiǎng fǎnyìng yí ge qíngkuàng.) — \"I'd like to raise an issue\". This belongs to Raising a Problem — used when raising a problem or making a complaint about something, not this context.\nSimilar chunks:\n- 这个东西好像有问题。 (Zhège dōngxi hǎoxiàng yǒu wèntí.)\n- 这跟我想的不一样。 (Zhè gēn wǒ xiǎng de bù yíyàng.)\n- 能不能帮我处理一下？ (Néng bù néng bāng wǒ chǔlǐ yíxià?)\n\n✓ Correct — 这个问题打算怎么解决？ (Zhège wèntí dǎsuàn zěnme jiějué?) — \"How do you plan to resolve this issue?\". This is a chunk for Asking for a Resolution: used when asking how a problem will be resolved or what happens next.\nSimilar chunks:\n- 什么时候能有结果？ (Shénme shíhou néng yǒu jiéguǒ?)\n- 可以退换吗？ (Kěyǐ tuìhuàn ma?)\n\n✗ 这不是什么大事。 (Zhè bú shì shénme dàshì.) — \"It's not a big deal\". This belongs to Accepting an Apology — used when accepting someone's apology and reassuring them, not this context.\nSimilar chunks:\n- 没关系，别放在心上。 (Méi guānxi, bié fàng zài xīn shàng.)\n- 谁都会犯错。 (Shéi dōu huì fàn cuò.)\n\n✗ 没关系，别放在心上。 (Méi guānxi, bié fàng zài xīn shàng.) — \"It's fine, don't take it to heart\". This belongs to Accepting an Apology — used when accepting someone's apology and reassuring them, not this context.\nSimilar chunks:\n- 这不是什么大事。 (Zhè bú shì shénme dàshì.)\n- 谁都会犯错。 (Shéi dōu huì fàn cuò.)"
+      "explanation": "✗ 这不是什么大事。 (Zhè bú shì shénme dàshì.) — \"It's not a big deal\". This belongs to Accepting an Apology — used when accepting someone's apology and reassuring them, not this context.\nSimilar chunks:\n- 谁都会犯错。 (Shéi dōu huì fàn cuò.)\n- 没关系，别放在心上。 (Méi guānxi, bié fàng zài xīn shàng.)\n- 下次注意就好了。 (Xiàcì zhùyì jiù hǎo le.)\n\n✓ Correct — 我要投诉一下这个服务。 (Wǒ yào tóusù yíxià zhège fúwù.) — \"I'd like to file a complaint about this service\". This is a chunk for Raising a Problem: used when raising a problem or making a complaint about something.\nSimilar chunks:\n- 这跟我想的不一样。 (Zhè gēn wǒ xiǎng de bù yíyàng.)\n- 这个订单好像出错了。 (Zhège dìngdān hǎoxiàng chūcuò le.)\n- 这个东西好像有问题。 (Zhège dōngxi hǎoxiàng yǒu wèntí.)\n\n✗ 这个问题打算怎么解决？ (Zhège wèntí dǎsuàn zěnme jiějué?) — \"How do you plan to resolve this issue?\". This belongs to Asking for a Resolution — used when asking how a problem will be resolved or what happens next, not this context.\nSimilar chunks:\n- 这种情况一般怎么处理？ (Zhè zhǒng qíngkuàng yìbān zěnme chǔlǐ?)\n- 什么时候能有结果？ (Shénme shíhou néng yǒu jiéguǒ?)\n- 可以退换吗？ (Kěyǐ tuìhuàn ma?)\n\n✗ 我马上处理，非常抱歉。 (Wǒ mǎshàng chǔlǐ, fēicháng bàoqiàn.) — \"I'll deal with it right away, I'm very sorry\". This belongs to Apologizing — used when apologizing for a mistake, delay, or inconvenience, not this context.\nSimilar chunks:\n- 下次我一定注意。 (Xiàcì wǒ yídìng zhùyì.)\n- 真的很抱歉。 (Zhēn de hěn bàoqiàn.)\n- 是我的错，我向你道歉。 (Shì wǒ de cuò, wǒ xiàng nǐ dàoqiàn.)"
+    },
+    {
+      "id": 11,
+      "ka": "social-culture",
+      "kaName": "Social & Culture",
+      "question": "You want to know what will be done to fix the problem you've raised. Which chunk fits best?",
+      "options": {
+        "A": "下次注意就好了。 (Xiàcì zhùyì jiù hǎo le.)",
+        "B": "我要投诉一下这个服务。 (Wǒ yào tóusù yíxià zhège fúwù.)",
+        "C": "什么时候能有结果？ (Shénme shíhou néng yǒu jiéguǒ?)",
+        "D": "不好意思，让你久等了。 (Bù hǎoyìsi, ràng nǐ jiǔ děng le.)"
+      },
+      "correct": "C",
+      "explanation": "✗ 下次注意就好了。 (Xiàcì zhùyì jiù hǎo le.) — \"Just be more careful next time, it's fine\". This belongs to Accepting an Apology — used when accepting someone's apology and reassuring them, not this context.\nSimilar chunks:\n- 你不用太自责。 (Nǐ búyòng tài zìzé.)\n- 没关系，别放在心上。 (Méi guānxi, bié fàng zài xīn shàng.)\n- 这不是什么大事。 (Zhè bú shì shénme dàshì.)\n\n✗ 我要投诉一下这个服务。 (Wǒ yào tóusù yíxià zhège fúwù.) — \"I'd like to file a complaint about this service\". This belongs to Raising a Problem — used when raising a problem or making a complaint about something, not this context.\nSimilar chunks:\n- 这个订单好像出错了。 (Zhège dìngdān hǎoxiàng chūcuò le.)\n- 能不能帮我处理一下？ (Néng bù néng bāng wǒ chǔlǐ yíxià?)\n- 这跟我想的不一样。 (Zhè gēn wǒ xiǎng de bù yíyàng.)\n\n✓ Correct — 什么时候能有结果？ (Shénme shíhou néng yǒu jiéguǒ?) — \"When will there be a resolution?\". This is a chunk for Asking for a Resolution: used when asking how a problem will be resolved or what happens next.\nSimilar chunks:\n- 这个问题打算怎么解决？ (Zhège wèntí dǎsuàn zěnme jiějué?)\n- 可以给我一个说法吗？ (Kěyǐ gěi wǒ yí ge shuōfa ma?)\n- 可以退换吗？ (Kěyǐ tuìhuàn ma?)\n\n✗ 不好意思，让你久等了。 (Bù hǎoyìsi, ràng nǐ jiǔ děng le.) — \"Sorry to have kept you waiting so long\". This belongs to Apologizing — used when apologizing for a mistake, delay, or inconvenience, not this context.\nSimilar chunks:\n- 我马上处理，非常抱歉。 (Wǒ mǎshàng chǔlǐ, fēicháng bàoqiàn.)\n- 给你添麻烦了。 (Gěi nǐ tiān máfan le.)\n- 是我的错，我向你道歉。 (Shì wǒ de cuò, wǒ xiàng nǐ dàoqiàn.)"
+    },
+    {
+      "id": 12,
+      "ka": "social-culture",
+      "kaName": "Social & Culture",
+      "question": "You want to know what will be done to fix the problem you've raised. Which chunk fits best?",
+      "options": {
+        "A": "给你添麻烦了。 (Gěi nǐ tiān máfan le.)",
+        "B": "我要投诉一下这个服务。 (Wǒ yào tóusù yíxià zhège fúwù.)",
+        "C": "真的很抱歉。 (Zhēn de hěn bàoqiàn.)",
+        "D": "可以给我一个说法吗？ (Kěyǐ gěi wǒ yí ge shuōfa ma?)"
+      },
+      "correct": "D",
+      "explanation": "✗ 给你添麻烦了。 (Gěi nǐ tiān máfan le.) — \"I've caused you trouble\". This belongs to Apologizing — used when apologizing for a mistake, delay, or inconvenience, not this context.\nSimilar chunks:\n- 我马上处理，非常抱歉。 (Wǒ mǎshàng chǔlǐ, fēicháng bàoqiàn.)\n- 不好意思，让你久等了。 (Bù hǎoyìsi, ràng nǐ jiǔ děng le.)\n- 真的很抱歉。 (Zhēn de hěn bàoqiàn.)\n\n✗ 我要投诉一下这个服务。 (Wǒ yào tóusù yíxià zhège fúwù.) — \"I'd like to file a complaint about this service\". This belongs to Raising a Problem — used when raising a problem or making a complaint about something, not this context.\nSimilar chunks:\n- 我想反映一个情况。 (Wǒ xiǎng fǎnyìng yí ge qíngkuàng.)\n- 这个东西好像有问题。 (Zhège dōngxi hǎoxiàng yǒu wèntí.)\n- 能不能帮我处理一下？ (Néng bù néng bāng wǒ chǔlǐ yíxià?)\n\n✗ 真的很抱歉。 (Zhēn de hěn bàoqiàn.) — \"I'm really sorry\". This belongs to Apologizing — used when apologizing for a mistake, delay, or inconvenience, not this context.\nSimilar chunks:\n- 不好意思，让你久等了。 (Bù hǎoyìsi, ràng nǐ jiǔ děng le.)\n- 是我的错，我向你道歉。 (Shì wǒ de cuò, wǒ xiàng nǐ dàoqiàn.)\n- 给你添麻烦了。 (Gěi nǐ tiān máfan le.)\n\n✓ Correct — 可以给我一个说法吗？ (Kěyǐ gěi wǒ yí ge shuōfa ma?) — \"Could you give me an explanation?\". This is a chunk for Asking for a Resolution: used when asking how a problem will be resolved or what happens next.\nSimilar chunks:\n- 这个问题打算怎么解决？ (Zhège wèntí dǎsuàn zěnme jiějué?)\n- 这种情况一般怎么处理？ (Zhè zhǒng qíngkuàng yìbān zěnme chǔlǐ?)\n- 可以退换吗？ (Kěyǐ tuìhuàn ma?)"
     }
   ]
 }

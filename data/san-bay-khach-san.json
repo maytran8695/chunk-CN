@@ -6,85 +6,85 @@
       "id": 1,
       "ka": "everyday-practical",
       "kaName": "Everyday Practical",
-      "question": "You're at the airport checking in for a flight or going through security. Which chunk fits best?",
+      "question": "Something's wrong with your hotel room or you need something from the front desk. Which chunk fits best?",
       "options": {
-        "A": "可以再给我一条毛巾吗？ (Kěyǐ zài gěi wǒ yì tiáo máojīn ma?)",
-        "B": "我要办理登机手续。 (Wǒ yào bànlǐ dēngjī shǒuxù.)",
-        "C": "可以帮我叫辆出租车吗？ (Kěyǐ bāng wǒ jiào liàng chūzūchē ma?)",
-        "D": "我想换一个房间。 (Wǒ xiǎng huàn yí ge fángjiān.)"
+        "A": "房间可以升级吗？ (Fángjiān kěyǐ shēngjí ma?)",
+        "B": "附近有什么好玩的地方吗？ (Fùjìn yǒu shénme hǎowán de dìfang ma?)",
+        "C": "隔壁太吵了，能不能换个房间？ (Gébì tài chǎo le, néng bu néng huàn ge fángjiān?)",
+        "D": "安检口在哪儿？ (Ānjiǎnkǒu zài nǎr?)"
       },
-      "correct": "B",
-      "explanation": "✗ 可以再给我一条毛巾吗？ (Kěyǐ zài gěi wǒ yì tiáo máojīn ma?) — \"Could I get another towel?\". This belongs to Hotel Requests & Problems — used when requesting extra items or reporting a problem with the hotel room, not this context.\nSimilar chunks:\n- 空调好像坏了。 (Kōngtiáo hǎoxiàng huài le.)\n- 房间里没有热水。 (Fángjiān lǐ méiyǒu rè shuǐ.)\n- 我想换一个房间。 (Wǒ xiǎng huàn yí ge fángjiān.)\n\n✓ Correct — 我要办理登机手续。 (Wǒ yào bànlǐ dēngjī shǒuxù.) — \"I need to check in for my flight\". This is a chunk for At the Airport: used when checking in, going through security, or boarding at the airport.\nSimilar chunks:\n- 请问在哪里托运行李？ (Qǐngwèn zài nǎlǐ tuōyùn xíngli?)\n- 登机口是几号？ (Dēngjīkǒu shì jǐ hào?)\n- 航班延误了吗？ (Hángbān yánwù le ma?)\n\n✗ 可以帮我叫辆出租车吗？ (Kěyǐ bāng wǒ jiào liàng chūzūchē ma?) — \"Could you call a taxi for me?\". This belongs to Checking Out — used when checking out of a hotel or settling the bill, not this context.\nSimilar chunks:\n- 行李可以先寄存一下吗？ (Xíngli kěyǐ xiān jìcún yíxià ma?)\n- 这个费用是什么？ (Zhège fèiyòng shì shénme?)\n- 我要退房。 (Wǒ yào tuìfáng.)\n\n✗ 我想换一个房间。 (Wǒ xiǎng huàn yí ge fángjiān.) — \"I'd like to change rooms\". This belongs to Hotel Requests & Problems — used when requesting extra items or reporting a problem with the hotel room, not this context.\nSimilar chunks:\n- 房间里没有热水。 (Fángjiān lǐ méiyǒu rè shuǐ.)\n- 可以再给我一条毛巾吗？ (Kěyǐ zài gěi wǒ yì tiáo máojīn ma?)\n- 空调好像坏了。 (Kōngtiáo hǎoxiàng huài le.)"
+      "correct": "C",
+      "explanation": "✗ 房间可以升级吗？ (Fángjiān kěyǐ shēngjí ma?) — \"Can the room be upgraded?\". This belongs to Hotel Check-in — used when checking in, asking about, or requesting things at a hotel, not this context.\nSimilar chunks:\n- 早餐是几点到几点？ (Zǎocān shì jǐ diǎn dào jǐ diǎn?)\n- 我有预订，我姓阮。 (Wǒ yǒu yùdìng, wǒ xìng Ruǎn.)\n- 可以看一下您的护照吗？ (Kěyǐ kàn yíxià nín de hùzhào ma?)\n\n✗ 附近有什么好玩的地方吗？ (Fùjìn yǒu shénme hǎowán de dìfang ma?) — \"Is there anything fun to see nearby?\". This belongs to Local Transport & Sightseeing — used when asking about transportation options or nearby attractions while traveling, not this context.\nSimilar chunks:\n- 这附近有推荐的餐厅吗？ (Zhè fùjìn yǒu tuījiàn de cāntīng ma?)\n- 从这儿到市中心怎么走？ (Cóng zhèr dào shìzhōngxīn zěnme zǒu?)\n- 打车去机场大概多少钱？ (Dǎchē qù jīchǎng dàgài duōshao qián?)\n\n✓ Correct — 隔壁太吵了，能不能换个房间？ (Gébì tài chǎo le, néng bu néng huàn ge fángjiān?) — \"It's too noisy next door, could I switch rooms?\". This is a chunk for Hotel Requests & Problems: used when requesting extra items or reporting a problem with the hotel room.\nSimilar chunks:\n- 空调好像坏了。 (Kōngtiáo hǎoxiàng huài le.)\n- 可以再给我一条毛巾吗？ (Kěyǐ zài gěi wǒ yì tiáo máojīn ma?)\n- 网络连不上，能帮我看看吗？ (Wǎngluò lián bu shàng, néng bāng wǒ kànkan ma?)\n\n✗ 安检口在哪儿？ (Ānjiǎnkǒu zài nǎr?) — \"Where's the security checkpoint?\". This belongs to At the Airport — used when checking in, going through security, or boarding at the airport, not this context.\nSimilar chunks:\n- 航班延误了吗？ (Hángbān yánwù le ma?)\n- 请问在哪里托运行李？ (Qǐngwèn zài nǎlǐ tuōyùn xíngli?)\n- 我要办理登机手续。 (Wǒ yào bànlǐ dēngjī shǒuxù.)"
     },
     {
       "id": 2,
       "ka": "everyday-practical",
       "kaName": "Everyday Practical",
-      "question": "You're at the airport checking in for a flight or going through security. Which chunk fits best?",
+      "question": "Something's wrong with your hotel room or you need something from the front desk. Which chunk fits best?",
       "options": {
-        "A": "请问在哪里托运行李？ (Qǐngwèn zài nǎlǐ tuōyùn xíngli?)",
-        "B": "这个费用是什么？ (Zhège fèiyòng shì shénme?)",
-        "C": "可以帮我叫辆出租车吗？ (Kěyǐ bāng wǒ jiào liàng chūzūchē ma?)",
-        "D": "房间可以升级吗？ (Fángjiān kěyǐ shēngjí ma?)"
+        "A": "网络连不上，能帮我看看吗？ (Wǎngluò lián bu shàng, néng bāng wǒ kànkan ma?)",
+        "B": "安检口在哪儿？ (Ānjiǎnkǒu zài nǎr?)",
+        "C": "从这儿到市中心怎么走？ (Cóng zhèr dào shìzhōngxīn zěnme zǒu?)",
+        "D": "请问几点可以入住？ (Qǐngwèn jǐ diǎn kěyǐ rùzhù?)"
       },
       "correct": "A",
-      "explanation": "✓ Correct — 请问在哪里托运行李？ (Qǐngwèn zài nǎlǐ tuōyùn xíngli?) — \"Excuse me, where do I check my luggage?\". This is a chunk for At the Airport: used when checking in, going through security, or boarding at the airport.\nSimilar chunks:\n- 航班延误了吗？ (Hángbān yánwù le ma?)\n- 登机口是几号？ (Dēngjīkǒu shì jǐ hào?)\n- 我要办理登机手续。 (Wǒ yào bànlǐ dēngjī shǒuxù.)\n\n✗ 这个费用是什么？ (Zhège fèiyòng shì shénme?) — \"What is this charge for?\". This belongs to Checking Out — used when checking out of a hotel or settling the bill, not this context.\nSimilar chunks:\n- 可以帮我叫辆出租车吗？ (Kěyǐ bāng wǒ jiào liàng chūzūchē ma?)\n- 我要退房。 (Wǒ yào tuìfáng.)\n- 行李可以先寄存一下吗？ (Xíngli kěyǐ xiān jìcún yíxià ma?)\n\n✗ 可以帮我叫辆出租车吗？ (Kěyǐ bāng wǒ jiào liàng chūzūchē ma?) — \"Could you call a taxi for me?\". This belongs to Checking Out — used when checking out of a hotel or settling the bill, not this context.\nSimilar chunks:\n- 行李可以先寄存一下吗？ (Xíngli kěyǐ xiān jìcún yíxià ma?)\n- 我要退房。 (Wǒ yào tuìfáng.)\n- 这个费用是什么？ (Zhège fèiyòng shì shénme?)\n\n✗ 房间可以升级吗？ (Fángjiān kěyǐ shēngjí ma?) — \"Can the room be upgraded?\". This belongs to Hotel Check-in — used when checking in, asking about, or requesting things at a hotel, not this context.\nSimilar chunks:\n- 我有预订，我姓阮。 (Wǒ yǒu yùdìng, wǒ xìng Ruǎn.)\n- 可以看一下您的护照吗？ (Kěyǐ kàn yíxià nín de hùzhào ma?)\n- 请问几点可以入住？ (Qǐngwèn jǐ diǎn kěyǐ rùzhù?)"
+      "explanation": "✓ Correct — 网络连不上，能帮我看看吗？ (Wǎngluò lián bu shàng, néng bāng wǒ kànkan ma?) — \"The internet won't connect, could you take a look?\". This is a chunk for Hotel Requests & Problems: used when requesting extra items or reporting a problem with the hotel room.\nSimilar chunks:\n- 我想换一个房间。 (Wǒ xiǎng huàn yí ge fángjiān.)\n- 隔壁太吵了，能不能换个房间？ (Gébì tài chǎo le, néng bu néng huàn ge fángjiān?)\n- 空调好像坏了。 (Kōngtiáo hǎoxiàng huài le.)\n\n✗ 安检口在哪儿？ (Ānjiǎnkǒu zài nǎr?) — \"Where's the security checkpoint?\". This belongs to At the Airport — used when checking in, going through security, or boarding at the airport, not this context.\nSimilar chunks:\n- 我要办理登机手续。 (Wǒ yào bànlǐ dēngjī shǒuxù.)\n- 登机口是几号？ (Dēngjīkǒu shì jǐ hào?)\n- 我的行李超重了吗？ (Wǒ de xíngli chāozhòng le ma?)\n\n✗ 从这儿到市中心怎么走？ (Cóng zhèr dào shìzhōngxīn zěnme zǒu?) — \"How do I get from here to downtown?\". This belongs to Local Transport & Sightseeing — used when asking about transportation options or nearby attractions while traveling, not this context.\nSimilar chunks:\n- 附近有什么好玩的地方吗？ (Fùjìn yǒu shénme hǎowán de dìfang ma?)\n- 打车去机场大概多少钱？ (Dǎchē qù jīchǎng dàgài duōshao qián?)\n- 这附近有推荐的餐厅吗？ (Zhè fùjìn yǒu tuījiàn de cāntīng ma?)\n\n✗ 请问几点可以入住？ (Qǐngwèn jǐ diǎn kěyǐ rùzhù?) — \"What time can I check in?\". This belongs to Hotel Check-in — used when checking in, asking about, or requesting things at a hotel, not this context.\nSimilar chunks:\n- 房间可以升级吗？ (Fángjiān kěyǐ shēngjí ma?)\n- 有没有靠窗的房间？ (Yǒu méiyǒu kào chuāng de fángjiān?)\n- 早餐是几点到几点？ (Zǎocān shì jǐ diǎn dào jǐ diǎn?)"
     },
     {
       "id": 3,
       "ka": "everyday-practical",
       "kaName": "Everyday Practical",
-      "question": "You're checking into a hotel and need to sort out your room. Which chunk fits best?",
+      "question": "Something's wrong with your hotel room or you need something from the front desk. Which chunk fits best?",
       "options": {
-        "A": "可以再给我一条毛巾吗？ (Kěyǐ zài gěi wǒ yì tiáo máojīn ma?)",
-        "B": "我要退房。 (Wǒ yào tuìfáng.)",
-        "C": "请问几点可以入住？ (Qǐngwèn jǐ diǎn kěyǐ rùzhù?)",
-        "D": "登机口是几号？ (Dēngjīkǒu shì jǐ hào?)"
+        "A": "我想换一个房间。 (Wǒ xiǎng huàn yí ge fángjiān.)",
+        "B": "请问在哪里托运行李？ (Qǐngwèn zài nǎlǐ tuōyùn xíngli?)",
+        "C": "我要办理登机手续。 (Wǒ yào bànlǐ dēngjī shǒuxù.)",
+        "D": "行李可以先寄存一下吗？ (Xíngli kěyǐ xiān jìcún yíxià ma?)"
       },
-      "correct": "C",
-      "explanation": "✗ 可以再给我一条毛巾吗？ (Kěyǐ zài gěi wǒ yì tiáo máojīn ma?) — \"Could I get another towel?\". This belongs to Hotel Requests & Problems — used when requesting extra items or reporting a problem with the hotel room, not this context.\nSimilar chunks:\n- 我想换一个房间。 (Wǒ xiǎng huàn yí ge fángjiān.)\n- 房间里没有热水。 (Fángjiān lǐ méiyǒu rè shuǐ.)\n- 空调好像坏了。 (Kōngtiáo hǎoxiàng huài le.)\n\n✗ 我要退房。 (Wǒ yào tuìfáng.) — \"I'd like to check out\". This belongs to Checking Out — used when checking out of a hotel or settling the bill, not this context.\nSimilar chunks:\n- 可以帮我叫辆出租车吗？ (Kěyǐ bāng wǒ jiào liàng chūzūchē ma?)\n- 这个费用是什么？ (Zhège fèiyòng shì shénme?)\n- 行李可以先寄存一下吗？ (Xíngli kěyǐ xiān jìcún yíxià ma?)\n\n✓ Correct — 请问几点可以入住？ (Qǐngwèn jǐ diǎn kěyǐ rùzhù?) — \"What time can I check in?\". This is a chunk for Hotel Check-in: used when checking in, asking about, or requesting things at a hotel.\nSimilar chunks:\n- 可以看一下您的护照吗？ (Kěyǐ kàn yíxià nín de hùzhào ma?)\n- 我有预订，我姓阮。 (Wǒ yǒu yùdìng, wǒ xìng Ruǎn.)\n- 房间可以升级吗？ (Fángjiān kěyǐ shēngjí ma?)\n\n✗ 登机口是几号？ (Dēngjīkǒu shì jǐ hào?) — \"What's the boarding gate number?\". This belongs to At the Airport — used when checking in, going through security, or boarding at the airport, not this context.\nSimilar chunks:\n- 请问在哪里托运行李？ (Qǐngwèn zài nǎlǐ tuōyùn xíngli?)\n- 我要办理登机手续。 (Wǒ yào bànlǐ dēngjī shǒuxù.)\n- 航班延误了吗？ (Hángbān yánwù le ma?)"
+      "correct": "A",
+      "explanation": "✓ Correct — 我想换一个房间。 (Wǒ xiǎng huàn yí ge fángjiān.) — \"I'd like to change rooms\". This is a chunk for Hotel Requests & Problems: used when requesting extra items or reporting a problem with the hotel room.\nSimilar chunks:\n- 可以再给我一条毛巾吗？ (Kěyǐ zài gěi wǒ yì tiáo máojīn ma?)\n- 空调好像坏了。 (Kōngtiáo hǎoxiàng huài le.)\n- 网络连不上，能帮我看看吗？ (Wǎngluò lián bu shàng, néng bāng wǒ kànkan ma?)\n\n✗ 请问在哪里托运行李？ (Qǐngwèn zài nǎlǐ tuōyùn xíngli?) — \"Excuse me, where do I check my luggage?\". This belongs to At the Airport — used when checking in, going through security, or boarding at the airport, not this context.\nSimilar chunks:\n- 安检口在哪儿？ (Ānjiǎnkǒu zài nǎr?)\n- 我要办理登机手续。 (Wǒ yào bànlǐ dēngjī shǒuxù.)\n- 航班延误了吗？ (Hángbān yánwù le ma?)\n\n✗ 我要办理登机手续。 (Wǒ yào bànlǐ dēngjī shǒuxù.) — \"I need to check in for my flight\". This belongs to At the Airport — used when checking in, going through security, or boarding at the airport, not this context.\nSimilar chunks:\n- 请问在哪里托运行李？ (Qǐngwèn zài nǎlǐ tuōyùn xíngli?)\n- 登机口是几号？ (Dēngjīkǒu shì jǐ hào?)\n- 航班延误了吗？ (Hángbān yánwù le ma?)\n\n✗ 行李可以先寄存一下吗？ (Xíngli kěyǐ xiān jìcún yíxià ma?) — \"Could I leave my luggage here for now?\". This belongs to Checking Out — used when checking out of a hotel or settling the bill, not this context.\nSimilar chunks:\n- 可以帮我叫辆出租车吗？ (Kěyǐ bāng wǒ jiào liàng chūzūchē ma?)\n- 我要退房。 (Wǒ yào tuìfáng.)\n- 退房时间是几点？ (Tuìfáng shíjiān shì jǐ diǎn?)"
     },
     {
       "id": 4,
       "ka": "everyday-practical",
       "kaName": "Everyday Practical",
-      "question": "You're checking into a hotel and need to sort out your room. Which chunk fits best?",
+      "question": "You're at the airport checking in for a flight or going through security. Which chunk fits best?",
       "options": {
-        "A": "坐地铁方便吗？ (Zuò dìtiě fāngbiàn ma?)",
-        "B": "房间可以升级吗？ (Fángjiān kěyǐ shēngjí ma?)",
-        "C": "这个费用是什么？ (Zhège fèiyòng shì shénme?)",
-        "D": "可以帮我叫辆出租车吗？ (Kěyǐ bāng wǒ jiào liàng chūzūchē ma?)"
+        "A": "我有预订，我姓阮。 (Wǒ yǒu yùdìng, wǒ xìng Ruǎn.)",
+        "B": "安检口在哪儿？ (Ānjiǎnkǒu zài nǎr?)",
+        "C": "坐地铁方便吗？ (Zuò dìtiě fāngbiàn ma?)",
+        "D": "附近有什么好玩的地方吗？ (Fùjìn yǒu shénme hǎowán de dìfang ma?)"
       },
       "correct": "B",
-      "explanation": "✗ 坐地铁方便吗？ (Zuò dìtiě fāngbiàn ma?) — \"Is it convenient to take the subway?\". This belongs to Local Transport & Sightseeing — used when asking about transportation options or nearby attractions while traveling, not this context.\nSimilar chunks:\n- 从这儿到市中心怎么走？ (Cóng zhèr dào shìzhōngxīn zěnme zǒu?)\n- 附近有什么好玩的地方吗？ (Fùjìn yǒu shénme hǎowán de dìfang ma?)\n\n✓ Correct — 房间可以升级吗？ (Fángjiān kěyǐ shēngjí ma?) — \"Can the room be upgraded?\". This is a chunk for Hotel Check-in: used when checking in, asking about, or requesting things at a hotel.\nSimilar chunks:\n- 我有预订，我姓阮。 (Wǒ yǒu yùdìng, wǒ xìng Ruǎn.)\n- 可以看一下您的护照吗？ (Kěyǐ kàn yíxià nín de hùzhào ma?)\n- 请问几点可以入住？ (Qǐngwèn jǐ diǎn kěyǐ rùzhù?)\n\n✗ 这个费用是什么？ (Zhège fèiyòng shì shénme?) — \"What is this charge for?\". This belongs to Checking Out — used when checking out of a hotel or settling the bill, not this context.\nSimilar chunks:\n- 行李可以先寄存一下吗？ (Xíngli kěyǐ xiān jìcún yíxià ma?)\n- 可以帮我叫辆出租车吗？ (Kěyǐ bāng wǒ jiào liàng chūzūchē ma?)\n- 我要退房。 (Wǒ yào tuìfáng.)\n\n✗ 可以帮我叫辆出租车吗？ (Kěyǐ bāng wǒ jiào liàng chūzūchē ma?) — \"Could you call a taxi for me?\". This belongs to Checking Out — used when checking out of a hotel or settling the bill, not this context.\nSimilar chunks:\n- 我要退房。 (Wǒ yào tuìfáng.)\n- 行李可以先寄存一下吗？ (Xíngli kěyǐ xiān jìcún yíxià ma?)\n- 这个费用是什么？ (Zhège fèiyòng shì shénme?)"
+      "explanation": "✗ 我有预订，我姓阮。 (Wǒ yǒu yùdìng, wǒ xìng Ruǎn.) — \"I have a reservation, my surname is Nguyen\". This belongs to Hotel Check-in — used when checking in, asking about, or requesting things at a hotel, not this context.\nSimilar chunks:\n- 有没有靠窗的房间？ (Yǒu méiyǒu kào chuāng de fángjiān?)\n- 可以看一下您的护照吗？ (Kěyǐ kàn yíxià nín de hùzhào ma?)\n- 请问几点可以入住？ (Qǐngwèn jǐ diǎn kěyǐ rùzhù?)\n\n✓ Correct — 安检口在哪儿？ (Ānjiǎnkǒu zài nǎr?) — \"Where's the security checkpoint?\". This is a chunk for At the Airport: used when checking in, going through security, or boarding at the airport.\nSimilar chunks:\n- 航班延误了吗？ (Hángbān yánwù le ma?)\n- 我的行李超重了吗？ (Wǒ de xíngli chāozhòng le ma?)\n- 请问在哪里托运行李？ (Qǐngwèn zài nǎlǐ tuōyùn xíngli?)\n\n✗ 坐地铁方便吗？ (Zuò dìtiě fāngbiàn ma?) — \"Is it convenient to take the subway?\". This belongs to Local Transport & Sightseeing — used when asking about transportation options or nearby attractions while traveling, not this context.\nSimilar chunks:\n- 从这儿到市中心怎么走？ (Cóng zhèr dào shìzhōngxīn zěnme zǒu?)\n- 这附近有推荐的餐厅吗？ (Zhè fùjìn yǒu tuījiàn de cāntīng ma?)\n- 打车去机场大概多少钱？ (Dǎchē qù jīchǎng dàgài duōshao qián?)\n\n✗ 附近有什么好玩的地方吗？ (Fùjìn yǒu shénme hǎowán de dìfang ma?) — \"Is there anything fun to see nearby?\". This belongs to Local Transport & Sightseeing — used when asking about transportation options or nearby attractions while traveling, not this context.\nSimilar chunks:\n- 打车去机场大概多少钱？ (Dǎchē qù jīchǎng dàgài duōshao qián?)\n- 坐地铁方便吗？ (Zuò dìtiě fāngbiàn ma?)\n- 这附近有推荐的餐厅吗？ (Zhè fùjìn yǒu tuījiàn de cāntīng ma?)"
     },
     {
       "id": 5,
       "ka": "everyday-practical",
       "kaName": "Everyday Practical",
-      "question": "Something's wrong with your hotel room or you need something from the front desk. Which chunk fits best?",
+      "question": "You're at the airport checking in for a flight or going through security. Which chunk fits best?",
       "options": {
-        "A": "房间可以升级吗？ (Fángjiān kěyǐ shēngjí ma?)",
-        "B": "可以看一下您的护照吗？ (Kěyǐ kàn yíxià nín de hùzhào ma?)",
-        "C": "我要办理登机手续。 (Wǒ yào bànlǐ dēngjī shǒuxù.)",
-        "D": "可以再给我一条毛巾吗？ (Kěyǐ zài gěi wǒ yì tiáo máojīn ma?)"
+        "A": "空调好像坏了。 (Kōngtiáo hǎoxiàng huài le.)",
+        "B": "可以帮我叫辆出租车吗？ (Kěyǐ bāng wǒ jiào liàng chūzūchē ma?)",
+        "C": "可以再给我一条毛巾吗？ (Kěyǐ zài gěi wǒ yì tiáo máojīn ma?)",
+        "D": "我要办理登机手续。 (Wǒ yào bànlǐ dēngjī shǒuxù.)"
       },
       "correct": "D",
-      "explanation": "✗ 房间可以升级吗？ (Fángjiān kěyǐ shēngjí ma?) — \"Can the room be upgraded?\". This belongs to Hotel Check-in — used when checking in, asking about, or requesting things at a hotel, not this context.\nSimilar chunks:\n- 可以看一下您的护照吗？ (Kěyǐ kàn yíxià nín de hùzhào ma?)\n- 请问几点可以入住？ (Qǐngwèn jǐ diǎn kěyǐ rùzhù?)\n- 我有预订，我姓阮。 (Wǒ yǒu yùdìng, wǒ xìng Ruǎn.)\n\n✗ 可以看一下您的护照吗？ (Kěyǐ kàn yíxià nín de hùzhào ma?) — \"May I see your passport?\". This belongs to Hotel Check-in — used when checking in, asking about, or requesting things at a hotel, not this context.\nSimilar chunks:\n- 我有预订，我姓阮。 (Wǒ yǒu yùdìng, wǒ xìng Ruǎn.)\n- 请问几点可以入住？ (Qǐngwèn jǐ diǎn kěyǐ rùzhù?)\n- 房间可以升级吗？ (Fángjiān kěyǐ shēngjí ma?)\n\n✗ 我要办理登机手续。 (Wǒ yào bànlǐ dēngjī shǒuxù.) — \"I need to check in for my flight\". This belongs to At the Airport — used when checking in, going through security, or boarding at the airport, not this context.\nSimilar chunks:\n- 登机口是几号？ (Dēngjīkǒu shì jǐ hào?)\n- 请问在哪里托运行李？ (Qǐngwèn zài nǎlǐ tuōyùn xíngli?)\n- 航班延误了吗？ (Hángbān yánwù le ma?)\n\n✓ Correct — 可以再给我一条毛巾吗？ (Kěyǐ zài gěi wǒ yì tiáo máojīn ma?) — \"Could I get another towel?\". This is a chunk for Hotel Requests & Problems: used when requesting extra items or reporting a problem with the hotel room.\nSimilar chunks:\n- 房间里没有热水。 (Fángjiān lǐ méiyǒu rè shuǐ.)\n- 我想换一个房间。 (Wǒ xiǎng huàn yí ge fángjiān.)\n- 空调好像坏了。 (Kōngtiáo hǎoxiàng huài le.)"
+      "explanation": "✗ 空调好像坏了。 (Kōngtiáo hǎoxiàng huài le.) — \"The air conditioner seems to be broken\". This belongs to Hotel Requests & Problems — used when requesting extra items or reporting a problem with the hotel room, not this context.\nSimilar chunks:\n- 网络连不上，能帮我看看吗？ (Wǎngluò lián bu shàng, néng bāng wǒ kànkan ma?)\n- 房间里没有热水。 (Fángjiān lǐ méiyǒu rè shuǐ.)\n- 我想换一个房间。 (Wǒ xiǎng huàn yí ge fángjiān.)\n\n✗ 可以帮我叫辆出租车吗？ (Kěyǐ bāng wǒ jiào liàng chūzūchē ma?) — \"Could you call a taxi for me?\". This belongs to Checking Out — used when checking out of a hotel or settling the bill, not this context.\nSimilar chunks:\n- 这个费用是什么？ (Zhège fèiyòng shì shénme?)\n- 退房时间是几点？ (Tuìfáng shíjiān shì jǐ diǎn?)\n- 行李可以先寄存一下吗？ (Xíngli kěyǐ xiān jìcún yíxià ma?)\n\n✗ 可以再给我一条毛巾吗？ (Kěyǐ zài gěi wǒ yì tiáo máojīn ma?) — \"Could I get another towel?\". This belongs to Hotel Requests & Problems — used when requesting extra items or reporting a problem with the hotel room, not this context.\nSimilar chunks:\n- 我想换一个房间。 (Wǒ xiǎng huàn yí ge fángjiān.)\n- 隔壁太吵了，能不能换个房间？ (Gébì tài chǎo le, néng bu néng huàn ge fángjiān?)\n- 网络连不上，能帮我看看吗？ (Wǎngluò lián bu shàng, néng bāng wǒ kànkan ma?)\n\n✓ Correct — 我要办理登机手续。 (Wǒ yào bànlǐ dēngjī shǒuxù.) — \"I need to check in for my flight\". This is a chunk for At the Airport: used when checking in, going through security, or boarding at the airport.\nSimilar chunks:\n- 安检口在哪儿？ (Ānjiǎnkǒu zài nǎr?)\n- 航班延误了吗？ (Hángbān yánwù le ma?)\n- 我的行李超重了吗？ (Wǒ de xíngli chāozhòng le ma?)"
     },
     {
       "id": 6,
       "ka": "everyday-practical",
       "kaName": "Everyday Practical",
-      "question": "Something's wrong with your hotel room or you need something from the front desk. Which chunk fits best?",
+      "question": "You're at the airport checking in for a flight or going through security. Which chunk fits best?",
       "options": {
-        "A": "坐地铁方便吗？ (Zuò dìtiě fāngbiàn ma?)",
-        "B": "我想换一个房间。 (Wǒ xiǎng huàn yí ge fángjiān.)",
-        "C": "可以帮我叫辆出租车吗？ (Kěyǐ bāng wǒ jiào liàng chūzūchē ma?)",
-        "D": "航班延误了吗？ (Hángbān yánwù le ma?)"
+        "A": "空调好像坏了。 (Kōngtiáo hǎoxiàng huài le.)",
+        "B": "打车去机场大概多少钱？ (Dǎchē qù jīchǎng dàgài duōshao qián?)",
+        "C": "登机口是几号？ (Dēngjīkǒu shì jǐ hào?)",
+        "D": "我有预订，我姓阮。 (Wǒ yǒu yùdìng, wǒ xìng Ruǎn.)"
       },
-      "correct": "B",
-      "explanation": "✗ 坐地铁方便吗？ (Zuò dìtiě fāngbiàn ma?) — \"Is it convenient to take the subway?\". This belongs to Local Transport & Sightseeing — used when asking about transportation options or nearby attractions while traveling, not this context.\nSimilar chunks:\n- 附近有什么好玩的地方吗？ (Fùjìn yǒu shénme hǎowán de dìfang ma?)\n- 从这儿到市中心怎么走？ (Cóng zhèr dào shìzhōngxīn zěnme zǒu?)\n\n✓ Correct — 我想换一个房间。 (Wǒ xiǎng huàn yí ge fángjiān.) — \"I'd like to change rooms\". This is a chunk for Hotel Requests & Problems: used when requesting extra items or reporting a problem with the hotel room.\nSimilar chunks:\n- 可以再给我一条毛巾吗？ (Kěyǐ zài gěi wǒ yì tiáo máojīn ma?)\n- 房间里没有热水。 (Fángjiān lǐ méiyǒu rè shuǐ.)\n- 空调好像坏了。 (Kōngtiáo hǎoxiàng huài le.)\n\n✗ 可以帮我叫辆出租车吗？ (Kěyǐ bāng wǒ jiào liàng chūzūchē ma?) — \"Could you call a taxi for me?\". This belongs to Checking Out — used when checking out of a hotel or settling the bill, not this context.\nSimilar chunks:\n- 这个费用是什么？ (Zhège fèiyòng shì shénme?)\n- 我要退房。 (Wǒ yào tuìfáng.)\n- 行李可以先寄存一下吗？ (Xíngli kěyǐ xiān jìcún yíxià ma?)\n\n✗ 航班延误了吗？ (Hángbān yánwù le ma?) — \"Is the flight delayed?\". This belongs to At the Airport — used when checking in, going through security, or boarding at the airport, not this context.\nSimilar chunks:\n- 我要办理登机手续。 (Wǒ yào bànlǐ dēngjī shǒuxù.)\n- 请问在哪里托运行李？ (Qǐngwèn zài nǎlǐ tuōyùn xíngli?)\n- 登机口是几号？ (Dēngjīkǒu shì jǐ hào?)"
+      "correct": "C",
+      "explanation": "✗ 空调好像坏了。 (Kōngtiáo hǎoxiàng huài le.) — \"The air conditioner seems to be broken\". This belongs to Hotel Requests & Problems — used when requesting extra items or reporting a problem with the hotel room, not this context.\nSimilar chunks:\n- 房间里没有热水。 (Fángjiān lǐ méiyǒu rè shuǐ.)\n- 网络连不上，能帮我看看吗？ (Wǎngluò lián bu shàng, néng bāng wǒ kànkan ma?)\n- 我想换一个房间。 (Wǒ xiǎng huàn yí ge fángjiān.)\n\n✗ 打车去机场大概多少钱？ (Dǎchē qù jīchǎng dàgài duōshao qián?) — \"About how much would a taxi to the airport cost?\". This belongs to Local Transport & Sightseeing — used when asking about transportation options or nearby attractions while traveling, not this context.\nSimilar chunks:\n- 坐地铁方便吗？ (Zuò dìtiě fāngbiàn ma?)\n- 附近有什么好玩的地方吗？ (Fùjìn yǒu shénme hǎowán de dìfang ma?)\n- 这附近有推荐的餐厅吗？ (Zhè fùjìn yǒu tuījiàn de cāntīng ma?)\n\n✓ Correct — 登机口是几号？ (Dēngjīkǒu shì jǐ hào?) — \"What's the boarding gate number?\". This is a chunk for At the Airport: used when checking in, going through security, or boarding at the airport.\nSimilar chunks:\n- 请问在哪里托运行李？ (Qǐngwèn zài nǎlǐ tuōyùn xíngli?)\n- 安检口在哪儿？ (Ānjiǎnkǒu zài nǎr?)\n- 我要办理登机手续。 (Wǒ yào bànlǐ dēngjī shǒuxù.)\n\n✗ 我有预订，我姓阮。 (Wǒ yǒu yùdìng, wǒ xìng Ruǎn.) — \"I have a reservation, my surname is Nguyen\". This belongs to Hotel Check-in — used when checking in, asking about, or requesting things at a hotel, not this context.\nSimilar chunks:\n- 请问几点可以入住？ (Qǐngwèn jǐ diǎn kěyǐ rùzhù?)\n- 房间可以升级吗？ (Fángjiān kěyǐ shēngjí ma?)\n- 早餐是几点到几点？ (Zǎocān shì jǐ diǎn dào jǐ diǎn?)"
     },
     {
       "id": 7,
@@ -92,13 +92,13 @@
       "kaName": "Everyday Practical",
       "question": "You're checking out of the hotel and settling the bill. Which chunk fits best?",
       "options": {
-        "A": "请问几点可以入住？ (Qǐngwèn jǐ diǎn kěyǐ rùzhù?)",
-        "B": "我有预订，我姓阮。 (Wǒ yǒu yùdìng, wǒ xìng Ruǎn.)",
-        "C": "请问在哪里托运行李？ (Qǐngwèn zài nǎlǐ tuōyùn xíngli?)",
-        "D": "可以帮我叫辆出租车吗？ (Kěyǐ bāng wǒ jiào liàng chūzūchē ma?)"
+        "A": "附近有什么好玩的地方吗？ (Fùjìn yǒu shénme hǎowán de dìfang ma?)",
+        "B": "有没有靠窗的房间？ (Yǒu méiyǒu kào chuāng de fángjiān?)",
+        "C": "我要退房。 (Wǒ yào tuìfáng.)",
+        "D": "请问几点可以入住？ (Qǐngwèn jǐ diǎn kěyǐ rùzhù?)"
       },
-      "correct": "D",
-      "explanation": "✗ 请问几点可以入住？ (Qǐngwèn jǐ diǎn kěyǐ rùzhù?) — \"What time can I check in?\". This belongs to Hotel Check-in — used when checking in, asking about, or requesting things at a hotel, not this context.\nSimilar chunks:\n- 房间可以升级吗？ (Fángjiān kěyǐ shēngjí ma?)\n- 可以看一下您的护照吗？ (Kěyǐ kàn yíxià nín de hùzhào ma?)\n- 我有预订，我姓阮。 (Wǒ yǒu yùdìng, wǒ xìng Ruǎn.)\n\n✗ 我有预订，我姓阮。 (Wǒ yǒu yùdìng, wǒ xìng Ruǎn.) — \"I have a reservation, my surname is Nguyen\". This belongs to Hotel Check-in — used when checking in, asking about, or requesting things at a hotel, not this context.\nSimilar chunks:\n- 请问几点可以入住？ (Qǐngwèn jǐ diǎn kěyǐ rùzhù?)\n- 房间可以升级吗？ (Fángjiān kěyǐ shēngjí ma?)\n- 可以看一下您的护照吗？ (Kěyǐ kàn yíxià nín de hùzhào ma?)\n\n✗ 请问在哪里托运行李？ (Qǐngwèn zài nǎlǐ tuōyùn xíngli?) — \"Excuse me, where do I check my luggage?\". This belongs to At the Airport — used when checking in, going through security, or boarding at the airport, not this context.\nSimilar chunks:\n- 航班延误了吗？ (Hángbān yánwù le ma?)\n- 登机口是几号？ (Dēngjīkǒu shì jǐ hào?)\n- 我要办理登机手续。 (Wǒ yào bànlǐ dēngjī shǒuxù.)\n\n✓ Correct — 可以帮我叫辆出租车吗？ (Kěyǐ bāng wǒ jiào liàng chūzūchē ma?) — \"Could you call a taxi for me?\". This is a chunk for Checking Out: used when checking out of a hotel or settling the bill.\nSimilar chunks:\n- 这个费用是什么？ (Zhège fèiyòng shì shénme?)\n- 我要退房。 (Wǒ yào tuìfáng.)\n- 行李可以先寄存一下吗？ (Xíngli kěyǐ xiān jìcún yíxià ma?)"
+      "correct": "C",
+      "explanation": "✗ 附近有什么好玩的地方吗？ (Fùjìn yǒu shénme hǎowán de dìfang ma?) — \"Is there anything fun to see nearby?\". This belongs to Local Transport & Sightseeing — used when asking about transportation options or nearby attractions while traveling, not this context.\nSimilar chunks:\n- 打车去机场大概多少钱？ (Dǎchē qù jīchǎng dàgài duōshao qián?)\n- 坐地铁方便吗？ (Zuò dìtiě fāngbiàn ma?)\n- 这附近有推荐的餐厅吗？ (Zhè fùjìn yǒu tuījiàn de cāntīng ma?)\n\n✗ 有没有靠窗的房间？ (Yǒu méiyǒu kào chuāng de fángjiān?) — \"Do you have a room with a window view?\". This belongs to Hotel Check-in — used when checking in, asking about, or requesting things at a hotel, not this context.\nSimilar chunks:\n- 房间可以升级吗？ (Fángjiān kěyǐ shēngjí ma?)\n- 可以看一下您的护照吗？ (Kěyǐ kàn yíxià nín de hùzhào ma?)\n- 请问几点可以入住？ (Qǐngwèn jǐ diǎn kěyǐ rùzhù?)\n\n✓ Correct — 我要退房。 (Wǒ yào tuìfáng.) — \"I'd like to check out\". This is a chunk for Checking Out: used when checking out of a hotel or settling the bill.\nSimilar chunks:\n- 退房时间是几点？ (Tuìfáng shíjiān shì jǐ diǎn?)\n- 行李可以先寄存一下吗？ (Xíngli kěyǐ xiān jìcún yíxià ma?)\n- 可以帮我叫辆出租车吗？ (Kěyǐ bāng wǒ jiào liàng chūzūchē ma?)\n\n✗ 请问几点可以入住？ (Qǐngwèn jǐ diǎn kěyǐ rùzhù?) — \"What time can I check in?\". This belongs to Hotel Check-in — used when checking in, asking about, or requesting things at a hotel, not this context.\nSimilar chunks:\n- 早餐是几点到几点？ (Zǎocān shì jǐ diǎn dào jǐ diǎn?)\n- 有没有靠窗的房间？ (Yǒu méiyǒu kào chuāng de fángjiān?)\n- 房间可以升级吗？ (Fángjiān kěyǐ shēngjí ma?)"
     },
     {
       "id": 8,
@@ -106,41 +106,97 @@
       "kaName": "Everyday Practical",
       "question": "You're checking out of the hotel and settling the bill. Which chunk fits best?",
       "options": {
-        "A": "我要办理登机手续。 (Wǒ yào bànlǐ dēngjī shǒuxù.)",
-        "B": "请问在哪里托运行李？ (Qǐngwèn zài nǎlǐ tuōyùn xíngli?)",
-        "C": "房间可以升级吗？ (Fángjiān kěyǐ shēngjí ma?)",
-        "D": "这个费用是什么？ (Zhège fèiyòng shì shénme?)"
+        "A": "打车去机场大概多少钱？ (Dǎchē qù jīchǎng dàgài duōshao qián?)",
+        "B": "这个费用是什么？ (Zhège fèiyòng shì shénme?)",
+        "C": "房间里没有热水。 (Fángjiān lǐ méiyǒu rè shuǐ.)",
+        "D": "从这儿到市中心怎么走？ (Cóng zhèr dào shìzhōngxīn zěnme zǒu?)"
       },
-      "correct": "D",
-      "explanation": "✗ 我要办理登机手续。 (Wǒ yào bànlǐ dēngjī shǒuxù.) — \"I need to check in for my flight\". This belongs to At the Airport — used when checking in, going through security, or boarding at the airport, not this context.\nSimilar chunks:\n- 航班延误了吗？ (Hángbān yánwù le ma?)\n- 登机口是几号？ (Dēngjīkǒu shì jǐ hào?)\n- 请问在哪里托运行李？ (Qǐngwèn zài nǎlǐ tuōyùn xíngli?)\n\n✗ 请问在哪里托运行李？ (Qǐngwèn zài nǎlǐ tuōyùn xíngli?) — \"Excuse me, where do I check my luggage?\". This belongs to At the Airport — used when checking in, going through security, or boarding at the airport, not this context.\nSimilar chunks:\n- 登机口是几号？ (Dēngjīkǒu shì jǐ hào?)\n- 航班延误了吗？ (Hángbān yánwù le ma?)\n- 我要办理登机手续。 (Wǒ yào bànlǐ dēngjī shǒuxù.)\n\n✗ 房间可以升级吗？ (Fángjiān kěyǐ shēngjí ma?) — \"Can the room be upgraded?\". This belongs to Hotel Check-in — used when checking in, asking about, or requesting things at a hotel, not this context.\nSimilar chunks:\n- 可以看一下您的护照吗？ (Kěyǐ kàn yíxià nín de hùzhào ma?)\n- 我有预订，我姓阮。 (Wǒ yǒu yùdìng, wǒ xìng Ruǎn.)\n- 请问几点可以入住？ (Qǐngwèn jǐ diǎn kěyǐ rùzhù?)\n\n✓ Correct — 这个费用是什么？ (Zhège fèiyòng shì shénme?) — \"What is this charge for?\". This is a chunk for Checking Out: used when checking out of a hotel or settling the bill.\nSimilar chunks:\n- 可以帮我叫辆出租车吗？ (Kěyǐ bāng wǒ jiào liàng chūzūchē ma?)\n- 行李可以先寄存一下吗？ (Xíngli kěyǐ xiān jìcún yíxià ma?)\n- 我要退房。 (Wǒ yào tuìfáng.)"
+      "correct": "B",
+      "explanation": "✗ 打车去机场大概多少钱？ (Dǎchē qù jīchǎng dàgài duōshao qián?) — \"About how much would a taxi to the airport cost?\". This belongs to Local Transport & Sightseeing — used when asking about transportation options or nearby attractions while traveling, not this context.\nSimilar chunks:\n- 坐地铁方便吗？ (Zuò dìtiě fāngbiàn ma?)\n- 这附近有推荐的餐厅吗？ (Zhè fùjìn yǒu tuījiàn de cāntīng ma?)\n- 从这儿到市中心怎么走？ (Cóng zhèr dào shìzhōngxīn zěnme zǒu?)\n\n✓ Correct — 这个费用是什么？ (Zhège fèiyòng shì shénme?) — \"What is this charge for?\". This is a chunk for Checking Out: used when checking out of a hotel or settling the bill.\nSimilar chunks:\n- 可以晚点退房吗？ (Kěyǐ wǎndiǎn tuìfáng ma?)\n- 退房时间是几点？ (Tuìfáng shíjiān shì jǐ diǎn?)\n- 行李可以先寄存一下吗？ (Xíngli kěyǐ xiān jìcún yíxià ma?)\n\n✗ 房间里没有热水。 (Fángjiān lǐ méiyǒu rè shuǐ.) — \"There's no hot water in the room\". This belongs to Hotel Requests & Problems — used when requesting extra items or reporting a problem with the hotel room, not this context.\nSimilar chunks:\n- 隔壁太吵了，能不能换个房间？ (Gébì tài chǎo le, néng bu néng huàn ge fángjiān?)\n- 网络连不上，能帮我看看吗？ (Wǎngluò lián bu shàng, néng bāng wǒ kànkan ma?)\n- 可以再给我一条毛巾吗？ (Kěyǐ zài gěi wǒ yì tiáo máojīn ma?)\n\n✗ 从这儿到市中心怎么走？ (Cóng zhèr dào shìzhōngxīn zěnme zǒu?) — \"How do I get from here to downtown?\". This belongs to Local Transport & Sightseeing — used when asking about transportation options or nearby attractions while traveling, not this context.\nSimilar chunks:\n- 打车去机场大概多少钱？ (Dǎchē qù jīchǎng dàgài duōshao qián?)\n- 附近有什么好玩的地方吗？ (Fùjìn yǒu shénme hǎowán de dìfang ma?)\n- 坐地铁方便吗？ (Zuò dìtiě fāngbiàn ma?)"
     },
     {
       "id": 9,
       "ka": "everyday-practical",
       "kaName": "Everyday Practical",
-      "question": "You're asking hotel staff or locals about getting around or things to see nearby. Which chunk fits best?",
+      "question": "You're checking out of the hotel and settling the bill. Which chunk fits best?",
       "options": {
-        "A": "坐地铁方便吗？ (Zuò dìtiě fāngbiàn ma?)",
-        "B": "请问几点可以入住？ (Qǐngwèn jǐ diǎn kěyǐ rùzhù?)",
-        "C": "登机口是几号？ (Dēngjīkǒu shì jǐ hào?)",
-        "D": "我要退房。 (Wǒ yào tuìfáng.)"
+        "A": "隔壁太吵了，能不能换个房间？ (Gébì tài chǎo le, néng bu néng huàn ge fángjiān?)",
+        "B": "可以晚点退房吗？ (Kěyǐ wǎndiǎn tuìfáng ma?)",
+        "C": "房间可以升级吗？ (Fángjiān kěyǐ shēngjí ma?)",
+        "D": "附近有什么好玩的地方吗？ (Fùjìn yǒu shénme hǎowán de dìfang ma?)"
       },
-      "correct": "A",
-      "explanation": "✓ Correct — 坐地铁方便吗？ (Zuò dìtiě fāngbiàn ma?) — \"Is it convenient to take the subway?\". This is a chunk for Local Transport & Sightseeing: used when asking about transportation options or nearby attractions while traveling.\nSimilar chunks:\n- 从这儿到市中心怎么走？ (Cóng zhèr dào shìzhōngxīn zěnme zǒu?)\n- 附近有什么好玩的地方吗？ (Fùjìn yǒu shénme hǎowán de dìfang ma?)\n\n✗ 请问几点可以入住？ (Qǐngwèn jǐ diǎn kěyǐ rùzhù?) — \"What time can I check in?\". This belongs to Hotel Check-in — used when checking in, asking about, or requesting things at a hotel, not this context.\nSimilar chunks:\n- 可以看一下您的护照吗？ (Kěyǐ kàn yíxià nín de hùzhào ma?)\n- 房间可以升级吗？ (Fángjiān kěyǐ shēngjí ma?)\n- 我有预订，我姓阮。 (Wǒ yǒu yùdìng, wǒ xìng Ruǎn.)\n\n✗ 登机口是几号？ (Dēngjīkǒu shì jǐ hào?) — \"What's the boarding gate number?\". This belongs to At the Airport — used when checking in, going through security, or boarding at the airport, not this context.\nSimilar chunks:\n- 我要办理登机手续。 (Wǒ yào bànlǐ dēngjī shǒuxù.)\n- 请问在哪里托运行李？ (Qǐngwèn zài nǎlǐ tuōyùn xíngli?)\n- 航班延误了吗？ (Hángbān yánwù le ma?)\n\n✗ 我要退房。 (Wǒ yào tuìfáng.) — \"I'd like to check out\". This belongs to Checking Out — used when checking out of a hotel or settling the bill, not this context.\nSimilar chunks:\n- 可以帮我叫辆出租车吗？ (Kěyǐ bāng wǒ jiào liàng chūzūchē ma?)\n- 行李可以先寄存一下吗？ (Xíngli kěyǐ xiān jìcún yíxià ma?)\n- 这个费用是什么？ (Zhège fèiyòng shì shénme?)"
+      "correct": "B",
+      "explanation": "✗ 隔壁太吵了，能不能换个房间？ (Gébì tài chǎo le, néng bu néng huàn ge fángjiān?) — \"It's too noisy next door, could I switch rooms?\". This belongs to Hotel Requests & Problems — used when requesting extra items or reporting a problem with the hotel room, not this context.\nSimilar chunks:\n- 空调好像坏了。 (Kōngtiáo hǎoxiàng huài le.)\n- 网络连不上，能帮我看看吗？ (Wǎngluò lián bu shàng, néng bāng wǒ kànkan ma?)\n- 可以再给我一条毛巾吗？ (Kěyǐ zài gěi wǒ yì tiáo máojīn ma?)\n\n✓ Correct — 可以晚点退房吗？ (Kěyǐ wǎndiǎn tuìfáng ma?) — \"Can I check out a bit later?\". This is a chunk for Checking Out: used when checking out of a hotel or settling the bill.\nSimilar chunks:\n- 行李可以先寄存一下吗？ (Xíngli kěyǐ xiān jìcún yíxià ma?)\n- 可以帮我叫辆出租车吗？ (Kěyǐ bāng wǒ jiào liàng chūzūchē ma?)\n- 退房时间是几点？ (Tuìfáng shíjiān shì jǐ diǎn?)\n\n✗ 房间可以升级吗？ (Fángjiān kěyǐ shēngjí ma?) — \"Can the room be upgraded?\". This belongs to Hotel Check-in — used when checking in, asking about, or requesting things at a hotel, not this context.\nSimilar chunks:\n- 我有预订，我姓阮。 (Wǒ yǒu yùdìng, wǒ xìng Ruǎn.)\n- 早餐是几点到几点？ (Zǎocān shì jǐ diǎn dào jǐ diǎn?)\n- 请问几点可以入住？ (Qǐngwèn jǐ diǎn kěyǐ rùzhù?)\n\n✗ 附近有什么好玩的地方吗？ (Fùjìn yǒu shénme hǎowán de dìfang ma?) — \"Is there anything fun to see nearby?\". This belongs to Local Transport & Sightseeing — used when asking about transportation options or nearby attractions while traveling, not this context.\nSimilar chunks:\n- 坐地铁方便吗？ (Zuò dìtiě fāngbiàn ma?)\n- 这附近有推荐的餐厅吗？ (Zhè fùjìn yǒu tuījiàn de cāntīng ma?)\n- 打车去机场大概多少钱？ (Dǎchē qù jīchǎng dàgài duōshao qián?)"
     },
     {
       "id": 10,
       "ka": "everyday-practical",
       "kaName": "Everyday Practical",
-      "question": "You're asking hotel staff or locals about getting around or things to see nearby. Which chunk fits best?",
+      "question": "You're checking into a hotel and need to sort out your room. Which chunk fits best?",
       "options": {
-        "A": "房间可以升级吗？ (Fángjiān kěyǐ shēngjí ma?)",
-        "B": "航班延误了吗？ (Hángbān yánwù le ma?)",
-        "C": "从这儿到市中心怎么走？ (Cóng zhèr dào shìzhōngxīn zěnme zǒu?)",
-        "D": "我有预订，我姓阮。 (Wǒ yǒu yùdìng, wǒ xìng Ruǎn.)"
+        "A": "我要退房。 (Wǒ yào tuìfáng.)",
+        "B": "我要办理登机手续。 (Wǒ yào bànlǐ dēngjī shǒuxù.)",
+        "C": "早餐是几点到几点？ (Zǎocān shì jǐ diǎn dào jǐ diǎn?)",
+        "D": "坐地铁方便吗？ (Zuò dìtiě fāngbiàn ma?)"
       },
       "correct": "C",
-      "explanation": "✗ 房间可以升级吗？ (Fángjiān kěyǐ shēngjí ma?) — \"Can the room be upgraded?\". This belongs to Hotel Check-in — used when checking in, asking about, or requesting things at a hotel, not this context.\nSimilar chunks:\n- 请问几点可以入住？ (Qǐngwèn jǐ diǎn kěyǐ rùzhù?)\n- 可以看一下您的护照吗？ (Kěyǐ kàn yíxià nín de hùzhào ma?)\n- 我有预订，我姓阮。 (Wǒ yǒu yùdìng, wǒ xìng Ruǎn.)\n\n✗ 航班延误了吗？ (Hángbān yánwù le ma?) — \"Is the flight delayed?\". This belongs to At the Airport — used when checking in, going through security, or boarding at the airport, not this context.\nSimilar chunks:\n- 登机口是几号？ (Dēngjīkǒu shì jǐ hào?)\n- 我要办理登机手续。 (Wǒ yào bànlǐ dēngjī shǒuxù.)\n- 请问在哪里托运行李？ (Qǐngwèn zài nǎlǐ tuōyùn xíngli?)\n\n✓ Correct — 从这儿到市中心怎么走？ (Cóng zhèr dào shìzhōngxīn zěnme zǒu?) — \"How do I get from here to downtown?\". This is a chunk for Local Transport & Sightseeing: used when asking about transportation options or nearby attractions while traveling.\nSimilar chunks:\n- 坐地铁方便吗？ (Zuò dìtiě fāngbiàn ma?)\n- 附近有什么好玩的地方吗？ (Fùjìn yǒu shénme hǎowán de dìfang ma?)\n\n✗ 我有预订，我姓阮。 (Wǒ yǒu yùdìng, wǒ xìng Ruǎn.) — \"I have a reservation, my surname is Nguyen\". This belongs to Hotel Check-in — used when checking in, asking about, or requesting things at a hotel, not this context.\nSimilar chunks:\n- 房间可以升级吗？ (Fángjiān kěyǐ shēngjí ma?)\n- 可以看一下您的护照吗？ (Kěyǐ kàn yíxià nín de hùzhào ma?)\n- 请问几点可以入住？ (Qǐngwèn jǐ diǎn kěyǐ rùzhù?)"
+      "explanation": "✗ 我要退房。 (Wǒ yào tuìfáng.) — \"I'd like to check out\". This belongs to Checking Out — used when checking out of a hotel or settling the bill, not this context.\nSimilar chunks:\n- 行李可以先寄存一下吗？ (Xíngli kěyǐ xiān jìcún yíxià ma?)\n- 这个费用是什么？ (Zhège fèiyòng shì shénme?)\n- 可以晚点退房吗？ (Kěyǐ wǎndiǎn tuìfáng ma?)\n\n✗ 我要办理登机手续。 (Wǒ yào bànlǐ dēngjī shǒuxù.) — \"I need to check in for my flight\". This belongs to At the Airport — used when checking in, going through security, or boarding at the airport, not this context.\nSimilar chunks:\n- 航班延误了吗？ (Hángbān yánwù le ma?)\n- 请问在哪里托运行李？ (Qǐngwèn zài nǎlǐ tuōyùn xíngli?)\n- 安检口在哪儿？ (Ānjiǎnkǒu zài nǎr?)\n\n✓ Correct — 早餐是几点到几点？ (Zǎocān shì jǐ diǎn dào jǐ diǎn?) — \"What time is breakfast served?\". This is a chunk for Hotel Check-in: used when checking in, asking about, or requesting things at a hotel.\nSimilar chunks:\n- 请问几点可以入住？ (Qǐngwèn jǐ diǎn kěyǐ rùzhù?)\n- 可以看一下您的护照吗？ (Kěyǐ kàn yíxià nín de hùzhào ma?)\n- 有没有靠窗的房间？ (Yǒu méiyǒu kào chuāng de fángjiān?)\n\n✗ 坐地铁方便吗？ (Zuò dìtiě fāngbiàn ma?) — \"Is it convenient to take the subway?\". This belongs to Local Transport & Sightseeing — used when asking about transportation options or nearby attractions while traveling, not this context.\nSimilar chunks:\n- 这附近有推荐的餐厅吗？ (Zhè fùjìn yǒu tuījiàn de cāntīng ma?)\n- 打车去机场大概多少钱？ (Dǎchē qù jīchǎng dàgài duōshao qián?)\n- 附近有什么好玩的地方吗？ (Fùjìn yǒu shénme hǎowán de dìfang ma?)"
+    },
+    {
+      "id": 11,
+      "ka": "everyday-practical",
+      "kaName": "Everyday Practical",
+      "question": "You're checking into a hotel and need to sort out your room. Which chunk fits best?",
+      "options": {
+        "A": "我想换一个房间。 (Wǒ xiǎng huàn yí ge fángjiān.)",
+        "B": "坐地铁方便吗？ (Zuò dìtiě fāngbiàn ma?)",
+        "C": "安检口在哪儿？ (Ānjiǎnkǒu zài nǎr?)",
+        "D": "请问几点可以入住？ (Qǐngwèn jǐ diǎn kěyǐ rùzhù?)"
+      },
+      "correct": "D",
+      "explanation": "✗ 我想换一个房间。 (Wǒ xiǎng huàn yí ge fángjiān.) — \"I'd like to change rooms\". This belongs to Hotel Requests & Problems — used when requesting extra items or reporting a problem with the hotel room, not this context.\nSimilar chunks:\n- 网络连不上，能帮我看看吗？ (Wǎngluò lián bu shàng, néng bāng wǒ kànkan ma?)\n- 房间里没有热水。 (Fángjiān lǐ méiyǒu rè shuǐ.)\n- 可以再给我一条毛巾吗？ (Kěyǐ zài gěi wǒ yì tiáo máojīn ma?)\n\n✗ 坐地铁方便吗？ (Zuò dìtiě fāngbiàn ma?) — \"Is it convenient to take the subway?\". This belongs to Local Transport & Sightseeing — used when asking about transportation options or nearby attractions while traveling, not this context.\nSimilar chunks:\n- 从这儿到市中心怎么走？ (Cóng zhèr dào shìzhōngxīn zěnme zǒu?)\n- 附近有什么好玩的地方吗？ (Fùjìn yǒu shénme hǎowán de dìfang ma?)\n- 这附近有推荐的餐厅吗？ (Zhè fùjìn yǒu tuījiàn de cāntīng ma?)\n\n✗ 安检口在哪儿？ (Ānjiǎnkǒu zài nǎr?) — \"Where's the security checkpoint?\". This belongs to At the Airport — used when checking in, going through security, or boarding at the airport, not this context.\nSimilar chunks:\n- 航班延误了吗？ (Hángbān yánwù le ma?)\n- 请问在哪里托运行李？ (Qǐngwèn zài nǎlǐ tuōyùn xíngli?)\n- 我的行李超重了吗？ (Wǒ de xíngli chāozhòng le ma?)\n\n✓ Correct — 请问几点可以入住？ (Qǐngwèn jǐ diǎn kěyǐ rùzhù?) — \"What time can I check in?\". This is a chunk for Hotel Check-in: used when checking in, asking about, or requesting things at a hotel.\nSimilar chunks:\n- 早餐是几点到几点？ (Zǎocān shì jǐ diǎn dào jǐ diǎn?)\n- 房间可以升级吗？ (Fángjiān kěyǐ shēngjí ma?)\n- 有没有靠窗的房间？ (Yǒu méiyǒu kào chuāng de fángjiān?)"
+    },
+    {
+      "id": 12,
+      "ka": "everyday-practical",
+      "kaName": "Everyday Practical",
+      "question": "You're checking into a hotel and need to sort out your room. Which chunk fits best?",
+      "options": {
+        "A": "房间里没有热水。 (Fángjiān lǐ méiyǒu rè shuǐ.)",
+        "B": "我有预订，我姓阮。 (Wǒ yǒu yùdìng, wǒ xìng Ruǎn.)",
+        "C": "这个费用是什么？ (Zhège fèiyòng shì shénme?)",
+        "D": "行李可以先寄存一下吗？ (Xíngli kěyǐ xiān jìcún yíxià ma?)"
+      },
+      "correct": "B",
+      "explanation": "✗ 房间里没有热水。 (Fángjiān lǐ méiyǒu rè shuǐ.) — \"There's no hot water in the room\". This belongs to Hotel Requests & Problems — used when requesting extra items or reporting a problem with the hotel room, not this context.\nSimilar chunks:\n- 网络连不上，能帮我看看吗？ (Wǎngluò lián bu shàng, néng bāng wǒ kànkan ma?)\n- 空调好像坏了。 (Kōngtiáo hǎoxiàng huài le.)\n- 可以再给我一条毛巾吗？ (Kěyǐ zài gěi wǒ yì tiáo máojīn ma?)\n\n✓ Correct — 我有预订，我姓阮。 (Wǒ yǒu yùdìng, wǒ xìng Ruǎn.) — \"I have a reservation, my surname is Nguyen\". This is a chunk for Hotel Check-in: used when checking in, asking about, or requesting things at a hotel.\nSimilar chunks:\n- 可以看一下您的护照吗？ (Kěyǐ kàn yíxià nín de hùzhào ma?)\n- 有没有靠窗的房间？ (Yǒu méiyǒu kào chuāng de fángjiān?)\n- 请问几点可以入住？ (Qǐngwèn jǐ diǎn kěyǐ rùzhù?)\n\n✗ 这个费用是什么？ (Zhège fèiyòng shì shénme?) — \"What is this charge for?\". This belongs to Checking Out — used when checking out of a hotel or settling the bill, not this context.\nSimilar chunks:\n- 我要退房。 (Wǒ yào tuìfáng.)\n- 可以晚点退房吗？ (Kěyǐ wǎndiǎn tuìfáng ma?)\n- 行李可以先寄存一下吗？ (Xíngli kěyǐ xiān jìcún yíxià ma?)\n\n✗ 行李可以先寄存一下吗？ (Xíngli kěyǐ xiān jìcún yíxià ma?) — \"Could I leave my luggage here for now?\". This belongs to Checking Out — used when checking out of a hotel or settling the bill, not this context.\nSimilar chunks:\n- 退房时间是几点？ (Tuìfáng shíjiān shì jǐ diǎn?)\n- 这个费用是什么？ (Zhège fèiyòng shì shénme?)\n- 可以晚点退房吗？ (Kěyǐ wǎndiǎn tuìfáng ma?)"
+    },
+    {
+      "id": 13,
+      "ka": "everyday-practical",
+      "kaName": "Everyday Practical",
+      "question": "You're asking hotel staff or locals about getting around or things to see nearby. Which chunk fits best?",
+      "options": {
+        "A": "可以晚点退房吗？ (Kěyǐ wǎndiǎn tuìfáng ma?)",
+        "B": "空调好像坏了。 (Kōngtiáo hǎoxiàng huài le.)",
+        "C": "隔壁太吵了，能不能换个房间？ (Gébì tài chǎo le, néng bu néng huàn ge fángjiān?)",
+        "D": "附近有什么好玩的地方吗？ (Fùjìn yǒu shénme hǎowán de dìfang ma?)"
+      },
+      "correct": "D",
+      "explanation": "✗ 可以晚点退房吗？ (Kěyǐ wǎndiǎn tuìfáng ma?) — \"Can I check out a bit later?\". This belongs to Checking Out — used when checking out of a hotel or settling the bill, not this context.\nSimilar chunks:\n- 退房时间是几点？ (Tuìfáng shíjiān shì jǐ diǎn?)\n- 这个费用是什么？ (Zhège fèiyòng shì shénme?)\n- 我要退房。 (Wǒ yào tuìfáng.)\n\n✗ 空调好像坏了。 (Kōngtiáo hǎoxiàng huài le.) — \"The air conditioner seems to be broken\". This belongs to Hotel Requests & Problems — used when requesting extra items or reporting a problem with the hotel room, not this context.\nSimilar chunks:\n- 我想换一个房间。 (Wǒ xiǎng huàn yí ge fángjiān.)\n- 可以再给我一条毛巾吗？ (Kěyǐ zài gěi wǒ yì tiáo máojīn ma?)\n- 隔壁太吵了，能不能换个房间？ (Gébì tài chǎo le, néng bu néng huàn ge fángjiān?)\n\n✗ 隔壁太吵了，能不能换个房间？ (Gébì tài chǎo le, néng bu néng huàn ge fángjiān?) — \"It's too noisy next door, could I switch rooms?\". This belongs to Hotel Requests & Problems — used when requesting extra items or reporting a problem with the hotel room, not this context.\nSimilar chunks:\n- 房间里没有热水。 (Fángjiān lǐ méiyǒu rè shuǐ.)\n- 我想换一个房间。 (Wǒ xiǎng huàn yí ge fángjiān.)\n- 可以再给我一条毛巾吗？ (Kěyǐ zài gěi wǒ yì tiáo máojīn ma?)\n\n✓ Correct — 附近有什么好玩的地方吗？ (Fùjìn yǒu shénme hǎowán de dìfang ma?) — \"Is there anything fun to see nearby?\". This is a chunk for Local Transport & Sightseeing: used when asking about transportation options or nearby attractions while traveling.\nSimilar chunks:\n- 这附近有推荐的餐厅吗？ (Zhè fùjìn yǒu tuījiàn de cāntīng ma?)\n- 坐地铁方便吗？ (Zuò dìtiě fāngbiàn ma?)\n- 从这儿到市中心怎么走？ (Cóng zhèr dào shìzhōngxīn zěnme zǒu?)"
+    },
+    {
+      "id": 14,
+      "ka": "everyday-practical",
+      "kaName": "Everyday Practical",
+      "question": "You're asking hotel staff or locals about getting around or things to see nearby. Which chunk fits best?",
+      "options": {
+        "A": "房间里没有热水。 (Fángjiān lǐ méiyǒu rè shuǐ.)",
+        "B": "空调好像坏了。 (Kōngtiáo hǎoxiàng huài le.)",
+        "C": "打车去机场大概多少钱？ (Dǎchē qù jīchǎng dàgài duōshao qián?)",
+        "D": "我的行李超重了吗？ (Wǒ de xíngli chāozhòng le ma?)"
+      },
+      "correct": "C",
+      "explanation": "✗ 房间里没有热水。 (Fángjiān lǐ méiyǒu rè shuǐ.) — \"There's no hot water in the room\". This belongs to Hotel Requests & Problems — used when requesting extra items or reporting a problem with the hotel room, not this context.\nSimilar chunks:\n- 可以再给我一条毛巾吗？ (Kěyǐ zài gěi wǒ yì tiáo máojīn ma?)\n- 空调好像坏了。 (Kōngtiáo hǎoxiàng huài le.)\n- 隔壁太吵了，能不能换个房间？ (Gébì tài chǎo le, néng bu néng huàn ge fángjiān?)\n\n✗ 空调好像坏了。 (Kōngtiáo hǎoxiàng huài le.) — \"The air conditioner seems to be broken\". This belongs to Hotel Requests & Problems — used when requesting extra items or reporting a problem with the hotel room, not this context.\nSimilar chunks:\n- 我想换一个房间。 (Wǒ xiǎng huàn yí ge fángjiān.)\n- 可以再给我一条毛巾吗？ (Kěyǐ zài gěi wǒ yì tiáo máojīn ma?)\n- 隔壁太吵了，能不能换个房间？ (Gébì tài chǎo le, néng bu néng huàn ge fángjiān?)\n\n✓ Correct — 打车去机场大概多少钱？ (Dǎchē qù jīchǎng dàgài duōshao qián?) — \"About how much would a taxi to the airport cost?\". This is a chunk for Local Transport & Sightseeing: used when asking about transportation options or nearby attractions while traveling.\nSimilar chunks:\n- 从这儿到市中心怎么走？ (Cóng zhèr dào shìzhōngxīn zěnme zǒu?)\n- 附近有什么好玩的地方吗？ (Fùjìn yǒu shénme hǎowán de dìfang ma?)\n- 坐地铁方便吗？ (Zuò dìtiě fāngbiàn ma?)\n\n✗ 我的行李超重了吗？ (Wǒ de xíngli chāozhòng le ma?) — \"Is my luggage overweight?\". This belongs to At the Airport — used when checking in, going through security, or boarding at the airport, not this context.\nSimilar chunks:\n- 登机口是几号？ (Dēngjīkǒu shì jǐ hào?)\n- 我要办理登机手续。 (Wǒ yào bànlǐ dēngjī shǒuxù.)\n- 请问在哪里托运行李？ (Qǐngwèn zài nǎlǐ tuōyùn xíngli?)"
     }
   ]
 }
