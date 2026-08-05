@@ -55,9 +55,12 @@ def generate_topic(out_path, exam_id, title, tier_id, tier_name, groups_def, see
 
     def equivalents_for(group_name, exclude_han, k=3):
         _, _, phrases = GROUPS[group_name]
-        pool = [(h, p) for h, p, g in phrases if h != exclude_han]
+        pool = [(h, p, g) for h, p, g in phrases if h != exclude_han]
         random.shuffle(pool)
         return pool[:k]
+
+    def format_equivalents(eqs):
+        return "\n".join(f'- {option_text(h, p)} — "{clean_gloss(g)}".' for h, p, g in eqs)
 
     def build_question(qid, name, ctx, usage_note, phrases, used_correct):
         candidates = [(h, p, g) for h, p, g in phrases if h not in used_correct.get(name, set())]
@@ -90,7 +93,7 @@ def generate_topic(out_path, exam_id, title, tier_id, tier_name, groups_def, see
             if is_correct:
                 correct_letter = letter
                 eqs = equivalents_for(group_name, han, k=3)
-                eqs_str = "\n".join(f'- {option_text(h, p)}' for h, p in eqs)
+                eqs_str = format_equivalents(eqs)
                 block = (
                     f'✓ Correct — {option_text(han, pinyin)} — "{clean_gloss(gloss)}". '
                     f'This is a chunk for {group_name}: {usage_note}.'
@@ -99,7 +102,7 @@ def generate_topic(out_path, exam_id, title, tier_id, tier_name, groups_def, see
             else:
                 g_ctx, g_note, g_phrases = GROUPS[group_name]
                 eqs = equivalents_for(group_name, han, k=3)
-                eqs_str = "\n".join(f'- {option_text(h, p)}' for h, p in eqs)
+                eqs_str = format_equivalents(eqs)
                 block = (
                     f'✗ {option_text(han, pinyin)} — "{clean_gloss(gloss)}". '
                     f'This belongs to {group_name} — {g_note}, not this context.'
