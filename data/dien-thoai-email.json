@@ -1,0 +1,174 @@
+{
+  "examId": "dien-thoai-email",
+  "title": "Phone Calls, Texting & Work Email",
+  "questions": [
+    {
+      "id": 1,
+      "ka": "work-meetings",
+      "kaName": "Work & Meetings",
+      "question": "Your phone is ringing, or you've just dialed someone, and you need to start the conversation properly. Which chunk fits best?",
+      "options": {
+        "A": "喂，你好，我是小王。 (Wéi, nǐ hǎo, wǒ shì Xiǎo Wáng.)",
+        "B": "不好意思，刚才手机没在身边。 (Bù hǎoyìsi, gāngcái shǒujī méi zài shēnbiān.)",
+        "C": "那我们保持联系。 (Nà wǒmen bǎochí liánxì.)",
+        "D": "抱歉让你久等了，现在方便说吗？ (Bàoqiàn ràng nǐ jiǔ děng le, xiànzài fāngbiàn shuō ma?)"
+      },
+      "correct": "A",
+      "explanation": "✓ Correct — 喂，你好，我是小王。 (Wéi, nǐ hǎo, wǒ shì Xiǎo Wáng.) — \"Hello, this is Xiao Wang\". This is a chunk for Answering & Opening a Call: used to answer or open a phone call, including checking whether the other person is free to talk.\nSimilar chunks:\n- 我打电话是想跟您确认一下时间。 (Wǒ dǎ diànhuà shì xiǎng gēn nín quèrèn yíxià shíjiān.)\n- 现在方便讲电话吗？ (Xiànzài fāngbiàn jiǎng diànhuà ma?)\n- 您好，请问是张经理吗？ (Nín hǎo, qǐngwèn shì Zhāng jīnglǐ ma?)\n\n✗ 不好意思，刚才手机没在身边。 (Bù hǎoyìsi, gāngcái shǒujī méi zài shēnbiān.) — \"Sorry, my phone wasn't with me earlier\". This belongs to Apologizing for a Missed Call — used to apologize for missing a call or taking a while to call someone back, not this context.\nSimilar chunks:\n- 不好意思，刚才在开会，没接到电话。 (Bù hǎoyìsi, gāngcái zài kāihuì, méi jiēdào diànhuà.)\n- 抱歉现在才回电话给你。 (Bàoqiàn xiànzài cái huí diànhuà gěi nǐ.)\n- 抱歉让你久等了，现在方便说吗？ (Bàoqiàn ràng nǐ jiǔ děng le, xiànzài fāngbiàn shuō ma?)\n\n✗ 那我们保持联系。 (Nà wǒmen bǎochí liánxì.) — \"Let's stay in touch\". This belongs to Ending a Call — used to wrap up and close out a phone call politely, not this context.\nSimilar chunks:\n- 好，没别的事了，谢谢你。 (Hǎo, méi bié de shì le, xièxie nǐ.)\n- 那先这样，有事再联系。 (Nà xiān zhèyàng, yǒushì zài liánxì.)\n- 好，那就这样，先挂了。 (Hǎo, nà jiù zhèyàng, xiān guà le.)\n\n✗ 抱歉让你久等了，现在方便说吗？ (Bàoqiàn ràng nǐ jiǔ děng le, xiànzài fāngbiàn shuō ma?) — \"Sorry to keep you waiting — is now a good time to talk?\". This belongs to Apologizing for a Missed Call — used to apologize for missing a call or taking a while to call someone back, not this context.\nSimilar chunks:\n- 不好意思，刚才在开会，没接到电话。 (Bù hǎoyìsi, gāngcái zài kāihuì, méi jiēdào diànhuà.)\n- 抱歉现在才回电话给你。 (Bàoqiàn xiànzài cái huí diànhuà gěi nǐ.)\n- 不好意思，刚才手机没在身边。 (Bù hǎoyìsi, gāngcái shǒujī méi zài shēnbiān.)"
+    },
+    {
+      "id": 2,
+      "ka": "work-meetings",
+      "kaName": "Work & Meetings",
+      "question": "Your phone is ringing, or you've just dialed someone, and you need to start the conversation properly. Which chunk fits best?",
+      "options": {
+        "A": "现在方便讲电话吗？ (Xiànzài fāngbiàn jiǎng diànhuà ma?)",
+        "B": "不好意思，刚才手机没在身边。 (Bù hǎoyìsi, gāngcái shǒujī méi zài shēnbiān.)",
+        "C": "麻烦您了，谢谢！ (Máfan nín le, xièxie!)",
+        "D": "如有问题，随时联系我。 (Rúyǒu wèntí, suíshí liánxì wǒ.)"
+      },
+      "correct": "A",
+      "explanation": "✓ Correct — 现在方便讲电话吗？ (Xiànzài fāngbiàn jiǎng diànhuà ma?) — \"Is now a good time to talk?\". This is a chunk for Answering & Opening a Call: used to answer or open a phone call, including checking whether the other person is free to talk.\nSimilar chunks:\n- 您好，请问是张经理吗？ (Nín hǎo, qǐngwèn shì Zhāng jīnglǐ ma?)\n- 喂，你好，我是小王。 (Wéi, nǐ hǎo, wǒ shì Xiǎo Wáng.)\n- 我打电话是想跟您确认一下时间。 (Wǒ dǎ diànhuà shì xiǎng gēn nín quèrèn yíxià shíjiān.)\n\n✗ 不好意思，刚才手机没在身边。 (Bù hǎoyìsi, gāngcái shǒujī méi zài shēnbiān.) — \"Sorry, my phone wasn't with me earlier\". This belongs to Apologizing for a Missed Call — used to apologize for missing a call or taking a while to call someone back, not this context.\nSimilar chunks:\n- 抱歉现在才回电话给你。 (Bàoqiàn xiànzài cái huí diànhuà gěi nǐ.)\n- 不好意思，刚才在开会，没接到电话。 (Bù hǎoyìsi, gāngcái zài kāihuì, méi jiēdào diànhuà.)\n- 抱歉让你久等了，现在方便说吗？ (Bàoqiàn ràng nǐ jiǔ děng le, xiànzài fāngbiàn shuō ma?)\n\n✗ 麻烦您了，谢谢！ (Máfan nín le, xièxie!) — \"Sorry for the trouble, thank you!\". This belongs to Closing a Work Message Politely — used to close a work-related message or email politely, often while waiting on a reply, not this context.\nSimilar chunks:\n- 期待您的回复。 (Qídài nín de huífù.)\n- 辛苦了，谢谢配合。 (Xīnkǔ le, xièxie pèihé.)\n- 如有问题，随时联系我。 (Rúyǒu wèntí, suíshí liánxì wǒ.)\n\n✗ 如有问题，随时联系我。 (Rúyǒu wèntí, suíshí liánxì wǒ.) — \"If there are any issues, feel free to reach out anytime\". This belongs to Closing a Work Message Politely — used to close a work-related message or email politely, often while waiting on a reply, not this context.\nSimilar chunks:\n- 辛苦了，谢谢配合。 (Xīnkǔ le, xièxie pèihé.)\n- 麻烦您了，谢谢！ (Máfan nín le, xièxie!)\n- 期待您的回复。 (Qídài nín de huífù.)"
+    },
+    {
+      "id": 3,
+      "ka": "work-meetings",
+      "kaName": "Work & Meetings",
+      "question": "You just noticed a missed call, or couldn't pick up when someone called, and need to apologize once you get back to them. Which chunk fits best?",
+      "options": {
+        "A": "喂，你好，我是小王。 (Wéi, nǐ hǎo, wǒ shì Xiǎo Wáng.)",
+        "B": "抱歉现在才回电话给你。 (Bàoqiàn xiànzài cái huí diànhuà gěi nǐ.)",
+        "C": "辛苦了，谢谢配合。 (Xīnkǔ le, xièxie pèihé.)",
+        "D": "那先这样，有事再联系。 (Nà xiān zhèyàng, yǒushì zài liánxì.)"
+      },
+      "correct": "B",
+      "explanation": "✗ 喂，你好，我是小王。 (Wéi, nǐ hǎo, wǒ shì Xiǎo Wáng.) — \"Hello, this is Xiao Wang\". This belongs to Answering & Opening a Call — used to answer or open a phone call, including checking whether the other person is free to talk, not this context.\nSimilar chunks:\n- 您好，请问是张经理吗？ (Nín hǎo, qǐngwèn shì Zhāng jīnglǐ ma?)\n- 现在方便讲电话吗？ (Xiànzài fāngbiàn jiǎng diànhuà ma?)\n- 我打电话是想跟您确认一下时间。 (Wǒ dǎ diànhuà shì xiǎng gēn nín quèrèn yíxià shíjiān.)\n\n✓ Correct — 抱歉现在才回电话给你。 (Bàoqiàn xiànzài cái huí diànhuà gěi nǐ.) — \"Sorry it took me so long to call you back\". This is a chunk for Apologizing for a Missed Call: used to apologize for missing a call or taking a while to call someone back.\nSimilar chunks:\n- 不好意思，刚才手机没在身边。 (Bù hǎoyìsi, gāngcái shǒujī méi zài shēnbiān.)\n- 抱歉让你久等了，现在方便说吗？ (Bàoqiàn ràng nǐ jiǔ děng le, xiànzài fāngbiàn shuō ma?)\n- 不好意思，刚才在开会，没接到电话。 (Bù hǎoyìsi, gāngcái zài kāihuì, méi jiēdào diànhuà.)\n\n✗ 辛苦了，谢谢配合。 (Xīnkǔ le, xièxie pèihé.) — \"Thanks for your hard work and cooperation\". This belongs to Closing a Work Message Politely — used to close a work-related message or email politely, often while waiting on a reply, not this context.\nSimilar chunks:\n- 期待您的回复。 (Qídài nín de huífù.)\n- 如有问题，随时联系我。 (Rúyǒu wèntí, suíshí liánxì wǒ.)\n- 麻烦您了，谢谢！ (Máfan nín le, xièxie!)\n\n✗ 那先这样，有事再联系。 (Nà xiān zhèyàng, yǒushì zài liánxì.) — \"Let's leave it there for now — I'll reach out if anything comes up\". This belongs to Ending a Call — used to wrap up and close out a phone call politely, not this context.\nSimilar chunks:\n- 好，那就这样，先挂了。 (Hǎo, nà jiù zhèyàng, xiān guà le.)\n- 好，没别的事了，谢谢你。 (Hǎo, méi bié de shì le, xièxie nǐ.)\n- 那我们保持联系。 (Nà wǒmen bǎochí liánxì.)"
+    },
+    {
+      "id": 4,
+      "ka": "work-meetings",
+      "kaName": "Work & Meetings",
+      "question": "You just noticed a missed call, or couldn't pick up when someone called, and need to apologize once you get back to them. Which chunk fits best?",
+      "options": {
+        "A": "不好意思，刚才在开会，没接到电话。 (Bù hǎoyìsi, gāngcái zài kāihuì, méi jiēdào diànhuà.)",
+        "B": "您好，请问是张经理吗？ (Nín hǎo, qǐngwèn shì Zhāng jīnglǐ ma?)",
+        "C": "喂，你好，我是小王。 (Wéi, nǐ hǎo, wǒ shì Xiǎo Wáng.)",
+        "D": "你好，关于上次说的那个事情。 (Nǐ hǎo, guānyú shàngcì shuō de nàge shìqing.)"
+      },
+      "correct": "A",
+      "explanation": "✓ Correct — 不好意思，刚才在开会，没接到电话。 (Bù hǎoyìsi, gāngcái zài kāihuì, méi jiēdào diànhuà.) — \"Sorry, I was in a meeting just now and missed your call\". This is a chunk for Apologizing for a Missed Call: used to apologize for missing a call or taking a while to call someone back.\nSimilar chunks:\n- 不好意思，刚才手机没在身边。 (Bù hǎoyìsi, gāngcái shǒujī méi zài shēnbiān.)\n- 抱歉让你久等了，现在方便说吗？ (Bàoqiàn ràng nǐ jiǔ děng le, xiànzài fāngbiàn shuō ma?)\n- 抱歉现在才回电话给你。 (Bàoqiàn xiànzài cái huí diànhuà gěi nǐ.)\n\n✗ 您好，请问是张经理吗？ (Nín hǎo, qǐngwèn shì Zhāng jīnglǐ ma?) — \"Hello, is this Manager Zhang?\". This belongs to Answering & Opening a Call — used to answer or open a phone call, including checking whether the other person is free to talk, not this context.\nSimilar chunks:\n- 现在方便讲电话吗？ (Xiànzài fāngbiàn jiǎng diànhuà ma?)\n- 我打电话是想跟您确认一下时间。 (Wǒ dǎ diànhuà shì xiǎng gēn nín quèrèn yíxià shíjiān.)\n- 喂，你好，我是小王。 (Wéi, nǐ hǎo, wǒ shì Xiǎo Wáng.)\n\n✗ 喂，你好，我是小王。 (Wéi, nǐ hǎo, wǒ shì Xiǎo Wáng.) — \"Hello, this is Xiao Wang\". This belongs to Answering & Opening a Call — used to answer or open a phone call, including checking whether the other person is free to talk, not this context.\nSimilar chunks:\n- 现在方便讲电话吗？ (Xiànzài fāngbiàn jiǎng diànhuà ma?)\n- 您好，请问是张经理吗？ (Nín hǎo, qǐngwèn shì Zhāng jīnglǐ ma?)\n- 我打电话是想跟您确认一下时间。 (Wǒ dǎ diànhuà shì xiǎng gēn nín quèrèn yíxià shíjiān.)\n\n✗ 你好，关于上次说的那个事情。 (Nǐ hǎo, guānyú shàngcì shuō de nàge shìqing.) — \"Hi, about that thing we discussed last time\". This belongs to Opening a Work Message or Email — used to politely open a work-related text message or email, especially before making a request, not this context.\nSimilar chunks:\n- 王总，您好，打扰一下。 (Wáng zǒng, nín hǎo, dǎrǎo yíxià.)\n- 您好，冒昧打扰，想跟您确认一件事。 (Nín hǎo, màomèi dǎrǎo, xiǎng gēn nín quèrèn yí jiàn shì.)\n- 你好，方便的话看一下这封邮件。 (Nǐ hǎo, fāngbiàn dehuà kàn yíxià zhè fēng yóujiàn.)"
+    },
+    {
+      "id": 5,
+      "ka": "work-meetings",
+      "kaName": "Work & Meetings",
+      "question": "You've covered everything you needed to and it's time to politely wrap up the phone call. Which chunk fits best?",
+      "options": {
+        "A": "抱歉让你久等了，现在方便说吗？ (Bàoqiàn ràng nǐ jiǔ děng le, xiànzài fāngbiàn shuō ma?)",
+        "B": "好，那就这样，先挂了。 (Hǎo, nà jiù zhèyàng, xiān guà le.)",
+        "C": "你好，关于上次说的那个事情。 (Nǐ hǎo, guānyú shàngcì shuō de nàge shìqing.)",
+        "D": "不好意思，刚才手机没在身边。 (Bù hǎoyìsi, gāngcái shǒujī méi zài shēnbiān.)"
+      },
+      "correct": "B",
+      "explanation": "✗ 抱歉让你久等了，现在方便说吗？ (Bàoqiàn ràng nǐ jiǔ děng le, xiànzài fāngbiàn shuō ma?) — \"Sorry to keep you waiting — is now a good time to talk?\". This belongs to Apologizing for a Missed Call — used to apologize for missing a call or taking a while to call someone back, not this context.\nSimilar chunks:\n- 抱歉现在才回电话给你。 (Bàoqiàn xiànzài cái huí diànhuà gěi nǐ.)\n- 不好意思，刚才在开会，没接到电话。 (Bù hǎoyìsi, gāngcái zài kāihuì, méi jiēdào diànhuà.)\n- 不好意思，刚才手机没在身边。 (Bù hǎoyìsi, gāngcái shǒujī méi zài shēnbiān.)\n\n✓ Correct — 好，那就这样，先挂了。 (Hǎo, nà jiù zhèyàng, xiān guà le.) — \"Okay, that's it then, I'll hang up now\". This is a chunk for Ending a Call: used to wrap up and close out a phone call politely.\nSimilar chunks:\n- 那我们保持联系。 (Nà wǒmen bǎochí liánxì.)\n- 好，没别的事了，谢谢你。 (Hǎo, méi bié de shì le, xièxie nǐ.)\n- 那先这样，有事再联系。 (Nà xiān zhèyàng, yǒushì zài liánxì.)\n\n✗ 你好，关于上次说的那个事情。 (Nǐ hǎo, guānyú shàngcì shuō de nàge shìqing.) — \"Hi, about that thing we discussed last time\". This belongs to Opening a Work Message or Email — used to politely open a work-related text message or email, especially before making a request, not this context.\nSimilar chunks:\n- 您好，冒昧打扰，想跟您确认一件事。 (Nín hǎo, màomèi dǎrǎo, xiǎng gēn nín quèrèn yí jiàn shì.)\n- 王总，您好，打扰一下。 (Wáng zǒng, nín hǎo, dǎrǎo yíxià.)\n- 你好，方便的话看一下这封邮件。 (Nǐ hǎo, fāngbiàn dehuà kàn yíxià zhè fēng yóujiàn.)\n\n✗ 不好意思，刚才手机没在身边。 (Bù hǎoyìsi, gāngcái shǒujī méi zài shēnbiān.) — \"Sorry, my phone wasn't with me earlier\". This belongs to Apologizing for a Missed Call — used to apologize for missing a call or taking a while to call someone back, not this context.\nSimilar chunks:\n- 抱歉让你久等了，现在方便说吗？ (Bàoqiàn ràng nǐ jiǔ děng le, xiànzài fāngbiàn shuō ma?)\n- 抱歉现在才回电话给你。 (Bàoqiàn xiànzài cái huí diànhuà gěi nǐ.)\n- 不好意思，刚才在开会，没接到电话。 (Bù hǎoyìsi, gāngcái zài kāihuì, méi jiēdào diànhuà.)"
+    },
+    {
+      "id": 6,
+      "ka": "work-meetings",
+      "kaName": "Work & Meetings",
+      "question": "You've covered everything you needed to and it's time to politely wrap up the phone call. Which chunk fits best?",
+      "options": {
+        "A": "那我们保持联系。 (Nà wǒmen bǎochí liánxì.)",
+        "B": "现在方便讲电话吗？ (Xiànzài fāngbiàn jiǎng diànhuà ma?)",
+        "C": "你好，方便的话看一下这封邮件。 (Nǐ hǎo, fāngbiàn dehuà kàn yíxià zhè fēng yóujiàn.)",
+        "D": "抱歉让你久等了，现在方便说吗？ (Bàoqiàn ràng nǐ jiǔ děng le, xiànzài fāngbiàn shuō ma?)"
+      },
+      "correct": "A",
+      "explanation": "✓ Correct — 那我们保持联系。 (Nà wǒmen bǎochí liánxì.) — \"Let's stay in touch\". This is a chunk for Ending a Call: used to wrap up and close out a phone call politely.\nSimilar chunks:\n- 好，没别的事了，谢谢你。 (Hǎo, méi bié de shì le, xièxie nǐ.)\n- 好，那就这样，先挂了。 (Hǎo, nà jiù zhèyàng, xiān guà le.)\n- 那先这样，有事再联系。 (Nà xiān zhèyàng, yǒushì zài liánxì.)\n\n✗ 现在方便讲电话吗？ (Xiànzài fāngbiàn jiǎng diànhuà ma?) — \"Is now a good time to talk?\". This belongs to Answering & Opening a Call — used to answer or open a phone call, including checking whether the other person is free to talk, not this context.\nSimilar chunks:\n- 喂，你好，我是小王。 (Wéi, nǐ hǎo, wǒ shì Xiǎo Wáng.)\n- 我打电话是想跟您确认一下时间。 (Wǒ dǎ diànhuà shì xiǎng gēn nín quèrèn yíxià shíjiān.)\n- 您好，请问是张经理吗？ (Nín hǎo, qǐngwèn shì Zhāng jīnglǐ ma?)\n\n✗ 你好，方便的话看一下这封邮件。 (Nǐ hǎo, fāngbiàn dehuà kàn yíxià zhè fēng yóujiàn.) — \"Hi, when you get a chance, could you take a look at this email?\". This belongs to Opening a Work Message or Email — used to politely open a work-related text message or email, especially before making a request, not this context.\nSimilar chunks:\n- 你好，关于上次说的那个事情。 (Nǐ hǎo, guānyú shàngcì shuō de nàge shìqing.)\n- 您好，冒昧打扰，想跟您确认一件事。 (Nín hǎo, màomèi dǎrǎo, xiǎng gēn nín quèrèn yí jiàn shì.)\n- 王总，您好，打扰一下。 (Wáng zǒng, nín hǎo, dǎrǎo yíxià.)\n\n✗ 抱歉让你久等了，现在方便说吗？ (Bàoqiàn ràng nǐ jiǔ děng le, xiànzài fāngbiàn shuō ma?) — \"Sorry to keep you waiting — is now a good time to talk?\". This belongs to Apologizing for a Missed Call — used to apologize for missing a call or taking a while to call someone back, not this context.\nSimilar chunks:\n- 不好意思，刚才在开会，没接到电话。 (Bù hǎoyìsi, gāngcái zài kāihuì, méi jiēdào diànhuà.)\n- 抱歉现在才回电话给你。 (Bàoqiàn xiànzài cái huí diànhuà gěi nǐ.)\n- 不好意思，刚才手机没在身边。 (Bù hǎoyìsi, gāngcái shǒujī méi zài shēnbiān.)"
+    },
+    {
+      "id": 7,
+      "ka": "work-meetings",
+      "kaName": "Work & Meetings",
+      "question": "You need to send a colleague a message or email and want a polite way to open it. Which chunk fits best?",
+      "options": {
+        "A": "现在方便讲电话吗？ (Xiànzài fāngbiàn jiǎng diànhuà ma?)",
+        "B": "抱歉让你久等了，现在方便说吗？ (Bàoqiàn ràng nǐ jiǔ děng le, xiànzài fāngbiàn shuō ma?)",
+        "C": "你好，方便的话看一下这封邮件。 (Nǐ hǎo, fāngbiàn dehuà kàn yíxià zhè fēng yóujiàn.)",
+        "D": "收到请回复一下，谢谢。 (Shōudào qǐng huífù yíxià, xièxie.)"
+      },
+      "correct": "C",
+      "explanation": "✗ 现在方便讲电话吗？ (Xiànzài fāngbiàn jiǎng diànhuà ma?) — \"Is now a good time to talk?\". This belongs to Answering & Opening a Call — used to answer or open a phone call, including checking whether the other person is free to talk, not this context.\nSimilar chunks:\n- 我打电话是想跟您确认一下时间。 (Wǒ dǎ diànhuà shì xiǎng gēn nín quèrèn yíxià shíjiān.)\n- 喂，你好，我是小王。 (Wéi, nǐ hǎo, wǒ shì Xiǎo Wáng.)\n- 您好，请问是张经理吗？ (Nín hǎo, qǐngwèn shì Zhāng jīnglǐ ma?)\n\n✗ 抱歉让你久等了，现在方便说吗？ (Bàoqiàn ràng nǐ jiǔ děng le, xiànzài fāngbiàn shuō ma?) — \"Sorry to keep you waiting — is now a good time to talk?\". This belongs to Apologizing for a Missed Call — used to apologize for missing a call or taking a while to call someone back, not this context.\nSimilar chunks:\n- 抱歉现在才回电话给你。 (Bàoqiàn xiànzài cái huí diànhuà gěi nǐ.)\n- 不好意思，刚才在开会，没接到电话。 (Bù hǎoyìsi, gāngcái zài kāihuì, méi jiēdào diànhuà.)\n- 不好意思，刚才手机没在身边。 (Bù hǎoyìsi, gāngcái shǒujī méi zài shēnbiān.)\n\n✓ Correct — 你好，方便的话看一下这封邮件。 (Nǐ hǎo, fāngbiàn dehuà kàn yíxià zhè fēng yóujiàn.) — \"Hi, when you get a chance, could you take a look at this email?\". This is a chunk for Opening a Work Message or Email: used to politely open a work-related text message or email, especially before making a request.\nSimilar chunks:\n- 王总，您好，打扰一下。 (Wáng zǒng, nín hǎo, dǎrǎo yíxià.)\n- 您好，冒昧打扰，想跟您确认一件事。 (Nín hǎo, màomèi dǎrǎo, xiǎng gēn nín quèrèn yí jiàn shì.)\n- 你好，关于上次说的那个事情。 (Nǐ hǎo, guānyú shàngcì shuō de nàge shìqing.)\n\n✗ 收到请回复一下，谢谢。 (Shōudào qǐng huífù yíxià, xièxie.) — \"Please confirm once you've received this, thanks\". This belongs to Asking for a Reply — used to politely request a reply to a message, especially after some time has passed without a response, not this context.\nSimilar chunks:\n- 看到消息麻烦回我一下。 (Kàndào xiāoxi máfan huí wǒ yíxià.)\n- 不好意思催一下，方便回复一下吗？ (Bù hǎoyìsi cuī yíxià, fāngbiàn huífù yíxià ma?)\n- 方便的话麻烦回复一下。 (Fāngbiàn dehuà máfan huífù yíxià.)"
+    },
+    {
+      "id": 8,
+      "ka": "work-meetings",
+      "kaName": "Work & Meetings",
+      "question": "You need to send a colleague a message or email and want a polite way to open it. Which chunk fits best?",
+      "options": {
+        "A": "现在方便讲电话吗？ (Xiànzài fāngbiàn jiǎng diànhuà ma?)",
+        "B": "好，那就这样，先挂了。 (Hǎo, nà jiù zhèyàng, xiān guà le.)",
+        "C": "您好，冒昧打扰，想跟您确认一件事。 (Nín hǎo, màomèi dǎrǎo, xiǎng gēn nín quèrèn yí jiàn shì.)",
+        "D": "好，没别的事了，谢谢你。 (Hǎo, méi bié de shì le, xièxie nǐ.)"
+      },
+      "correct": "C",
+      "explanation": "✗ 现在方便讲电话吗？ (Xiànzài fāngbiàn jiǎng diànhuà ma?) — \"Is now a good time to talk?\". This belongs to Answering & Opening a Call — used to answer or open a phone call, including checking whether the other person is free to talk, not this context.\nSimilar chunks:\n- 您好，请问是张经理吗？ (Nín hǎo, qǐngwèn shì Zhāng jīnglǐ ma?)\n- 我打电话是想跟您确认一下时间。 (Wǒ dǎ diànhuà shì xiǎng gēn nín quèrèn yíxià shíjiān.)\n- 喂，你好，我是小王。 (Wéi, nǐ hǎo, wǒ shì Xiǎo Wáng.)\n\n✗ 好，那就这样，先挂了。 (Hǎo, nà jiù zhèyàng, xiān guà le.) — \"Okay, that's it then, I'll hang up now\". This belongs to Ending a Call — used to wrap up and close out a phone call politely, not this context.\nSimilar chunks:\n- 那我们保持联系。 (Nà wǒmen bǎochí liánxì.)\n- 好，没别的事了，谢谢你。 (Hǎo, méi bié de shì le, xièxie nǐ.)\n- 那先这样，有事再联系。 (Nà xiān zhèyàng, yǒushì zài liánxì.)\n\n✓ Correct — 您好，冒昧打扰，想跟您确认一件事。 (Nín hǎo, màomèi dǎrǎo, xiǎng gēn nín quèrèn yí jiàn shì.) — \"Hello, sorry to intrude, I wanted to confirm something with you\". This is a chunk for Opening a Work Message or Email: used to politely open a work-related text message or email, especially before making a request.\nSimilar chunks:\n- 你好，方便的话看一下这封邮件。 (Nǐ hǎo, fāngbiàn dehuà kàn yíxià zhè fēng yóujiàn.)\n- 你好，关于上次说的那个事情。 (Nǐ hǎo, guānyú shàngcì shuō de nàge shìqing.)\n- 王总，您好，打扰一下。 (Wáng zǒng, nín hǎo, dǎrǎo yíxià.)\n\n✗ 好，没别的事了，谢谢你。 (Hǎo, méi bié de shì le, xièxie nǐ.) — \"Alright, that's all for now, thanks\". This belongs to Ending a Call — used to wrap up and close out a phone call politely, not this context.\nSimilar chunks:\n- 那先这样，有事再联系。 (Nà xiān zhèyàng, yǒushì zài liánxì.)\n- 那我们保持联系。 (Nà wǒmen bǎochí liánxì.)\n- 好，那就这样，先挂了。 (Hǎo, nà jiù zhèyàng, xiān guà le.)"
+    },
+    {
+      "id": 9,
+      "ka": "work-meetings",
+      "kaName": "Work & Meetings",
+      "question": "You've said what you needed to in a message or email and want to close it out politely. Which chunk fits best?",
+      "options": {
+        "A": "不好意思，刚才在开会，没接到电话。 (Bù hǎoyìsi, gāngcái zài kāihuì, méi jiēdào diànhuà.)",
+        "B": "抱歉现在才回电话给你。 (Bàoqiàn xiànzài cái huí diànhuà gěi nǐ.)",
+        "C": "那我们保持联系。 (Nà wǒmen bǎochí liánxì.)",
+        "D": "辛苦了，谢谢配合。 (Xīnkǔ le, xièxie pèihé.)"
+      },
+      "correct": "D",
+      "explanation": "✗ 不好意思，刚才在开会，没接到电话。 (Bù hǎoyìsi, gāngcái zài kāihuì, méi jiēdào diànhuà.) — \"Sorry, I was in a meeting just now and missed your call\". This belongs to Apologizing for a Missed Call — used to apologize for missing a call or taking a while to call someone back, not this context.\nSimilar chunks:\n- 抱歉现在才回电话给你。 (Bàoqiàn xiànzài cái huí diànhuà gěi nǐ.)\n- 抱歉让你久等了，现在方便说吗？ (Bàoqiàn ràng nǐ jiǔ děng le, xiànzài fāngbiàn shuō ma?)\n- 不好意思，刚才手机没在身边。 (Bù hǎoyìsi, gāngcái shǒujī méi zài shēnbiān.)\n\n✗ 抱歉现在才回电话给你。 (Bàoqiàn xiànzài cái huí diànhuà gěi nǐ.) — \"Sorry it took me so long to call you back\". This belongs to Apologizing for a Missed Call — used to apologize for missing a call or taking a while to call someone back, not this context.\nSimilar chunks:\n- 不好意思，刚才在开会，没接到电话。 (Bù hǎoyìsi, gāngcái zài kāihuì, méi jiēdào diànhuà.)\n- 抱歉让你久等了，现在方便说吗？ (Bàoqiàn ràng nǐ jiǔ děng le, xiànzài fāngbiàn shuō ma?)\n- 不好意思，刚才手机没在身边。 (Bù hǎoyìsi, gāngcái shǒujī méi zài shēnbiān.)\n\n✗ 那我们保持联系。 (Nà wǒmen bǎochí liánxì.) — \"Let's stay in touch\". This belongs to Ending a Call — used to wrap up and close out a phone call politely, not this context.\nSimilar chunks:\n- 好，没别的事了，谢谢你。 (Hǎo, méi bié de shì le, xièxie nǐ.)\n- 那先这样，有事再联系。 (Nà xiān zhèyàng, yǒushì zài liánxì.)\n- 好，那就这样，先挂了。 (Hǎo, nà jiù zhèyàng, xiān guà le.)\n\n✓ Correct — 辛苦了，谢谢配合。 (Xīnkǔ le, xièxie pèihé.) — \"Thanks for your hard work and cooperation\". This is a chunk for Closing a Work Message Politely: used to close a work-related message or email politely, often while waiting on a reply.\nSimilar chunks:\n- 期待您的回复。 (Qídài nín de huífù.)\n- 麻烦您了，谢谢！ (Máfan nín le, xièxie!)\n- 如有问题，随时联系我。 (Rúyǒu wèntí, suíshí liánxì wǒ.)"
+    },
+    {
+      "id": 10,
+      "ka": "work-meetings",
+      "kaName": "Work & Meetings",
+      "question": "You've said what you needed to in a message or email and want to close it out politely. Which chunk fits best?",
+      "options": {
+        "A": "抱歉现在才回电话给你。 (Bàoqiàn xiànzài cái huí diànhuà gěi nǐ.)",
+        "B": "我打电话是想跟您确认一下时间。 (Wǒ dǎ diànhuà shì xiǎng gēn nín quèrèn yíxià shíjiān.)",
+        "C": "麻烦您了，谢谢！ (Máfan nín le, xièxie!)",
+        "D": "你好，关于上次说的那个事情。 (Nǐ hǎo, guānyú shàngcì shuō de nàge shìqing.)"
+      },
+      "correct": "C",
+      "explanation": "✗ 抱歉现在才回电话给你。 (Bàoqiàn xiànzài cái huí diànhuà gěi nǐ.) — \"Sorry it took me so long to call you back\". This belongs to Apologizing for a Missed Call — used to apologize for missing a call or taking a while to call someone back, not this context.\nSimilar chunks:\n- 不好意思，刚才手机没在身边。 (Bù hǎoyìsi, gāngcái shǒujī méi zài shēnbiān.)\n- 不好意思，刚才在开会，没接到电话。 (Bù hǎoyìsi, gāngcái zài kāihuì, méi jiēdào diànhuà.)\n- 抱歉让你久等了，现在方便说吗？ (Bàoqiàn ràng nǐ jiǔ děng le, xiànzài fāngbiàn shuō ma?)\n\n✗ 我打电话是想跟您确认一下时间。 (Wǒ dǎ diànhuà shì xiǎng gēn nín quèrèn yíxià shíjiān.) — \"I'm calling to confirm the time with you\". This belongs to Answering & Opening a Call — used to answer or open a phone call, including checking whether the other person is free to talk, not this context.\nSimilar chunks:\n- 您好，请问是张经理吗？ (Nín hǎo, qǐngwèn shì Zhāng jīnglǐ ma?)\n- 喂，你好，我是小王。 (Wéi, nǐ hǎo, wǒ shì Xiǎo Wáng.)\n- 现在方便讲电话吗？ (Xiànzài fāngbiàn jiǎng diànhuà ma?)\n\n✓ Correct — 麻烦您了，谢谢！ (Máfan nín le, xièxie!) — \"Sorry for the trouble, thank you!\". This is a chunk for Closing a Work Message Politely: used to close a work-related message or email politely, often while waiting on a reply.\nSimilar chunks:\n- 如有问题，随时联系我。 (Rúyǒu wèntí, suíshí liánxì wǒ.)\n- 辛苦了，谢谢配合。 (Xīnkǔ le, xièxie pèihé.)\n- 期待您的回复。 (Qídài nín de huífù.)\n\n✗ 你好，关于上次说的那个事情。 (Nǐ hǎo, guānyú shàngcì shuō de nàge shìqing.) — \"Hi, about that thing we discussed last time\". This belongs to Opening a Work Message or Email — used to politely open a work-related text message or email, especially before making a request, not this context.\nSimilar chunks:\n- 你好，方便的话看一下这封邮件。 (Nǐ hǎo, fāngbiàn dehuà kàn yíxià zhè fēng yóujiàn.)\n- 王总，您好，打扰一下。 (Wáng zǒng, nín hǎo, dǎrǎo yíxià.)\n- 您好，冒昧打扰，想跟您确认一件事。 (Nín hǎo, màomèi dǎrǎo, xiǎng gēn nín quèrèn yí jiàn shì.)"
+    },
+    {
+      "id": 11,
+      "ka": "work-meetings",
+      "kaName": "Work & Meetings",
+      "question": "You sent a message a while ago and still haven't heard back, so you want to politely prompt a response. Which chunk fits best?",
+      "options": {
+        "A": "你好，关于上次说的那个事情。 (Nǐ hǎo, guānyú shàngcì shuō de nàge shìqing.)",
+        "B": "我打电话是想跟您确认一下时间。 (Wǒ dǎ diànhuà shì xiǎng gēn nín quèrèn yíxià shíjiān.)",
+        "C": "好，没别的事了，谢谢你。 (Hǎo, méi bié de shì le, xièxie nǐ.)",
+        "D": "不好意思催一下，方便回复一下吗？ (Bù hǎoyìsi cuī yíxià, fāngbiàn huífù yíxià ma?)"
+      },
+      "correct": "D",
+      "explanation": "✗ 你好，关于上次说的那个事情。 (Nǐ hǎo, guānyú shàngcì shuō de nàge shìqing.) — \"Hi, about that thing we discussed last time\". This belongs to Opening a Work Message or Email — used to politely open a work-related text message or email, especially before making a request, not this context.\nSimilar chunks:\n- 你好，方便的话看一下这封邮件。 (Nǐ hǎo, fāngbiàn dehuà kàn yíxià zhè fēng yóujiàn.)\n- 王总，您好，打扰一下。 (Wáng zǒng, nín hǎo, dǎrǎo yíxià.)\n- 您好，冒昧打扰，想跟您确认一件事。 (Nín hǎo, màomèi dǎrǎo, xiǎng gēn nín quèrèn yí jiàn shì.)\n\n✗ 我打电话是想跟您确认一下时间。 (Wǒ dǎ diànhuà shì xiǎng gēn nín quèrèn yíxià shíjiān.) — \"I'm calling to confirm the time with you\". This belongs to Answering & Opening a Call — used to answer or open a phone call, including checking whether the other person is free to talk, not this context.\nSimilar chunks:\n- 喂，你好，我是小王。 (Wéi, nǐ hǎo, wǒ shì Xiǎo Wáng.)\n- 现在方便讲电话吗？ (Xiànzài fāngbiàn jiǎng diànhuà ma?)\n- 您好，请问是张经理吗？ (Nín hǎo, qǐngwèn shì Zhāng jīnglǐ ma?)\n\n✗ 好，没别的事了，谢谢你。 (Hǎo, méi bié de shì le, xièxie nǐ.) — \"Alright, that's all for now, thanks\". This belongs to Ending a Call — used to wrap up and close out a phone call politely, not this context.\nSimilar chunks:\n- 那我们保持联系。 (Nà wǒmen bǎochí liánxì.)\n- 好，那就这样，先挂了。 (Hǎo, nà jiù zhèyàng, xiān guà le.)\n- 那先这样，有事再联系。 (Nà xiān zhèyàng, yǒushì zài liánxì.)\n\n✓ Correct — 不好意思催一下，方便回复一下吗？ (Bù hǎoyìsi cuī yíxià, fāngbiàn huífù yíxià ma?) — \"Sorry to nudge you, but could you reply when convenient?\". This is a chunk for Asking for a Reply: used to politely request a reply to a message, especially after some time has passed without a response.\nSimilar chunks:\n- 方便的话麻烦回复一下。 (Fāngbiàn dehuà máfan huífù yíxià.)\n- 看到消息麻烦回我一下。 (Kàndào xiāoxi máfan huí wǒ yíxià.)\n- 收到请回复一下，谢谢。 (Shōudào qǐng huífù yíxià, xièxie.)"
+    },
+    {
+      "id": 12,
+      "ka": "work-meetings",
+      "kaName": "Work & Meetings",
+      "question": "You sent a message a while ago and still haven't heard back, so you want to politely prompt a response. Which chunk fits best?",
+      "options": {
+        "A": "不好意思，刚才手机没在身边。 (Bù hǎoyìsi, gāngcái shǒujī méi zài shēnbiān.)",
+        "B": "好，没别的事了，谢谢你。 (Hǎo, méi bié de shì le, xièxie nǐ.)",
+        "C": "喂，你好，我是小王。 (Wéi, nǐ hǎo, wǒ shì Xiǎo Wáng.)",
+        "D": "收到请回复一下，谢谢。 (Shōudào qǐng huífù yíxià, xièxie.)"
+      },
+      "correct": "D",
+      "explanation": "✗ 不好意思，刚才手机没在身边。 (Bù hǎoyìsi, gāngcái shǒujī méi zài shēnbiān.) — \"Sorry, my phone wasn't with me earlier\". This belongs to Apologizing for a Missed Call — used to apologize for missing a call or taking a while to call someone back, not this context.\nSimilar chunks:\n- 抱歉让你久等了，现在方便说吗？ (Bàoqiàn ràng nǐ jiǔ děng le, xiànzài fāngbiàn shuō ma?)\n- 不好意思，刚才在开会，没接到电话。 (Bù hǎoyìsi, gāngcái zài kāihuì, méi jiēdào diànhuà.)\n- 抱歉现在才回电话给你。 (Bàoqiàn xiànzài cái huí diànhuà gěi nǐ.)\n\n✗ 好，没别的事了，谢谢你。 (Hǎo, méi bié de shì le, xièxie nǐ.) — \"Alright, that's all for now, thanks\". This belongs to Ending a Call — used to wrap up and close out a phone call politely, not this context.\nSimilar chunks:\n- 那先这样，有事再联系。 (Nà xiān zhèyàng, yǒushì zài liánxì.)\n- 那我们保持联系。 (Nà wǒmen bǎochí liánxì.)\n- 好，那就这样，先挂了。 (Hǎo, nà jiù zhèyàng, xiān guà le.)\n\n✗ 喂，你好，我是小王。 (Wéi, nǐ hǎo, wǒ shì Xiǎo Wáng.) — \"Hello, this is Xiao Wang\". This belongs to Answering & Opening a Call — used to answer or open a phone call, including checking whether the other person is free to talk, not this context.\nSimilar chunks:\n- 我打电话是想跟您确认一下时间。 (Wǒ dǎ diànhuà shì xiǎng gēn nín quèrèn yíxià shíjiān.)\n- 现在方便讲电话吗？ (Xiànzài fāngbiàn jiǎng diànhuà ma?)\n- 您好，请问是张经理吗？ (Nín hǎo, qǐngwèn shì Zhāng jīnglǐ ma?)\n\n✓ Correct — 收到请回复一下，谢谢。 (Shōudào qǐng huífù yíxià, xièxie.) — \"Please confirm once you've received this, thanks\". This is a chunk for Asking for a Reply: used to politely request a reply to a message, especially after some time has passed without a response.\nSimilar chunks:\n- 不好意思催一下，方便回复一下吗？ (Bù hǎoyìsi cuī yíxià, fāngbiàn huífù yíxià ma?)\n- 看到消息麻烦回我一下。 (Kàndào xiāoxi máfan huí wǒ yíxià.)\n- 方便的话麻烦回复一下。 (Fāngbiàn dehuà máfan huífù yíxià.)"
+    }
+  ]
+}

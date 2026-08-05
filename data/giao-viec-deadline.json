@@ -1,0 +1,174 @@
+{
+  "examId": "giao-viec-deadline",
+  "title": "Assigning Tasks, Deadlines & Progress Updates",
+  "questions": [
+    {
+      "id": 1,
+      "ka": "work-meetings",
+      "kaName": "Work & Meetings",
+      "question": "You need to hand off a piece of work to a colleague and make clear that it's now their responsibility. Which chunk fits best?",
+      "options": {
+        "A": "想跟你确认一下那个事情。 (Xiǎng gēn nǐ quèrèn yíxià nàge shìqing.)",
+        "B": "不好意思，这次可能要晚一点交。 (Bù hǎoyìsi, zhè cì kěnéng yào wǎn yìdiǎn jiāo.)",
+        "C": "这个任务交给你负责。 (Zhège rènwù jiāo gěi nǐ fùzé.)",
+        "D": "目前进展得怎么样了？ (Mùqián jìnzhǎn de zěnmeyàng le?)"
+      },
+      "correct": "C",
+      "explanation": "✗ 想跟你确认一下那个事情。 (Xiǎng gēn nǐ quèrèn yíxià nàge shìqing.) — \"I wanted to check in with you about that\". This belongs to Following Up on a Task — used to check in on or follow up about a task, or to politely nudge someone for a response, not this context.\nSimilar chunks:\n- 那件事进行得怎么样了？ (Nà jiàn shì jìnxíng de zěnmeyàng le?)\n- 不好意思催一下，那个东西好了吗？ (Bù hǎoyìsi cuī yíxià, nàge dōngxi hǎo le ma?)\n- 麻烦尽快给我回复一下。 (Máfan jǐnkuài gěi wǒ huífù yíxià.)\n\n✗ 不好意思，这次可能要晚一点交。 (Bù hǎoyìsi, zhè cì kěnéng yào wǎn yìdiǎn jiāo.) — \"Sorry, I might turn this in a bit late this time\". This belongs to Owning Up to a Delay — used to apologize for a missed or slipping deadline and take responsibility for the delay, not this context.\nSimilar chunks:\n- 抱歉，进度比预期慢了一些。 (Bàoqiàn, jìndù bǐ yùqī màn le yìxiē.)\n- 我们尽量把耽误的时间补回来。 (Wǒmen jǐnliàng bǎ dānwu de shíjiān bǔ huílái.)\n- 这个延误是我的责任。 (Zhège yánwù shì wǒ de zérèn.)\n\n✓ Correct — 这个任务交给你负责。 (Zhège rènwù jiāo gěi nǐ fùzé.) — \"I'm putting you in charge of this task\". This is a chunk for Assigning a Specific Task: used to assign a specific task or piece of work to someone and make clear they are responsible for it.\nSimilar chunks:\n- 麻烦你把这个做完。 (Máfan nǐ bǎ zhège zuò wán.)\n- 这个项目由你主导。 (Zhège xiàngmù yóu nǐ zhǔdǎo.)\n- 你能不能负责一下这部分？ (Nǐ néng bu néng fùzé yíxià zhè bùfèn?)\n\n✗ 目前进展得怎么样了？ (Mùqián jìnzhǎn de zěnmeyàng le?) — \"How's it going so far?\". This belongs to Giving a Progress Update — used to ask about or report on the progress of a task, including how much has been completed, not this context.\nSimilar chunks:\n- 还剩一点点，快好了。 (Hái shèng yìdiǎndiǎn, kuài hǎo le.)\n- 这部分我做完了。 (Zhè bùfèn wǒ zuò wán le.)\n- 目前一切都按计划进行。 (Mùqián yíqiè dōu àn jìhuà jìnxíng.)"
+    },
+    {
+      "id": 2,
+      "ka": "work-meetings",
+      "kaName": "Work & Meetings",
+      "question": "You need to hand off a piece of work to a colleague and make clear that it's now their responsibility. Which chunk fits best?",
+      "options": {
+        "A": "能不能再宽限我两天？ (Néng bu néng zài kuānxiàn wǒ liǎng tiān?)",
+        "B": "这部分我做完了。 (Zhè bùfèn wǒ zuò wán le.)",
+        "C": "你能不能负责一下这部分？ (Nǐ néng bu néng fùzé yíxià zhè bùfèn?)",
+        "D": "最晚周五之前交给我。 (Zuì wǎn zhōuwǔ zhīqián jiāo gěi wǒ.)"
+      },
+      "correct": "C",
+      "explanation": "✗ 能不能再宽限我两天？ (Néng bu néng zài kuānxiàn wǒ liǎng tiān?) — \"Could you give me two more days?\". This belongs to Asking for an Extension — used to politely request more time or an extended deadline on a task, not this context.\nSimilar chunks:\n- 时间上有点紧，能延一下吗？ (Shíjiān shàng yǒudiǎn jǐn, néng yán yíxià ma?)\n- 方便的话，能不能把截止日期往后推一下？ (Fāngbiàn dehuà, néng bu néng bǎ jiézhǐ rìqī wǎnghòu tuī yíxià?)\n- 我可能没办法按时完成。 (Wǒ kěnéng méi bànfǎ ànshí wánchéng.)\n\n✗ 这部分我做完了。 (Zhè bùfèn wǒ zuò wán le.) — \"I've finished this part\". This belongs to Giving a Progress Update — used to ask about or report on the progress of a task, including how much has been completed, not this context.\nSimilar chunks:\n- 目前一切都按计划进行。 (Mùqián yíqiè dōu àn jìhuà jìnxíng.)\n- 已经完成大概八成了。 (Yǐjīng wánchéng dàgài bā chéng le.)\n- 目前进展得怎么样了？ (Mùqián jìnzhǎn de zěnmeyàng le?)\n\n✓ Correct — 你能不能负责一下这部分？ (Nǐ néng bu néng fùzé yíxià zhè bùfèn?) — \"Could you take charge of this part?\". This is a chunk for Assigning a Specific Task: used to assign a specific task or piece of work to someone and make clear they are responsible for it.\nSimilar chunks:\n- 这个项目由你主导。 (Zhège xiàngmù yóu nǐ zhǔdǎo.)\n- 这件事就交给你了。 (Zhè jiàn shì jiù jiāo gěi nǐ le.)\n- 这个任务交给你负责。 (Zhège rènwù jiāo gěi nǐ fùzé.)\n\n✗ 最晚周五之前交给我。 (Zuì wǎn zhōuwǔ zhīqián jiāo gěi wǒ.) — \"Get it to me by Friday at the latest\". This belongs to Confirming the Deadline — used to ask about or confirm a deadline, or check whether the timeline given is workable, not this context.\nSimilar chunks:\n- 截止日期是什么时候？ (Jiézhǐ rìqī shì shénme shíhou?)\n- 你觉得这个时间够吗？ (Nǐ juéde zhège shíjiān gòu ma?)\n- 我们确认一下时间，行吗？ (Wǒmen quèrèn yíxià shíjiān, xíng ma?)"
+    },
+    {
+      "id": 3,
+      "ka": "work-meetings",
+      "kaName": "Work & Meetings",
+      "question": "You've just been given a task and want to nail down exactly when it's due. Which chunk fits best?",
+      "options": {
+        "A": "你觉得这个时间够吗？ (Nǐ juéde zhège shíjiān gòu ma?)",
+        "B": "想跟你确认一下那个事情。 (Xiǎng gēn nǐ quèrèn yíxià nàge shìqing.)",
+        "C": "这个项目由你主导。 (Zhège xiàngmù yóu nǐ zhǔdǎo.)",
+        "D": "麻烦尽快给我回复一下。 (Máfan jǐnkuài gěi wǒ huífù yíxià.)"
+      },
+      "correct": "A",
+      "explanation": "✓ Correct — 你觉得这个时间够吗？ (Nǐ juéde zhège shíjiān gòu ma?) — \"Do you think that's enough time?\". This is a chunk for Confirming the Deadline: used to ask about or confirm a deadline, or check whether the timeline given is workable.\nSimilar chunks:\n- 最晚周五之前交给我。 (Zuì wǎn zhōuwǔ zhīqián jiāo gěi wǒ.)\n- 这个什么时候要交？ (Zhège shénme shíhou yào jiāo?)\n- 我们确认一下时间，行吗？ (Wǒmen quèrèn yíxià shíjiān, xíng ma?)\n\n✗ 想跟你确认一下那个事情。 (Xiǎng gēn nǐ quèrèn yíxià nàge shìqing.) — \"I wanted to check in with you about that\". This belongs to Following Up on a Task — used to check in on or follow up about a task, or to politely nudge someone for a response, not this context.\nSimilar chunks:\n- 麻烦尽快给我回复一下。 (Máfan jǐnkuài gěi wǒ huífù yíxià.)\n- 不好意思催一下，那个东西好了吗？ (Bù hǎoyìsi cuī yíxià, nàge dōngxi hǎo le ma?)\n- 那件事进行得怎么样了？ (Nà jiàn shì jìnxíng de zěnmeyàng le?)\n\n✗ 这个项目由你主导。 (Zhège xiàngmù yóu nǐ zhǔdǎo.) — \"You'll be leading this project\". This belongs to Assigning a Specific Task — used to assign a specific task or piece of work to someone and make clear they are responsible for it, not this context.\nSimilar chunks:\n- 这个任务交给你负责。 (Zhège rènwù jiāo gěi nǐ fùzé.)\n- 你能不能负责一下这部分？ (Nǐ néng bu néng fùzé yíxià zhè bùfèn?)\n- 这件事就交给你了。 (Zhè jiàn shì jiù jiāo gěi nǐ le.)\n\n✗ 麻烦尽快给我回复一下。 (Máfan jǐnkuài gěi wǒ huífù yíxià.) — \"Please get back to me as soon as you can\". This belongs to Following Up on a Task — used to check in on or follow up about a task, or to politely nudge someone for a response, not this context.\nSimilar chunks:\n- 不好意思催一下，那个东西好了吗？ (Bù hǎoyìsi cuī yíxià, nàge dōngxi hǎo le ma?)\n- 那件事进行得怎么样了？ (Nà jiàn shì jìnxíng de zěnmeyàng le?)\n- 想跟你确认一下那个事情。 (Xiǎng gēn nǐ quèrèn yíxià nàge shìqing.)"
+    },
+    {
+      "id": 4,
+      "ka": "work-meetings",
+      "kaName": "Work & Meetings",
+      "question": "You've just been given a task and want to nail down exactly when it's due. Which chunk fits best?",
+      "options": {
+        "A": "截止日期是什么时候？ (Jiézhǐ rìqī shì shénme shíhou?)",
+        "B": "方便的话，能不能把截止日期往后推一下？ (Fāngbiàn dehuà, néng bu néng bǎ jiézhǐ rìqī wǎnghòu tuī yíxià?)",
+        "C": "这个延误是我的责任。 (Zhège yánwù shì wǒ de zérèn.)",
+        "D": "麻烦尽快给我回复一下。 (Máfan jǐnkuài gěi wǒ huífù yíxià.)"
+      },
+      "correct": "A",
+      "explanation": "✓ Correct — 截止日期是什么时候？ (Jiézhǐ rìqī shì shénme shíhou?) — \"What's the deadline?\". This is a chunk for Confirming the Deadline: used to ask about or confirm a deadline, or check whether the timeline given is workable.\nSimilar chunks:\n- 你觉得这个时间够吗？ (Nǐ juéde zhège shíjiān gòu ma?)\n- 我们确认一下时间，行吗？ (Wǒmen quèrèn yíxià shíjiān, xíng ma?)\n- 最晚周五之前交给我。 (Zuì wǎn zhōuwǔ zhīqián jiāo gěi wǒ.)\n\n✗ 方便的话，能不能把截止日期往后推一下？ (Fāngbiàn dehuà, néng bu néng bǎ jiézhǐ rìqī wǎnghòu tuī yíxià?) — \"If it's not too much trouble, could we push the deadline back a bit?\". This belongs to Asking for an Extension — used to politely request more time or an extended deadline on a task, not this context.\nSimilar chunks:\n- 我可能没办法按时完成。 (Wǒ kěnéng méi bànfǎ ànshí wánchéng.)\n- 时间上有点紧，能延一下吗？ (Shíjiān shàng yǒudiǎn jǐn, néng yán yíxià ma?)\n- 能不能再宽限我两天？ (Néng bu néng zài kuānxiàn wǒ liǎng tiān?)\n\n✗ 这个延误是我的责任。 (Zhège yánwù shì wǒ de zérèn.) — \"This delay is on me\". This belongs to Owning Up to a Delay — used to apologize for a missed or slipping deadline and take responsibility for the delay, not this context.\nSimilar chunks:\n- 我们尽量把耽误的时间补回来。 (Wǒmen jǐnliàng bǎ dānwu de shíjiān bǔ huílái.)\n- 抱歉，进度比预期慢了一些。 (Bàoqiàn, jìndù bǐ yùqī màn le yìxiē.)\n- 不好意思，这次可能要晚一点交。 (Bù hǎoyìsi, zhè cì kěnéng yào wǎn yìdiǎn jiāo.)\n\n✗ 麻烦尽快给我回复一下。 (Máfan jǐnkuài gěi wǒ huífù yíxià.) — \"Please get back to me as soon as you can\". This belongs to Following Up on a Task — used to check in on or follow up about a task, or to politely nudge someone for a response, not this context.\nSimilar chunks:\n- 想跟你确认一下那个事情。 (Xiǎng gēn nǐ quèrèn yíxià nàge shìqing.)\n- 那件事进行得怎么样了？ (Nà jiàn shì jìnxíng de zěnmeyàng le?)\n- 不好意思催一下，那个东西好了吗？ (Bù hǎoyìsi cuī yíxià, nàge dōngxi hǎo le ma?)"
+    },
+    {
+      "id": 5,
+      "ka": "work-meetings",
+      "kaName": "Work & Meetings",
+      "question": "Your manager stops by to ask how a project you're working on is coming along. Which chunk fits best?",
+      "options": {
+        "A": "想跟你确认一下那个事情。 (Xiǎng gēn nǐ quèrèn yíxià nàge shìqing.)",
+        "B": "目前一切都按计划进行。 (Mùqián yíqiè dōu àn jìhuà jìnxíng.)",
+        "C": "我们尽量把耽误的时间补回来。 (Wǒmen jǐnliàng bǎ dānwu de shíjiān bǔ huílái.)",
+        "D": "你能不能负责一下这部分？ (Nǐ néng bu néng fùzé yíxià zhè bùfèn?)"
+      },
+      "correct": "B",
+      "explanation": "✗ 想跟你确认一下那个事情。 (Xiǎng gēn nǐ quèrèn yíxià nàge shìqing.) — \"I wanted to check in with you about that\". This belongs to Following Up on a Task — used to check in on or follow up about a task, or to politely nudge someone for a response, not this context.\nSimilar chunks:\n- 麻烦尽快给我回复一下。 (Máfan jǐnkuài gěi wǒ huífù yíxià.)\n- 不好意思催一下，那个东西好了吗？ (Bù hǎoyìsi cuī yíxià, nàge dōngxi hǎo le ma?)\n- 那件事进行得怎么样了？ (Nà jiàn shì jìnxíng de zěnmeyàng le?)\n\n✓ Correct — 目前一切都按计划进行。 (Mùqián yíqiè dōu àn jìhuà jìnxíng.) — \"Everything's on track so far\". This is a chunk for Giving a Progress Update: used to ask about or report on the progress of a task, including how much has been completed.\nSimilar chunks:\n- 已经完成大概八成了。 (Yǐjīng wánchéng dàgài bā chéng le.)\n- 还剩一点点，快好了。 (Hái shèng yìdiǎndiǎn, kuài hǎo le.)\n- 这部分我做完了。 (Zhè bùfèn wǒ zuò wán le.)\n\n✗ 我们尽量把耽误的时间补回来。 (Wǒmen jǐnliàng bǎ dānwu de shíjiān bǔ huílái.) — \"We'll do our best to make up for the lost time\". This belongs to Owning Up to a Delay — used to apologize for a missed or slipping deadline and take responsibility for the delay, not this context.\nSimilar chunks:\n- 这个延误是我的责任。 (Zhège yánwù shì wǒ de zérèn.)\n- 抱歉，进度比预期慢了一些。 (Bàoqiàn, jìndù bǐ yùqī màn le yìxiē.)\n- 不好意思，这次可能要晚一点交。 (Bù hǎoyìsi, zhè cì kěnéng yào wǎn yìdiǎn jiāo.)\n\n✗ 你能不能负责一下这部分？ (Nǐ néng bu néng fùzé yíxià zhè bùfèn?) — \"Could you take charge of this part?\". This belongs to Assigning a Specific Task — used to assign a specific task or piece of work to someone and make clear they are responsible for it, not this context.\nSimilar chunks:\n- 这个任务交给你负责。 (Zhège rènwù jiāo gěi nǐ fùzé.)\n- 麻烦你把这个做完。 (Máfan nǐ bǎ zhège zuò wán.)\n- 这个项目由你主导。 (Zhège xiàngmù yóu nǐ zhǔdǎo.)"
+    },
+    {
+      "id": 6,
+      "ka": "work-meetings",
+      "kaName": "Work & Meetings",
+      "question": "Your manager stops by to ask how a project you're working on is coming along. Which chunk fits best?",
+      "options": {
+        "A": "这件事就交给你了。 (Zhè jiàn shì jiù jiāo gěi nǐ le.)",
+        "B": "最晚周五之前交给我。 (Zuì wǎn zhōuwǔ zhīqián jiāo gěi wǒ.)",
+        "C": "已经完成大概八成了。 (Yǐjīng wánchéng dàgài bā chéng le.)",
+        "D": "能不能再宽限我两天？ (Néng bu néng zài kuānxiàn wǒ liǎng tiān?)"
+      },
+      "correct": "C",
+      "explanation": "✗ 这件事就交给你了。 (Zhè jiàn shì jiù jiāo gěi nǐ le.) — \"This one's on you now\". This belongs to Assigning a Specific Task — used to assign a specific task or piece of work to someone and make clear they are responsible for it, not this context.\nSimilar chunks:\n- 你能不能负责一下这部分？ (Nǐ néng bu néng fùzé yíxià zhè bùfèn?)\n- 这个项目由你主导。 (Zhège xiàngmù yóu nǐ zhǔdǎo.)\n- 这个任务交给你负责。 (Zhège rènwù jiāo gěi nǐ fùzé.)\n\n✗ 最晚周五之前交给我。 (Zuì wǎn zhōuwǔ zhīqián jiāo gěi wǒ.) — \"Get it to me by Friday at the latest\". This belongs to Confirming the Deadline — used to ask about or confirm a deadline, or check whether the timeline given is workable, not this context.\nSimilar chunks:\n- 这个什么时候要交？ (Zhège shénme shíhou yào jiāo?)\n- 截止日期是什么时候？ (Jiézhǐ rìqī shì shénme shíhou?)\n- 你觉得这个时间够吗？ (Nǐ juéde zhège shíjiān gòu ma?)\n\n✓ Correct — 已经完成大概八成了。 (Yǐjīng wánchéng dàgài bā chéng le.) — \"It's about eighty percent done\". This is a chunk for Giving a Progress Update: used to ask about or report on the progress of a task, including how much has been completed.\nSimilar chunks:\n- 目前一切都按计划进行。 (Mùqián yíqiè dōu àn jìhuà jìnxíng.)\n- 目前进展得怎么样了？ (Mùqián jìnzhǎn de zěnmeyàng le?)\n- 还剩一点点，快好了。 (Hái shèng yìdiǎndiǎn, kuài hǎo le.)\n\n✗ 能不能再宽限我两天？ (Néng bu néng zài kuānxiàn wǒ liǎng tiān?) — \"Could you give me two more days?\". This belongs to Asking for an Extension — used to politely request more time or an extended deadline on a task, not this context.\nSimilar chunks:\n- 时间上有点紧，能延一下吗？ (Shíjiān shàng yǒudiǎn jǐn, néng yán yíxià ma?)\n- 我可能没办法按时完成。 (Wǒ kěnéng méi bànfǎ ànshí wánchéng.)\n- 方便的话，能不能把截止日期往后推一下？ (Fāngbiàn dehuà, néng bu néng bǎ jiézhǐ rìqī wǎnghòu tuī yíxià?)"
+    },
+    {
+      "id": 7,
+      "ka": "work-meetings",
+      "kaName": "Work & Meetings",
+      "question": "You realize you won't be able to finish a task by the original deadline and need to ask for more time. Which chunk fits best?",
+      "options": {
+        "A": "我们尽量把耽误的时间补回来。 (Wǒmen jǐnliàng bǎ dānwu de shíjiān bǔ huílái.)",
+        "B": "麻烦尽快给我回复一下。 (Máfan jǐnkuài gěi wǒ huífù yíxià.)",
+        "C": "时间上有点紧，能延一下吗？ (Shíjiān shàng yǒudiǎn jǐn, néng yán yíxià ma?)",
+        "D": "这个项目由你主导。 (Zhège xiàngmù yóu nǐ zhǔdǎo.)"
+      },
+      "correct": "C",
+      "explanation": "✗ 我们尽量把耽误的时间补回来。 (Wǒmen jǐnliàng bǎ dānwu de shíjiān bǔ huílái.) — \"We'll do our best to make up for the lost time\". This belongs to Owning Up to a Delay — used to apologize for a missed or slipping deadline and take responsibility for the delay, not this context.\nSimilar chunks:\n- 这个延误是我的责任。 (Zhège yánwù shì wǒ de zérèn.)\n- 抱歉，进度比预期慢了一些。 (Bàoqiàn, jìndù bǐ yùqī màn le yìxiē.)\n- 不好意思，这次可能要晚一点交。 (Bù hǎoyìsi, zhè cì kěnéng yào wǎn yìdiǎn jiāo.)\n\n✗ 麻烦尽快给我回复一下。 (Máfan jǐnkuài gěi wǒ huífù yíxià.) — \"Please get back to me as soon as you can\". This belongs to Following Up on a Task — used to check in on or follow up about a task, or to politely nudge someone for a response, not this context.\nSimilar chunks:\n- 不好意思催一下，那个东西好了吗？ (Bù hǎoyìsi cuī yíxià, nàge dōngxi hǎo le ma?)\n- 那件事进行得怎么样了？ (Nà jiàn shì jìnxíng de zěnmeyàng le?)\n- 想跟你确认一下那个事情。 (Xiǎng gēn nǐ quèrèn yíxià nàge shìqing.)\n\n✓ Correct — 时间上有点紧，能延一下吗？ (Shíjiān shàng yǒudiǎn jǐn, néng yán yíxià ma?) — \"Time's a bit tight — could we push it back a little?\". This is a chunk for Asking for an Extension: used to politely request more time or an extended deadline on a task.\nSimilar chunks:\n- 方便的话，能不能把截止日期往后推一下？ (Fāngbiàn dehuà, néng bu néng bǎ jiézhǐ rìqī wǎnghòu tuī yíxià?)\n- 我可能没办法按时完成。 (Wǒ kěnéng méi bànfǎ ànshí wánchéng.)\n- 能不能再宽限我两天？ (Néng bu néng zài kuānxiàn wǒ liǎng tiān?)\n\n✗ 这个项目由你主导。 (Zhège xiàngmù yóu nǐ zhǔdǎo.) — \"You'll be leading this project\". This belongs to Assigning a Specific Task — used to assign a specific task or piece of work to someone and make clear they are responsible for it, not this context.\nSimilar chunks:\n- 你能不能负责一下这部分？ (Nǐ néng bu néng fùzé yíxià zhè bùfèn?)\n- 这件事就交给你了。 (Zhè jiàn shì jiù jiāo gěi nǐ le.)\n- 麻烦你把这个做完。 (Máfan nǐ bǎ zhège zuò wán.)"
+    },
+    {
+      "id": 8,
+      "ka": "work-meetings",
+      "kaName": "Work & Meetings",
+      "question": "You realize you won't be able to finish a task by the original deadline and need to ask for more time. Which chunk fits best?",
+      "options": {
+        "A": "麻烦尽快给我回复一下。 (Máfan jǐnkuài gěi wǒ huífù yíxià.)",
+        "B": "想跟你确认一下那个事情。 (Xiǎng gēn nǐ quèrèn yíxià nàge shìqing.)",
+        "C": "能不能再宽限我两天？ (Néng bu néng zài kuānxiàn wǒ liǎng tiān?)",
+        "D": "目前一切都按计划进行。 (Mùqián yíqiè dōu àn jìhuà jìnxíng.)"
+      },
+      "correct": "C",
+      "explanation": "✗ 麻烦尽快给我回复一下。 (Máfan jǐnkuài gěi wǒ huífù yíxià.) — \"Please get back to me as soon as you can\". This belongs to Following Up on a Task — used to check in on or follow up about a task, or to politely nudge someone for a response, not this context.\nSimilar chunks:\n- 想跟你确认一下那个事情。 (Xiǎng gēn nǐ quèrèn yíxià nàge shìqing.)\n- 那件事进行得怎么样了？ (Nà jiàn shì jìnxíng de zěnmeyàng le?)\n- 不好意思催一下，那个东西好了吗？ (Bù hǎoyìsi cuī yíxià, nàge dōngxi hǎo le ma?)\n\n✗ 想跟你确认一下那个事情。 (Xiǎng gēn nǐ quèrèn yíxià nàge shìqing.) — \"I wanted to check in with you about that\". This belongs to Following Up on a Task — used to check in on or follow up about a task, or to politely nudge someone for a response, not this context.\nSimilar chunks:\n- 那件事进行得怎么样了？ (Nà jiàn shì jìnxíng de zěnmeyàng le?)\n- 不好意思催一下，那个东西好了吗？ (Bù hǎoyìsi cuī yíxià, nàge dōngxi hǎo le ma?)\n- 麻烦尽快给我回复一下。 (Máfan jǐnkuài gěi wǒ huífù yíxià.)\n\n✓ Correct — 能不能再宽限我两天？ (Néng bu néng zài kuānxiàn wǒ liǎng tiān?) — \"Could you give me two more days?\". This is a chunk for Asking for an Extension: used to politely request more time or an extended deadline on a task.\nSimilar chunks:\n- 我可能没办法按时完成。 (Wǒ kěnéng méi bànfǎ ànshí wánchéng.)\n- 方便的话，能不能把截止日期往后推一下？ (Fāngbiàn dehuà, néng bu néng bǎ jiézhǐ rìqī wǎnghòu tuī yíxià?)\n- 时间上有点紧，能延一下吗？ (Shíjiān shàng yǒudiǎn jǐn, néng yán yíxià ma?)\n\n✗ 目前一切都按计划进行。 (Mùqián yíqiè dōu àn jìhuà jìnxíng.) — \"Everything's on track so far\". This belongs to Giving a Progress Update — used to ask about or report on the progress of a task, including how much has been completed, not this context.\nSimilar chunks:\n- 已经完成大概八成了。 (Yǐjīng wánchéng dàgài bā chéng le.)\n- 目前进展得怎么样了？ (Mùqián jìnzhǎn de zěnmeyàng le?)\n- 这部分我做完了。 (Zhè bùfèn wǒ zuò wán le.)"
+    },
+    {
+      "id": 9,
+      "ka": "work-meetings",
+      "kaName": "Work & Meetings",
+      "question": "Some time has passed and you haven't heard back, so you need to nudge a colleague about a task you're waiting on. Which chunk fits best?",
+      "options": {
+        "A": "我们确认一下时间，行吗？ (Wǒmen quèrèn yíxià shíjiān, xíng ma?)",
+        "B": "我们尽量把耽误的时间补回来。 (Wǒmen jǐnliàng bǎ dānwu de shíjiān bǔ huílái.)",
+        "C": "那件事进行得怎么样了？ (Nà jiàn shì jìnxíng de zěnmeyàng le?)",
+        "D": "目前进展得怎么样了？ (Mùqián jìnzhǎn de zěnmeyàng le?)"
+      },
+      "correct": "C",
+      "explanation": "✗ 我们确认一下时间，行吗？ (Wǒmen quèrèn yíxià shíjiān, xíng ma?) — \"Can we just confirm the timing?\". This belongs to Confirming the Deadline — used to ask about or confirm a deadline, or check whether the timeline given is workable, not this context.\nSimilar chunks:\n- 最晚周五之前交给我。 (Zuì wǎn zhōuwǔ zhīqián jiāo gěi wǒ.)\n- 截止日期是什么时候？ (Jiézhǐ rìqī shì shénme shíhou?)\n- 这个什么时候要交？ (Zhège shénme shíhou yào jiāo?)\n\n✗ 我们尽量把耽误的时间补回来。 (Wǒmen jǐnliàng bǎ dānwu de shíjiān bǔ huílái.) — \"We'll do our best to make up for the lost time\". This belongs to Owning Up to a Delay — used to apologize for a missed or slipping deadline and take responsibility for the delay, not this context.\nSimilar chunks:\n- 不好意思，这次可能要晚一点交。 (Bù hǎoyìsi, zhè cì kěnéng yào wǎn yìdiǎn jiāo.)\n- 这个延误是我的责任。 (Zhège yánwù shì wǒ de zérèn.)\n- 抱歉，进度比预期慢了一些。 (Bàoqiàn, jìndù bǐ yùqī màn le yìxiē.)\n\n✓ Correct — 那件事进行得怎么样了？ (Nà jiàn shì jìnxíng de zěnmeyàng le?) — \"How's that thing coming along?\". This is a chunk for Following Up on a Task: used to check in on or follow up about a task, or to politely nudge someone for a response.\nSimilar chunks:\n- 不好意思催一下，那个东西好了吗？ (Bù hǎoyìsi cuī yíxià, nàge dōngxi hǎo le ma?)\n- 麻烦尽快给我回复一下。 (Máfan jǐnkuài gěi wǒ huífù yíxià.)\n- 想跟你确认一下那个事情。 (Xiǎng gēn nǐ quèrèn yíxià nàge shìqing.)\n\n✗ 目前进展得怎么样了？ (Mùqián jìnzhǎn de zěnmeyàng le?) — \"How's it going so far?\". This belongs to Giving a Progress Update — used to ask about or report on the progress of a task, including how much has been completed, not this context.\nSimilar chunks:\n- 这部分我做完了。 (Zhè bùfèn wǒ zuò wán le.)\n- 已经完成大概八成了。 (Yǐjīng wánchéng dàgài bā chéng le.)\n- 还剩一点点，快好了。 (Hái shèng yìdiǎndiǎn, kuài hǎo le.)"
+    },
+    {
+      "id": 10,
+      "ka": "work-meetings",
+      "kaName": "Work & Meetings",
+      "question": "Some time has passed and you haven't heard back, so you need to nudge a colleague about a task you're waiting on. Which chunk fits best?",
+      "options": {
+        "A": "这个延误是我的责任。 (Zhège yánwù shì wǒ de zérèn.)",
+        "B": "你能不能负责一下这部分？ (Nǐ néng bu néng fùzé yíxià zhè bùfèn?)",
+        "C": "麻烦你把这个做完。 (Máfan nǐ bǎ zhège zuò wán.)",
+        "D": "想跟你确认一下那个事情。 (Xiǎng gēn nǐ quèrèn yíxià nàge shìqing.)"
+      },
+      "correct": "D",
+      "explanation": "✗ 这个延误是我的责任。 (Zhège yánwù shì wǒ de zérèn.) — \"This delay is on me\". This belongs to Owning Up to a Delay — used to apologize for a missed or slipping deadline and take responsibility for the delay, not this context.\nSimilar chunks:\n- 不好意思，这次可能要晚一点交。 (Bù hǎoyìsi, zhè cì kěnéng yào wǎn yìdiǎn jiāo.)\n- 我们尽量把耽误的时间补回来。 (Wǒmen jǐnliàng bǎ dānwu de shíjiān bǔ huílái.)\n- 抱歉，进度比预期慢了一些。 (Bàoqiàn, jìndù bǐ yùqī màn le yìxiē.)\n\n✗ 你能不能负责一下这部分？ (Nǐ néng bu néng fùzé yíxià zhè bùfèn?) — \"Could you take charge of this part?\". This belongs to Assigning a Specific Task — used to assign a specific task or piece of work to someone and make clear they are responsible for it, not this context.\nSimilar chunks:\n- 这个任务交给你负责。 (Zhège rènwù jiāo gěi nǐ fùzé.)\n- 这个项目由你主导。 (Zhège xiàngmù yóu nǐ zhǔdǎo.)\n- 麻烦你把这个做完。 (Máfan nǐ bǎ zhège zuò wán.)\n\n✗ 麻烦你把这个做完。 (Máfan nǐ bǎ zhège zuò wán.) — \"Could you please get this finished?\". This belongs to Assigning a Specific Task — used to assign a specific task or piece of work to someone and make clear they are responsible for it, not this context.\nSimilar chunks:\n- 这个任务交给你负责。 (Zhège rènwù jiāo gěi nǐ fùzé.)\n- 这个项目由你主导。 (Zhège xiàngmù yóu nǐ zhǔdǎo.)\n- 这件事就交给你了。 (Zhè jiàn shì jiù jiāo gěi nǐ le.)\n\n✓ Correct — 想跟你确认一下那个事情。 (Xiǎng gēn nǐ quèrèn yíxià nàge shìqing.) — \"I wanted to check in with you about that\". This is a chunk for Following Up on a Task: used to check in on or follow up about a task, or to politely nudge someone for a response.\nSimilar chunks:\n- 那件事进行得怎么样了？ (Nà jiàn shì jìnxíng de zěnmeyàng le?)\n- 不好意思催一下，那个东西好了吗？ (Bù hǎoyìsi cuī yíxià, nàge dōngxi hǎo le ma?)\n- 麻烦尽快给我回复一下。 (Máfan jǐnkuài gěi wǒ huífù yíxià.)"
+    },
+    {
+      "id": 11,
+      "ka": "work-meetings",
+      "kaName": "Work & Meetings",
+      "question": "You're not going to hit your deadline and need to tell your team while taking responsibility for the delay. Which chunk fits best?",
+      "options": {
+        "A": "麻烦你把这个做完。 (Máfan nǐ bǎ zhège zuò wán.)",
+        "B": "目前一切都按计划进行。 (Mùqián yíqiè dōu àn jìhuà jìnxíng.)",
+        "C": "我可能没办法按时完成。 (Wǒ kěnéng méi bànfǎ ànshí wánchéng.)",
+        "D": "这个延误是我的责任。 (Zhège yánwù shì wǒ de zérèn.)"
+      },
+      "correct": "D",
+      "explanation": "✗ 麻烦你把这个做完。 (Máfan nǐ bǎ zhège zuò wán.) — \"Could you please get this finished?\". This belongs to Assigning a Specific Task — used to assign a specific task or piece of work to someone and make clear they are responsible for it, not this context.\nSimilar chunks:\n- 你能不能负责一下这部分？ (Nǐ néng bu néng fùzé yíxià zhè bùfèn?)\n- 这件事就交给你了。 (Zhè jiàn shì jiù jiāo gěi nǐ le.)\n- 这个任务交给你负责。 (Zhège rènwù jiāo gěi nǐ fùzé.)\n\n✗ 目前一切都按计划进行。 (Mùqián yíqiè dōu àn jìhuà jìnxíng.) — \"Everything's on track so far\". This belongs to Giving a Progress Update — used to ask about or report on the progress of a task, including how much has been completed, not this context.\nSimilar chunks:\n- 还剩一点点，快好了。 (Hái shèng yìdiǎndiǎn, kuài hǎo le.)\n- 目前进展得怎么样了？ (Mùqián jìnzhǎn de zěnmeyàng le?)\n- 已经完成大概八成了。 (Yǐjīng wánchéng dàgài bā chéng le.)\n\n✗ 我可能没办法按时完成。 (Wǒ kěnéng méi bànfǎ ànshí wánchéng.) — \"I might not be able to finish on time\". This belongs to Asking for an Extension — used to politely request more time or an extended deadline on a task, not this context.\nSimilar chunks:\n- 方便的话，能不能把截止日期往后推一下？ (Fāngbiàn dehuà, néng bu néng bǎ jiézhǐ rìqī wǎnghòu tuī yíxià?)\n- 能不能再宽限我两天？ (Néng bu néng zài kuānxiàn wǒ liǎng tiān?)\n- 时间上有点紧，能延一下吗？ (Shíjiān shàng yǒudiǎn jǐn, néng yán yíxià ma?)\n\n✓ Correct — 这个延误是我的责任。 (Zhège yánwù shì wǒ de zérèn.) — \"This delay is on me\". This is a chunk for Owning Up to a Delay: used to apologize for a missed or slipping deadline and take responsibility for the delay.\nSimilar chunks:\n- 抱歉，进度比预期慢了一些。 (Bàoqiàn, jìndù bǐ yùqī màn le yìxiē.)\n- 不好意思，这次可能要晚一点交。 (Bù hǎoyìsi, zhè cì kěnéng yào wǎn yìdiǎn jiāo.)\n- 我们尽量把耽误的时间补回来。 (Wǒmen jǐnliàng bǎ dānwu de shíjiān bǔ huílái.)"
+    },
+    {
+      "id": 12,
+      "ka": "work-meetings",
+      "kaName": "Work & Meetings",
+      "question": "You're not going to hit your deadline and need to tell your team while taking responsibility for the delay. Which chunk fits best?",
+      "options": {
+        "A": "你觉得这个时间够吗？ (Nǐ juéde zhège shíjiān gòu ma?)",
+        "B": "想跟你确认一下那个事情。 (Xiǎng gēn nǐ quèrèn yíxià nàge shìqing.)",
+        "C": "我们尽量把耽误的时间补回来。 (Wǒmen jǐnliàng bǎ dānwu de shíjiān bǔ huílái.)",
+        "D": "不好意思催一下，那个东西好了吗？ (Bù hǎoyìsi cuī yíxià, nàge dōngxi hǎo le ma?)"
+      },
+      "correct": "C",
+      "explanation": "✗ 你觉得这个时间够吗？ (Nǐ juéde zhège shíjiān gòu ma?) — \"Do you think that's enough time?\". This belongs to Confirming the Deadline — used to ask about or confirm a deadline, or check whether the timeline given is workable, not this context.\nSimilar chunks:\n- 我们确认一下时间，行吗？ (Wǒmen quèrèn yíxià shíjiān, xíng ma?)\n- 这个什么时候要交？ (Zhège shénme shíhou yào jiāo?)\n- 截止日期是什么时候？ (Jiézhǐ rìqī shì shénme shíhou?)\n\n✗ 想跟你确认一下那个事情。 (Xiǎng gēn nǐ quèrèn yíxià nàge shìqing.) — \"I wanted to check in with you about that\". This belongs to Following Up on a Task — used to check in on or follow up about a task, or to politely nudge someone for a response, not this context.\nSimilar chunks:\n- 不好意思催一下，那个东西好了吗？ (Bù hǎoyìsi cuī yíxià, nàge dōngxi hǎo le ma?)\n- 麻烦尽快给我回复一下。 (Máfan jǐnkuài gěi wǒ huífù yíxià.)\n- 那件事进行得怎么样了？ (Nà jiàn shì jìnxíng de zěnmeyàng le?)\n\n✓ Correct — 我们尽量把耽误的时间补回来。 (Wǒmen jǐnliàng bǎ dānwu de shíjiān bǔ huílái.) — \"We'll do our best to make up for the lost time\". This is a chunk for Owning Up to a Delay: used to apologize for a missed or slipping deadline and take responsibility for the delay.\nSimilar chunks:\n- 抱歉，进度比预期慢了一些。 (Bàoqiàn, jìndù bǐ yùqī màn le yìxiē.)\n- 不好意思，这次可能要晚一点交。 (Bù hǎoyìsi, zhè cì kěnéng yào wǎn yìdiǎn jiāo.)\n- 这个延误是我的责任。 (Zhège yánwù shì wǒ de zérèn.)\n\n✗ 不好意思催一下，那个东西好了吗？ (Bù hǎoyìsi cuī yíxià, nàge dōngxi hǎo le ma?) — \"Sorry to nudge you, but is that ready yet?\". This belongs to Following Up on a Task — used to check in on or follow up about a task, or to politely nudge someone for a response, not this context.\nSimilar chunks:\n- 那件事进行得怎么样了？ (Nà jiàn shì jìnxíng de zěnmeyàng le?)\n- 麻烦尽快给我回复一下。 (Máfan jǐnkuài gěi wǒ huífù yíxià.)\n- 想跟你确认一下那个事情。 (Xiǎng gēn nǐ quèrèn yíxià nàge shìqing.)"
+    }
+  ]
+}

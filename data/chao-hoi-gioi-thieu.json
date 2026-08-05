@@ -1,0 +1,174 @@
+{
+  "examId": "chao-hoi-gioi-thieu",
+  "title": "Greetings & Self-Introduction",
+  "questions": [
+    {
+      "id": 1,
+      "ka": "social-culture",
+      "kaName": "Social & Culture",
+      "question": "You're about to greet someone, or a whole group of people, in an ordinary daily situation — walking into a room, meeting a stranger, or starting the day. Which chunk fits best?",
+      "options": {
+        "A": "叫我小陈就行。 (Jiào wǒ Xiǎo Chén jiù xíng.)",
+        "B": "很高兴认识大家。 (Hěn gāoxìng rènshi dàjiā.)",
+        "C": "你好！ (Nǐ hǎo!)",
+        "D": "你们俩还没见过面吧？ (Nǐmen liǎ hái méi jiànguo miàn ba?)"
+      },
+      "correct": "C",
+      "explanation": "✗ 叫我小陈就行。 (Jiào wǒ Xiǎo Chén jiù xíng.) — \"Just call me Xiao Chen\". This belongs to Choosing a Form of Address — used to ask how to address someone or to tell someone what to call you, reflecting relative status and closeness, not this context.\nSimilar chunks:\n- 您怎么称呼？ (Nín zěnme chēnghu?)\n- 陈老师，您好。 (Chén lǎoshī, nín hǎo.)\n- 以后叫我老张吧。 (Yǐhòu jiào wǒ Lǎo Zhāng ba.)\n\n✗ 很高兴认识大家。 (Hěn gāoxìng rènshi dàjiā.) — \"Nice to meet you all\". This belongs to Introducing Yourself — used when introducing yourself to others, covering your name, background, or occupation, not this context.\nSimilar chunks:\n- 我是从越南来的。 (Wǒ shì cóng Yuènán lái de.)\n- 我在一家科技公司工作。 (Wǒ zài yì jiā kējì gōngsī gōngzuò.)\n- 我先自我介绍一下。 (Wǒ xiān zìwǒ jièshào yíxià.)\n\n✓ Correct — 你好！ (Nǐ hǎo!) — \"Hello!\". This is a chunk for Everyday Greetings: used for basic daily greetings, from casual hellos to polite openers before asking someone something.\nSimilar chunks:\n- 你好，请问... (Nǐ hǎo, qǐngwèn...)\n- 早上好！ (Zǎoshang hǎo!)\n- 您好，打扰一下。 (Nín hǎo, dǎrǎo yíxià.)\n\n✗ 你们俩还没见过面吧？ (Nǐmen liǎ hái méi jiànguo miàn ba?) — \"You two haven't met yet, have you?\". This belongs to Introducing Someone Else — used when introducing two people to each other or presenting someone else by name and role, not this context.\nSimilar chunks:\n- 彼此认识一下。 (Bǐcǐ rènshi yíxià.)\n- 快叫叔叔好。 (Kuài jiào shūshu hǎo.)\n- 这位是我们公司的王经理。 (Zhè wèi shì wǒmen gōngsī de Wáng jīnglǐ.)"
+    },
+    {
+      "id": 2,
+      "ka": "social-culture",
+      "kaName": "Social & Culture",
+      "question": "You're about to greet someone, or a whole group of people, in an ordinary daily situation — walking into a room, meeting a stranger, or starting the day. Which chunk fits best?",
+      "options": {
+        "A": "我先自我介绍一下。 (Wǒ xiān zìwǒ jièshào yíxià.)",
+        "B": "我在一家科技公司工作。 (Wǒ zài yì jiā kējì gōngsī gōngzuò.)",
+        "C": "你好，请问... (Nǐ hǎo, qǐngwèn...)",
+        "D": "陈老师，您好。 (Chén lǎoshī, nín hǎo.)"
+      },
+      "correct": "C",
+      "explanation": "✗ 我先自我介绍一下。 (Wǒ xiān zìwǒ jièshào yíxià.) — \"Let me introduce myself first\". This belongs to Introducing Yourself — used when introducing yourself to others, covering your name, background, or occupation, not this context.\nSimilar chunks:\n- 很高兴认识大家。 (Hěn gāoxìng rènshi dàjiā.)\n- 我是从越南来的。 (Wǒ shì cóng Yuènán lái de.)\n- 我叫阮氏梅，你可以叫我梅。 (Wǒ jiào Ruǎn Shì Méi, nǐ kěyǐ jiào wǒ Méi.)\n\n✗ 我在一家科技公司工作。 (Wǒ zài yì jiā kējì gōngsī gōngzuò.) — \"I work at a tech company\". This belongs to Introducing Yourself — used when introducing yourself to others, covering your name, background, or occupation, not this context.\nSimilar chunks:\n- 我叫阮氏梅，你可以叫我梅。 (Wǒ jiào Ruǎn Shì Méi, nǐ kěyǐ jiào wǒ Méi.)\n- 很高兴认识大家。 (Hěn gāoxìng rènshi dàjiā.)\n- 我是从越南来的。 (Wǒ shì cóng Yuènán lái de.)\n\n✓ Correct — 你好，请问... (Nǐ hǎo, qǐngwèn...) — \"Hello, may I ask\". This is a chunk for Everyday Greetings: used for basic daily greetings, from casual hellos to polite openers before asking someone something.\nSimilar chunks:\n- 早上好！ (Zǎoshang hǎo!)\n- 您好，打扰一下。 (Nín hǎo, dǎrǎo yíxià.)\n- 你好！ (Nǐ hǎo!)\n\n✗ 陈老师，您好。 (Chén lǎoshī, nín hǎo.) — \"Hello, Teacher Chen\". This belongs to Choosing a Form of Address — used to ask how to address someone or to tell someone what to call you, reflecting relative status and closeness, not this context.\nSimilar chunks:\n- 以后叫我老张吧。 (Yǐhòu jiào wǒ Lǎo Zhāng ba.)\n- 您怎么称呼？ (Nín zěnme chēnghu?)\n- 叫我小陈就行。 (Jiào wǒ Xiǎo Chén jiù xíng.)"
+    },
+    {
+      "id": 3,
+      "ka": "social-culture",
+      "kaName": "Social & Culture",
+      "question": "You've just bumped into someone you know but haven't seen in a long time. Which chunk fits best?",
+      "options": {
+        "A": "我先自我介绍一下。 (Wǒ xiān zìwǒ jièshào yíxià.)",
+        "B": "又见面了。 (Yòu jiànmiàn le.)",
+        "C": "你好！ (Nǐ hǎo!)",
+        "D": "彼此认识一下。 (Bǐcǐ rènshi yíxià.)"
+      },
+      "correct": "B",
+      "explanation": "✗ 我先自我介绍一下。 (Wǒ xiān zìwǒ jièshào yíxià.) — \"Let me introduce myself first\". This belongs to Introducing Yourself — used when introducing yourself to others, covering your name, background, or occupation, not this context.\nSimilar chunks:\n- 我叫阮氏梅，你可以叫我梅。 (Wǒ jiào Ruǎn Shì Méi, nǐ kěyǐ jiào wǒ Méi.)\n- 很高兴认识大家。 (Hěn gāoxìng rènshi dàjiā.)\n- 我在一家科技公司工作。 (Wǒ zài yì jiā kējì gōngsī gōngzuò.)\n\n✓ Correct — 又见面了。 (Yòu jiànmiàn le.) — \"We meet again\". This is a chunk for Greeting an Old Acquaintance: used when greeting someone you already know after a period of not seeing them, often expressing surprise or catching up.\nSimilar chunks:\n- 最近怎么样？ (Zuìjìn zěnmeyàng?)\n- 你还是老样子。 (Nǐ háishi lǎo yàngzi.)\n- 没想到在这儿遇到你。 (Méi xiǎngdào zài zhèr yùdào nǐ.)\n\n✗ 你好！ (Nǐ hǎo!) — \"Hello!\". This belongs to Everyday Greetings — used for basic daily greetings, from casual hellos to polite openers before asking someone something, not this context.\nSimilar chunks:\n- 您好，打扰一下。 (Nín hǎo, dǎrǎo yíxià.)\n- 大家好！ (Dàjiā hǎo!)\n- 你好，请问... (Nǐ hǎo, qǐngwèn...)\n\n✗ 彼此认识一下。 (Bǐcǐ rènshi yíxià.) — \"Go ahead and get to know each other\". This belongs to Introducing Someone Else — used when introducing two people to each other or presenting someone else by name and role, not this context.\nSimilar chunks:\n- 这位是我们公司的王经理。 (Zhè wèi shì wǒmen gōngsī de Wáng jīnglǐ.)\n- 我来介绍一下，这是我同事小李。 (Wǒ lái jièshào yíxià, zhè shì wǒ tóngshì Xiǎo Lǐ.)\n- 你们俩还没见过面吧？ (Nǐmen liǎ hái méi jiànguo miàn ba?)"
+    },
+    {
+      "id": 4,
+      "ka": "social-culture",
+      "kaName": "Social & Culture",
+      "question": "You've just bumped into someone you know but haven't seen in a long time. Which chunk fits best?",
+      "options": {
+        "A": "我先自我介绍一下。 (Wǒ xiān zìwǒ jièshào yíxià.)",
+        "B": "没想到在这儿遇到你。 (Méi xiǎngdào zài zhèr yùdào nǐ.)",
+        "C": "保持联系。 (Bǎochí liánxì.)",
+        "D": "改天再聊。 (Gǎitiān zài liáo.)"
+      },
+      "correct": "B",
+      "explanation": "✗ 我先自我介绍一下。 (Wǒ xiān zìwǒ jièshào yíxià.) — \"Let me introduce myself first\". This belongs to Introducing Yourself — used when introducing yourself to others, covering your name, background, or occupation, not this context.\nSimilar chunks:\n- 很高兴认识大家。 (Hěn gāoxìng rènshi dàjiā.)\n- 我叫阮氏梅，你可以叫我梅。 (Wǒ jiào Ruǎn Shì Méi, nǐ kěyǐ jiào wǒ Méi.)\n- 我是从越南来的。 (Wǒ shì cóng Yuènán lái de.)\n\n✓ Correct — 没想到在这儿遇到你。 (Méi xiǎngdào zài zhèr yùdào nǐ.) — \"I didn't expect to run into you here\". This is a chunk for Greeting an Old Acquaintance: used when greeting someone you already know after a period of not seeing them, often expressing surprise or catching up.\nSimilar chunks:\n- 你还是老样子。 (Nǐ háishi lǎo yàngzi.)\n- 又见面了。 (Yòu jiànmiàn le.)\n- 最近怎么样？ (Zuìjìn zěnmeyàng?)\n\n✗ 保持联系。 (Bǎochí liánxì.) — \"Stay in touch\". This belongs to Saying Goodbye — used to end a conversation or visit and part ways politely, not this context.\nSimilar chunks:\n- 改天再聊。 (Gǎitiān zài liáo.)\n- 慢走。 (Màn zǒu.)\n- 再见！ (Zàijiàn!)\n\n✗ 改天再聊。 (Gǎitiān zài liáo.) — \"Let's talk again some other time\". This belongs to Saying Goodbye — used to end a conversation or visit and part ways politely, not this context.\nSimilar chunks:\n- 慢走。 (Màn zǒu.)\n- 我先走了。 (Wǒ xiān zǒu le.)\n- 保持联系。 (Bǎochí liánxì.)"
+    },
+    {
+      "id": 5,
+      "ka": "social-culture",
+      "kaName": "Social & Culture",
+      "question": "You're meeting a new group of people and it's your turn to say a few words about who you are. Which chunk fits best?",
+      "options": {
+        "A": "早上好！ (Zǎoshang hǎo!)",
+        "B": "又见面了。 (Yòu jiànmiàn le.)",
+        "C": "大家好！ (Dàjiā hǎo!)",
+        "D": "我先自我介绍一下。 (Wǒ xiān zìwǒ jièshào yíxià.)"
+      },
+      "correct": "D",
+      "explanation": "✗ 早上好！ (Zǎoshang hǎo!) — \"Good morning!\". This belongs to Everyday Greetings — used for basic daily greetings, from casual hellos to polite openers before asking someone something, not this context.\nSimilar chunks:\n- 您好，打扰一下。 (Nín hǎo, dǎrǎo yíxià.)\n- 你好！ (Nǐ hǎo!)\n- 你好，请问... (Nǐ hǎo, qǐngwèn...)\n\n✗ 又见面了。 (Yòu jiànmiàn le.) — \"We meet again\". This belongs to Greeting an Old Acquaintance — used when greeting someone you already know after a period of not seeing them, often expressing surprise or catching up, not this context.\nSimilar chunks:\n- 最近怎么样？ (Zuìjìn zěnmeyàng?)\n- 你还是老样子。 (Nǐ háishi lǎo yàngzi.)\n- 没想到在这儿遇到你。 (Méi xiǎngdào zài zhèr yùdào nǐ.)\n\n✗ 大家好！ (Dàjiā hǎo!) — \"Hi everyone!\". This belongs to Everyday Greetings — used for basic daily greetings, from casual hellos to polite openers before asking someone something, not this context.\nSimilar chunks:\n- 您好，打扰一下。 (Nín hǎo, dǎrǎo yíxià.)\n- 你好，请问... (Nǐ hǎo, qǐngwèn...)\n- 你好！ (Nǐ hǎo!)\n\n✓ Correct — 我先自我介绍一下。 (Wǒ xiān zìwǒ jièshào yíxià.) — \"Let me introduce myself first\". This is a chunk for Introducing Yourself: used when introducing yourself to others, covering your name, background, or occupation.\nSimilar chunks:\n- 我是从越南来的。 (Wǒ shì cóng Yuènán lái de.)\n- 很高兴认识大家。 (Hěn gāoxìng rènshi dàjiā.)\n- 我叫阮氏梅，你可以叫我梅。 (Wǒ jiào Ruǎn Shì Méi, nǐ kěyǐ jiào wǒ Méi.)"
+    },
+    {
+      "id": 6,
+      "ka": "social-culture",
+      "kaName": "Social & Culture",
+      "question": "You're meeting a new group of people and it's your turn to say a few words about who you are. Which chunk fits best?",
+      "options": {
+        "A": "早上好！ (Zǎoshang hǎo!)",
+        "B": "你还是老样子。 (Nǐ háishi lǎo yàngzi.)",
+        "C": "我在一家科技公司工作。 (Wǒ zài yì jiā kējì gōngsī gōngzuò.)",
+        "D": "我来介绍一下，这是我同事小李。 (Wǒ lái jièshào yíxià, zhè shì wǒ tóngshì Xiǎo Lǐ.)"
+      },
+      "correct": "C",
+      "explanation": "✗ 早上好！ (Zǎoshang hǎo!) — \"Good morning!\". This belongs to Everyday Greetings — used for basic daily greetings, from casual hellos to polite openers before asking someone something, not this context.\nSimilar chunks:\n- 你好，请问... (Nǐ hǎo, qǐngwèn...)\n- 您好，打扰一下。 (Nín hǎo, dǎrǎo yíxià.)\n- 你好！ (Nǐ hǎo!)\n\n✗ 你还是老样子。 (Nǐ háishi lǎo yàngzi.) — \"You're still just the same as ever\". This belongs to Greeting an Old Acquaintance — used when greeting someone you already know after a period of not seeing them, often expressing surprise or catching up, not this context.\nSimilar chunks:\n- 又见面了。 (Yòu jiànmiàn le.)\n- 好久不见！ (Hǎojiǔ bú jiàn!)\n- 没想到在这儿遇到你。 (Méi xiǎngdào zài zhèr yùdào nǐ.)\n\n✓ Correct — 我在一家科技公司工作。 (Wǒ zài yì jiā kējì gōngsī gōngzuò.) — \"I work at a tech company\". This is a chunk for Introducing Yourself: used when introducing yourself to others, covering your name, background, or occupation.\nSimilar chunks:\n- 很高兴认识大家。 (Hěn gāoxìng rènshi dàjiā.)\n- 我先自我介绍一下。 (Wǒ xiān zìwǒ jièshào yíxià.)\n- 我叫阮氏梅，你可以叫我梅。 (Wǒ jiào Ruǎn Shì Méi, nǐ kěyǐ jiào wǒ Méi.)\n\n✗ 我来介绍一下，这是我同事小李。 (Wǒ lái jièshào yíxià, zhè shì wǒ tóngshì Xiǎo Lǐ.) — \"Let me introduce you — this is my colleague Xiao Li\". This belongs to Introducing Someone Else — used when introducing two people to each other or presenting someone else by name and role, not this context.\nSimilar chunks:\n- 快叫叔叔好。 (Kuài jiào shūshu hǎo.)\n- 彼此认识一下。 (Bǐcǐ rènshi yíxià.)\n- 你们俩还没见过面吧？ (Nǐmen liǎ hái méi jiànguo miàn ba?)"
+    },
+    {
+      "id": 7,
+      "ka": "social-culture",
+      "kaName": "Social & Culture",
+      "question": "You're standing between two people who don't know each other yet and need to make the introduction. Which chunk fits best?",
+      "options": {
+        "A": "大家好！ (Dàjiā hǎo!)",
+        "B": "改天再聊。 (Gǎitiān zài liáo.)",
+        "C": "我来介绍一下，这是我同事小李。 (Wǒ lái jièshào yíxià, zhè shì wǒ tóngshì Xiǎo Lǐ.)",
+        "D": "没想到在这儿遇到你。 (Méi xiǎngdào zài zhèr yùdào nǐ.)"
+      },
+      "correct": "C",
+      "explanation": "✗ 大家好！ (Dàjiā hǎo!) — \"Hi everyone!\". This belongs to Everyday Greetings — used for basic daily greetings, from casual hellos to polite openers before asking someone something, not this context.\nSimilar chunks:\n- 您好，打扰一下。 (Nín hǎo, dǎrǎo yíxià.)\n- 你好，请问... (Nǐ hǎo, qǐngwèn...)\n- 你好！ (Nǐ hǎo!)\n\n✗ 改天再聊。 (Gǎitiān zài liáo.) — \"Let's talk again some other time\". This belongs to Saying Goodbye — used to end a conversation or visit and part ways politely, not this context.\nSimilar chunks:\n- 我先走了。 (Wǒ xiān zǒu le.)\n- 保持联系。 (Bǎochí liánxì.)\n- 再见！ (Zàijiàn!)\n\n✓ Correct — 我来介绍一下，这是我同事小李。 (Wǒ lái jièshào yíxià, zhè shì wǒ tóngshì Xiǎo Lǐ.) — \"Let me introduce you — this is my colleague Xiao Li\". This is a chunk for Introducing Someone Else: used when introducing two people to each other or presenting someone else by name and role.\nSimilar chunks:\n- 你们俩还没见过面吧？ (Nǐmen liǎ hái méi jiànguo miàn ba?)\n- 这位是我们公司的王经理。 (Zhè wèi shì wǒmen gōngsī de Wáng jīnglǐ.)\n- 快叫叔叔好。 (Kuài jiào shūshu hǎo.)\n\n✗ 没想到在这儿遇到你。 (Méi xiǎngdào zài zhèr yùdào nǐ.) — \"I didn't expect to run into you here\". This belongs to Greeting an Old Acquaintance — used when greeting someone you already know after a period of not seeing them, often expressing surprise or catching up, not this context.\nSimilar chunks:\n- 最近怎么样？ (Zuìjìn zěnmeyàng?)\n- 你还是老样子。 (Nǐ háishi lǎo yàngzi.)\n- 又见面了。 (Yòu jiànmiàn le.)"
+    },
+    {
+      "id": 8,
+      "ka": "social-culture",
+      "kaName": "Social & Culture",
+      "question": "You're standing between two people who don't know each other yet and need to make the introduction. Which chunk fits best?",
+      "options": {
+        "A": "你们俩还没见过面吧？ (Nǐmen liǎ hái méi jiànguo miàn ba?)",
+        "B": "以后叫我老张吧。 (Yǐhòu jiào wǒ Lǎo Zhāng ba.)",
+        "C": "我在一家科技公司工作。 (Wǒ zài yì jiā kējì gōngsī gōngzuò.)",
+        "D": "你好！ (Nǐ hǎo!)"
+      },
+      "correct": "A",
+      "explanation": "✓ Correct — 你们俩还没见过面吧？ (Nǐmen liǎ hái méi jiànguo miàn ba?) — \"You two haven't met yet, have you?\". This is a chunk for Introducing Someone Else: used when introducing two people to each other or presenting someone else by name and role.\nSimilar chunks:\n- 快叫叔叔好。 (Kuài jiào shūshu hǎo.)\n- 我来介绍一下，这是我同事小李。 (Wǒ lái jièshào yíxià, zhè shì wǒ tóngshì Xiǎo Lǐ.)\n- 这位是我们公司的王经理。 (Zhè wèi shì wǒmen gōngsī de Wáng jīnglǐ.)\n\n✗ 以后叫我老张吧。 (Yǐhòu jiào wǒ Lǎo Zhāng ba.) — \"From now on just call me Lao Zhang\". This belongs to Choosing a Form of Address — used to ask how to address someone or to tell someone what to call you, reflecting relative status and closeness, not this context.\nSimilar chunks:\n- 陈老师，您好。 (Chén lǎoshī, nín hǎo.)\n- 张哥，好久不见。 (Zhāng gē, hǎojiǔ bú jiàn.)\n- 叫我小陈就行。 (Jiào wǒ Xiǎo Chén jiù xíng.)\n\n✗ 我在一家科技公司工作。 (Wǒ zài yì jiā kējì gōngsī gōngzuò.) — \"I work at a tech company\". This belongs to Introducing Yourself — used when introducing yourself to others, covering your name, background, or occupation, not this context.\nSimilar chunks:\n- 我叫阮氏梅，你可以叫我梅。 (Wǒ jiào Ruǎn Shì Méi, nǐ kěyǐ jiào wǒ Méi.)\n- 很高兴认识大家。 (Hěn gāoxìng rènshi dàjiā.)\n- 我是从越南来的。 (Wǒ shì cóng Yuènán lái de.)\n\n✗ 你好！ (Nǐ hǎo!) — \"Hello!\". This belongs to Everyday Greetings — used for basic daily greetings, from casual hellos to polite openers before asking someone something, not this context.\nSimilar chunks:\n- 您好，打扰一下。 (Nín hǎo, dǎrǎo yíxià.)\n- 早上好！ (Zǎoshang hǎo!)\n- 大家好！ (Dàjiā hǎo!)"
+    },
+    {
+      "id": 9,
+      "ka": "social-culture",
+      "kaName": "Social & Culture",
+      "question": "You need to work out, or offer up, the right way to address someone based on their status or how close you are. Which chunk fits best?",
+      "options": {
+        "A": "您怎么称呼？ (Nín zěnme chēnghu?)",
+        "B": "我先走了。 (Wǒ xiān zǒu le.)",
+        "C": "你好，请问... (Nǐ hǎo, qǐngwèn...)",
+        "D": "彼此认识一下。 (Bǐcǐ rènshi yíxià.)"
+      },
+      "correct": "A",
+      "explanation": "✓ Correct — 您怎么称呼？ (Nín zěnme chēnghu?) — \"How should I address you?\". This is a chunk for Choosing a Form of Address: used to ask how to address someone or to tell someone what to call you, reflecting relative status and closeness.\nSimilar chunks:\n- 陈老师，您好。 (Chén lǎoshī, nín hǎo.)\n- 叫我小陈就行。 (Jiào wǒ Xiǎo Chén jiù xíng.)\n- 以后叫我老张吧。 (Yǐhòu jiào wǒ Lǎo Zhāng ba.)\n\n✗ 我先走了。 (Wǒ xiān zǒu le.) — \"I'll head out now\". This belongs to Saying Goodbye — used to end a conversation or visit and part ways politely, not this context.\nSimilar chunks:\n- 改天再聊。 (Gǎitiān zài liáo.)\n- 慢走。 (Màn zǒu.)\n- 保持联系。 (Bǎochí liánxì.)\n\n✗ 你好，请问... (Nǐ hǎo, qǐngwèn...) — \"Hello, may I ask\". This belongs to Everyday Greetings — used for basic daily greetings, from casual hellos to polite openers before asking someone something, not this context.\nSimilar chunks:\n- 大家好！ (Dàjiā hǎo!)\n- 您好，打扰一下。 (Nín hǎo, dǎrǎo yíxià.)\n- 你好！ (Nǐ hǎo!)\n\n✗ 彼此认识一下。 (Bǐcǐ rènshi yíxià.) — \"Go ahead and get to know each other\". This belongs to Introducing Someone Else — used when introducing two people to each other or presenting someone else by name and role, not this context.\nSimilar chunks:\n- 快叫叔叔好。 (Kuài jiào shūshu hǎo.)\n- 这位是我们公司的王经理。 (Zhè wèi shì wǒmen gōngsī de Wáng jīnglǐ.)\n- 我来介绍一下，这是我同事小李。 (Wǒ lái jièshào yíxià, zhè shì wǒ tóngshì Xiǎo Lǐ.)"
+    },
+    {
+      "id": 10,
+      "ka": "social-culture",
+      "kaName": "Social & Culture",
+      "question": "You need to work out, or offer up, the right way to address someone based on their status or how close you are. Which chunk fits best?",
+      "options": {
+        "A": "这位是我们公司的王经理。 (Zhè wèi shì wǒmen gōngsī de Wáng jīnglǐ.)",
+        "B": "快叫叔叔好。 (Kuài jiào shūshu hǎo.)",
+        "C": "我来介绍一下，这是我同事小李。 (Wǒ lái jièshào yíxià, zhè shì wǒ tóngshì Xiǎo Lǐ.)",
+        "D": "以后叫我老张吧。 (Yǐhòu jiào wǒ Lǎo Zhāng ba.)"
+      },
+      "correct": "D",
+      "explanation": "✗ 这位是我们公司的王经理。 (Zhè wèi shì wǒmen gōngsī de Wáng jīnglǐ.) — \"This is Manager Wang from our company\". This belongs to Introducing Someone Else — used when introducing two people to each other or presenting someone else by name and role, not this context.\nSimilar chunks:\n- 彼此认识一下。 (Bǐcǐ rènshi yíxià.)\n- 快叫叔叔好。 (Kuài jiào shūshu hǎo.)\n- 我来介绍一下，这是我同事小李。 (Wǒ lái jièshào yíxià, zhè shì wǒ tóngshì Xiǎo Lǐ.)\n\n✗ 快叫叔叔好。 (Kuài jiào shūshu hǎo.) — \"Say hello to uncle\". This belongs to Introducing Someone Else — used when introducing two people to each other or presenting someone else by name and role, not this context.\nSimilar chunks:\n- 你们俩还没见过面吧？ (Nǐmen liǎ hái méi jiànguo miàn ba?)\n- 我来介绍一下，这是我同事小李。 (Wǒ lái jièshào yíxià, zhè shì wǒ tóngshì Xiǎo Lǐ.)\n- 彼此认识一下。 (Bǐcǐ rènshi yíxià.)\n\n✗ 我来介绍一下，这是我同事小李。 (Wǒ lái jièshào yíxià, zhè shì wǒ tóngshì Xiǎo Lǐ.) — \"Let me introduce you — this is my colleague Xiao Li\". This belongs to Introducing Someone Else — used when introducing two people to each other or presenting someone else by name and role, not this context.\nSimilar chunks:\n- 这位是我们公司的王经理。 (Zhè wèi shì wǒmen gōngsī de Wáng jīnglǐ.)\n- 彼此认识一下。 (Bǐcǐ rènshi yíxià.)\n- 快叫叔叔好。 (Kuài jiào shūshu hǎo.)\n\n✓ Correct — 以后叫我老张吧。 (Yǐhòu jiào wǒ Lǎo Zhāng ba.) — \"From now on just call me Lao Zhang\". This is a chunk for Choosing a Form of Address: used to ask how to address someone or to tell someone what to call you, reflecting relative status and closeness.\nSimilar chunks:\n- 叫我小陈就行。 (Jiào wǒ Xiǎo Chén jiù xíng.)\n- 您怎么称呼？ (Nín zěnme chēnghu?)\n- 陈老师，您好。 (Chén lǎoshī, nín hǎo.)"
+    },
+    {
+      "id": 11,
+      "ka": "social-culture",
+      "kaName": "Social & Culture",
+      "question": "You're wrapping up a conversation or visit and need to take your leave. Which chunk fits best?",
+      "options": {
+        "A": "这位是我们公司的王经理。 (Zhè wèi shì wǒmen gōngsī de Wáng jīnglǐ.)",
+        "B": "您怎么称呼？ (Nín zěnme chēnghu?)",
+        "C": "慢走。 (Màn zǒu.)",
+        "D": "你还是老样子。 (Nǐ háishi lǎo yàngzi.)"
+      },
+      "correct": "C",
+      "explanation": "✗ 这位是我们公司的王经理。 (Zhè wèi shì wǒmen gōngsī de Wáng jīnglǐ.) — \"This is Manager Wang from our company\". This belongs to Introducing Someone Else — used when introducing two people to each other or presenting someone else by name and role, not this context.\nSimilar chunks:\n- 彼此认识一下。 (Bǐcǐ rènshi yíxià.)\n- 你们俩还没见过面吧？ (Nǐmen liǎ hái méi jiànguo miàn ba?)\n- 我来介绍一下，这是我同事小李。 (Wǒ lái jièshào yíxià, zhè shì wǒ tóngshì Xiǎo Lǐ.)\n\n✗ 您怎么称呼？ (Nín zěnme chēnghu?) — \"How should I address you?\". This belongs to Choosing a Form of Address — used to ask how to address someone or to tell someone what to call you, reflecting relative status and closeness, not this context.\nSimilar chunks:\n- 陈老师，您好。 (Chén lǎoshī, nín hǎo.)\n- 以后叫我老张吧。 (Yǐhòu jiào wǒ Lǎo Zhāng ba.)\n- 张哥，好久不见。 (Zhāng gē, hǎojiǔ bú jiàn.)\n\n✓ Correct — 慢走。 (Màn zǒu.) — \"Take care\". This is a chunk for Saying Goodbye: used to end a conversation or visit and part ways politely.\nSimilar chunks:\n- 再见！ (Zàijiàn!)\n- 我先走了。 (Wǒ xiān zǒu le.)\n- 改天再聊。 (Gǎitiān zài liáo.)\n\n✗ 你还是老样子。 (Nǐ háishi lǎo yàngzi.) — \"You're still just the same as ever\". This belongs to Greeting an Old Acquaintance — used when greeting someone you already know after a period of not seeing them, often expressing surprise or catching up, not this context.\nSimilar chunks:\n- 最近怎么样？ (Zuìjìn zěnmeyàng?)\n- 好久不见！ (Hǎojiǔ bú jiàn!)\n- 又见面了。 (Yòu jiànmiàn le.)"
+    },
+    {
+      "id": 12,
+      "ka": "social-culture",
+      "kaName": "Social & Culture",
+      "question": "You're wrapping up a conversation or visit and need to take your leave. Which chunk fits best?",
+      "options": {
+        "A": "很高兴认识大家。 (Hěn gāoxìng rènshi dàjiā.)",
+        "B": "以后叫我老张吧。 (Yǐhòu jiào wǒ Lǎo Zhāng ba.)",
+        "C": "改天再聊。 (Gǎitiān zài liáo.)",
+        "D": "彼此认识一下。 (Bǐcǐ rènshi yíxià.)"
+      },
+      "correct": "C",
+      "explanation": "✗ 很高兴认识大家。 (Hěn gāoxìng rènshi dàjiā.) — \"Nice to meet you all\". This belongs to Introducing Yourself — used when introducing yourself to others, covering your name, background, or occupation, not this context.\nSimilar chunks:\n- 我叫阮氏梅，你可以叫我梅。 (Wǒ jiào Ruǎn Shì Méi, nǐ kěyǐ jiào wǒ Méi.)\n- 我先自我介绍一下。 (Wǒ xiān zìwǒ jièshào yíxià.)\n- 我是从越南来的。 (Wǒ shì cóng Yuènán lái de.)\n\n✗ 以后叫我老张吧。 (Yǐhòu jiào wǒ Lǎo Zhāng ba.) — \"From now on just call me Lao Zhang\". This belongs to Choosing a Form of Address — used to ask how to address someone or to tell someone what to call you, reflecting relative status and closeness, not this context.\nSimilar chunks:\n- 张哥，好久不见。 (Zhāng gē, hǎojiǔ bú jiàn.)\n- 您怎么称呼？ (Nín zěnme chēnghu?)\n- 叫我小陈就行。 (Jiào wǒ Xiǎo Chén jiù xíng.)\n\n✓ Correct — 改天再聊。 (Gǎitiān zài liáo.) — \"Let's talk again some other time\". This is a chunk for Saying Goodbye: used to end a conversation or visit and part ways politely.\nSimilar chunks:\n- 保持联系。 (Bǎochí liánxì.)\n- 再见！ (Zàijiàn!)\n- 我先走了。 (Wǒ xiān zǒu le.)\n\n✗ 彼此认识一下。 (Bǐcǐ rènshi yíxià.) — \"Go ahead and get to know each other\". This belongs to Introducing Someone Else — used when introducing two people to each other or presenting someone else by name and role, not this context.\nSimilar chunks:\n- 我来介绍一下，这是我同事小李。 (Wǒ lái jièshào yíxià, zhè shì wǒ tóngshì Xiǎo Lǐ.)\n- 这位是我们公司的王经理。 (Zhè wèi shì wǒmen gōngsī de Wáng jīnglǐ.)\n- 你们俩还没见过面吧？ (Nǐmen liǎ hái méi jiànguo miàn ba?)"
+    }
+  ]
+}

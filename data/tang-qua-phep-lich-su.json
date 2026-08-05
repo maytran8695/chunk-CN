@@ -1,0 +1,174 @@
+{
+  "examId": "tang-qua-phep-lich-su",
+  "title": "Gift-Giving Etiquette",
+  "questions": [
+    {
+      "id": 1,
+      "ka": "social-culture",
+      "kaName": "Social & Culture",
+      "question": "You're handing someone a gift and, following custom, want to modestly play down how much it's worth. Which chunk fits best?",
+      "options": {
+        "A": "好吧好吧，那我就不客气收下了，谢谢你。 (Hǎo ba hǎo ba, nà wǒ jiù bú kèqi shōuxià le, xièxie nǐ.)",
+        "B": "一点小意思，不成敬意。 (Yìdiǎn xiǎo yìsi, bù chéng jìngyì.)",
+        "C": "第一次去你家，带点水果过去。 (Dì-yī cì qù nǐ jiā, dài diǎn shuǐguǒ guòqù.)",
+        "D": "谢谢你，太有心了。 (Xièxie nǐ, tài yǒuxīn le.)"
+      },
+      "correct": "B",
+      "explanation": "✗ 好吧好吧，那我就不客气收下了，谢谢你。 (Hǎo ba hǎo ba, nà wǒ jiù bú kèqi shōuxià le, xièxie nǐ.) — \"All right, all right, I'll accept it then without further fuss — thank you\". This belongs to Refusing, Then Accepting — used by the recipient to politely protest a gift once or twice before accepting it, rather than taking it right away, not this context.\nSimilar chunks:\n- 这怎么好意思呢，你破费了。 (Zhè zěnme hǎoyìsi ne, nǐ pòfèi le.)\n- 哎呀，你太客气了，真不用这样。 (Āiyā, nǐ tài kèqi le, zhēn búyòng zhèyàng.)\n- 下次别再这么花钱了，有心意就好。 (Xiàcì bié zài zhème huāqián le, yǒu xīnyì jiù hǎo.)\n\n✓ Correct — 一点小意思，不成敬意。 (Yìdiǎn xiǎo yìsi, bù chéng jìngyì.) — \"It's just a small token, nothing much\". This is a chunk for Downplaying the Gift: used when handing over a gift, to modestly downplay its value as a show of humility rather than boastfulness.\nSimilar chunks:\n- 没什么特别的，就是个小礼物。 (Méi shénme tèbié de, jiùshì gè xiǎo lǐwù.)\n- 随便带了点东西，别嫌弃。 (Suíbiàn dàile diǎn dōngxi, bié xiánqì.)\n- 这个不值什么钱，就是个心意。 (Zhège bù zhí shénme qián, jiùshì gè xīnyì.)\n\n✗ 第一次去你家，带点水果过去。 (Dì-yī cì qù nǐ jiā, dài diǎn shuǐguǒ guòqù.) — \"Since it's my first time at your place, I'll bring some fruit\". This belongs to Bringing a Gift for a Visit — used when bringing a gift for a first home visit or a holiday call, following the custom of not arriving empty-handed, not this context.\nSimilar chunks:\n- 空手来不好意思，就带了点小东西。 (Kōngshǒu lái bù hǎoyìsi, jiù dàile diǎn xiǎo dōngxi.)\n- 新年快乐，这是给你和家人的一点心意。 (Xīnnián kuàilè, zhè shì gěi nǐ hé jiārén de yìdiǎn xīnyì.)\n\n✗ 谢谢你，太有心了。 (Xièxie nǐ, tài yǒuxīn le.) — \"Thank you, that's so thoughtful of you\". This belongs to Thanking Someone for a Gift — used to express warm thanks after receiving a gift, often praising the giver's thoughtfulness, not this context.\nSimilar chunks:\n- 你还特意想着我，真是谢谢了。 (Nǐ hái tèyì xiǎngzhe wǒ, zhēnshi xièxie le.)\n- 我很喜欢，谢谢你的心意。 (Wǒ hěn xǐhuan, xièxie nǐ de xīnyì.)"
+    },
+    {
+      "id": 2,
+      "ka": "social-culture",
+      "kaName": "Social & Culture",
+      "question": "You're handing someone a gift and, following custom, want to modestly play down how much it's worth. Which chunk fits best?",
+      "options": {
+        "A": "这个不值什么钱，就是个心意。 (Zhège bù zhí shénme qián, jiùshì gè xīnyì.)",
+        "B": "第一次去你家，带点水果过去。 (Dì-yī cì qù nǐ jiā, dài diǎn shuǐguǒ guòqù.)",
+        "C": "我很喜欢，谢谢你的心意。 (Wǒ hěn xǐhuan, xièxie nǐ de xīnyì.)",
+        "D": "哎呀，你太客气了，真不用这样。 (Āiyā, nǐ tài kèqi le, zhēn búyòng zhèyàng.)"
+      },
+      "correct": "A",
+      "explanation": "✓ Correct — 这个不值什么钱，就是个心意。 (Zhège bù zhí shénme qián, jiùshì gè xīnyì.) — \"This isn't worth much, it's just a token of my regard\". This is a chunk for Downplaying the Gift: used when handing over a gift, to modestly downplay its value as a show of humility rather than boastfulness.\nSimilar chunks:\n- 随便带了点东西，别嫌弃。 (Suíbiàn dàile diǎn dōngxi, bié xiánqì.)\n- 没什么特别的，就是个小礼物。 (Méi shénme tèbié de, jiùshì gè xiǎo lǐwù.)\n- 一点小意思，不成敬意。 (Yìdiǎn xiǎo yìsi, bù chéng jìngyì.)\n\n✗ 第一次去你家，带点水果过去。 (Dì-yī cì qù nǐ jiā, dài diǎn shuǐguǒ guòqù.) — \"Since it's my first time at your place, I'll bring some fruit\". This belongs to Bringing a Gift for a Visit — used when bringing a gift for a first home visit or a holiday call, following the custom of not arriving empty-handed, not this context.\nSimilar chunks:\n- 空手来不好意思，就带了点小东西。 (Kōngshǒu lái bù hǎoyìsi, jiù dàile diǎn xiǎo dōngxi.)\n- 新年快乐，这是给你和家人的一点心意。 (Xīnnián kuàilè, zhè shì gěi nǐ hé jiārén de yìdiǎn xīnyì.)\n\n✗ 我很喜欢，谢谢你的心意。 (Wǒ hěn xǐhuan, xièxie nǐ de xīnyì.) — \"I really love it, thank you for your thoughtfulness\". This belongs to Thanking Someone for a Gift — used to express warm thanks after receiving a gift, often praising the giver's thoughtfulness, not this context.\nSimilar chunks:\n- 谢谢你，太有心了。 (Xièxie nǐ, tài yǒuxīn le.)\n- 你还特意想着我，真是谢谢了。 (Nǐ hái tèyì xiǎngzhe wǒ, zhēnshi xièxie le.)\n\n✗ 哎呀，你太客气了，真不用这样。 (Āiyā, nǐ tài kèqi le, zhēn búyòng zhèyàng.) — \"Oh, you're too kind, you really didn't need to do this\". This belongs to Refusing, Then Accepting — used by the recipient to politely protest a gift once or twice before accepting it, rather than taking it right away, not this context.\nSimilar chunks:\n- 下次别再这么花钱了，有心意就好。 (Xiàcì bié zài zhème huāqián le, yǒu xīnyì jiù hǎo.)\n- 好吧好吧，那我就不客气收下了，谢谢你。 (Hǎo ba hǎo ba, nà wǒ jiù bú kèqi shōuxià le, xièxie nǐ.)\n- 这怎么好意思呢，你破费了。 (Zhè zěnme hǎoyìsi ne, nǐ pòfèi le.)"
+    },
+    {
+      "id": 3,
+      "ka": "social-culture",
+      "kaName": "Social & Culture",
+      "question": "You've offered a gift and the other person is hesitating, so you gently insist that they take it. Which chunk fits best?",
+      "options": {
+        "A": "这是我的一点心意，你收下我才安心。 (Zhè shì wǒ de yìdiǎn xīnyì, nǐ shōuxià wǒ cái ānxīn.)",
+        "B": "你还特意想着我，真是谢谢了。 (Nǐ hái tèyì xiǎngzhe wǒ, zhēnshi xièxie le.)",
+        "C": "谢谢你，太有心了。 (Xièxie nǐ, tài yǒuxīn le.)",
+        "D": "这怎么好意思呢，你破费了。 (Zhè zěnme hǎoyìsi ne, nǐ pòfèi le.)"
+      },
+      "correct": "A",
+      "explanation": "✓ Correct — 这是我的一点心意，你收下我才安心。 (Zhè shì wǒ de yìdiǎn xīnyì, nǐ shōuxià wǒ cái ānxīn.) — \"This is just a small token from me — I won't feel at ease unless you accept it\". This is a chunk for Urging Them to Accept: used to press someone to accept a gift after they hesitate or start to wave it off out of politeness.\nSimilar chunks:\n- 你一定要收下，不然我不高兴。 (Nǐ yídìng yào shōuxià, bùrán wǒ bù gāoxìng.)\n- 拿着吧，别跟我客气。 (Ná zhe ba, bié gēn wǒ kèqi.)\n\n✗ 你还特意想着我，真是谢谢了。 (Nǐ hái tèyì xiǎngzhe wǒ, zhēnshi xièxie le.) — \"You went out of your way to think of me — thank you so much\". This belongs to Thanking Someone for a Gift — used to express warm thanks after receiving a gift, often praising the giver's thoughtfulness, not this context.\nSimilar chunks:\n- 谢谢你，太有心了。 (Xièxie nǐ, tài yǒuxīn le.)\n- 我很喜欢，谢谢你的心意。 (Wǒ hěn xǐhuan, xièxie nǐ de xīnyì.)\n\n✗ 谢谢你，太有心了。 (Xièxie nǐ, tài yǒuxīn le.) — \"Thank you, that's so thoughtful of you\". This belongs to Thanking Someone for a Gift — used to express warm thanks after receiving a gift, often praising the giver's thoughtfulness, not this context.\nSimilar chunks:\n- 我很喜欢，谢谢你的心意。 (Wǒ hěn xǐhuan, xièxie nǐ de xīnyì.)\n- 你还特意想着我，真是谢谢了。 (Nǐ hái tèyì xiǎngzhe wǒ, zhēnshi xièxie le.)\n\n✗ 这怎么好意思呢，你破费了。 (Zhè zěnme hǎoyìsi ne, nǐ pòfèi le.) — \"I couldn't possibly — you've gone to such expense\". This belongs to Refusing, Then Accepting — used by the recipient to politely protest a gift once or twice before accepting it, rather than taking it right away, not this context.\nSimilar chunks:\n- 好吧好吧，那我就不客气收下了，谢谢你。 (Hǎo ba hǎo ba, nà wǒ jiù bú kèqi shōuxià le, xièxie nǐ.)\n- 哎呀，你太客气了，真不用这样。 (Āiyā, nǐ tài kèqi le, zhēn búyòng zhèyàng.)\n- 下次别再这么花钱了，有心意就好。 (Xiàcì bié zài zhème huāqián le, yǒu xīnyì jiù hǎo.)"
+    },
+    {
+      "id": 4,
+      "ka": "social-culture",
+      "kaName": "Social & Culture",
+      "question": "You've offered a gift and the other person is hesitating, so you gently insist that they take it. Which chunk fits best?",
+      "options": {
+        "A": "拿着吧，别跟我客气。 (Ná zhe ba, bié gēn wǒ kèqi.)",
+        "B": "那我就不当面拆了，回头再慢慢看。 (Nà wǒ jiù bù dāngmiàn chāi le, huítóu zài mànmàn kàn.)",
+        "C": "新年快乐，这是给你和家人的一点心意。 (Xīnnián kuàilè, zhè shì gěi nǐ hé jiārén de yìdiǎn xīnyì.)",
+        "D": "空手来不好意思，就带了点小东西。 (Kōngshǒu lái bù hǎoyìsi, jiù dàile diǎn xiǎo dōngxi.)"
+      },
+      "correct": "A",
+      "explanation": "✓ Correct — 拿着吧，别跟我客气。 (Ná zhe ba, bié gēn wǒ kèqi.) — \"Just take it, don't be so formal with me\". This is a chunk for Urging Them to Accept: used to press someone to accept a gift after they hesitate or start to wave it off out of politeness.\nSimilar chunks:\n- 这是我的一点心意，你收下我才安心。 (Zhè shì wǒ de yìdiǎn xīnyì, nǐ shōuxià wǒ cái ānxīn.)\n- 你一定要收下，不然我不高兴。 (Nǐ yídìng yào shōuxià, bùrán wǒ bù gāoxìng.)\n\n✗ 那我就不当面拆了，回头再慢慢看。 (Nà wǒ jiù bù dāngmiàn chāi le, huítóu zài mànmàn kàn.) — \"I'll wait to open it later rather than unwrap it right in front of you\". This belongs to Gift-Opening Etiquette — used around the moment of opening a gift, to ask permission to open it right away or to explain a choice to wait, not this context.\nSimilar chunks:\n- 我可以现在打开看看吗？ (Wǒ kěyǐ xiànzài dǎkāi kànkan ma?)\n- 哇，这个正是我需要的，你太懂我了。 (Wa, zhège zhèngshì wǒ xūyào de, nǐ tài dǒng wǒ le.)\n\n✗ 新年快乐，这是给你和家人的一点心意。 (Xīnnián kuàilè, zhè shì gěi nǐ hé jiārén de yìdiǎn xīnyì.) — \"Happy New Year, this is a small token for you and your family\". This belongs to Bringing a Gift for a Visit — used when bringing a gift for a first home visit or a holiday call, following the custom of not arriving empty-handed, not this context.\nSimilar chunks:\n- 第一次去你家，带点水果过去。 (Dì-yī cì qù nǐ jiā, dài diǎn shuǐguǒ guòqù.)\n- 空手来不好意思，就带了点小东西。 (Kōngshǒu lái bù hǎoyìsi, jiù dàile diǎn xiǎo dōngxi.)\n\n✗ 空手来不好意思，就带了点小东西。 (Kōngshǒu lái bù hǎoyìsi, jiù dàile diǎn xiǎo dōngxi.) — \"I felt bad showing up empty-handed, so I brought a little something\". This belongs to Bringing a Gift for a Visit — used when bringing a gift for a first home visit or a holiday call, following the custom of not arriving empty-handed, not this context.\nSimilar chunks:\n- 第一次去你家，带点水果过去。 (Dì-yī cì qù nǐ jiā, dài diǎn shuǐguǒ guòqù.)\n- 新年快乐，这是给你和家人的一点心意。 (Xīnnián kuàilè, zhè shì gěi nǐ hé jiārén de yìdiǎn xīnyì.)"
+    },
+    {
+      "id": 5,
+      "ka": "social-culture",
+      "kaName": "Social & Culture",
+      "question": "Someone is offering you a gift, and following etiquette, you wave it off once or twice before finally accepting. Which chunk fits best?",
+      "options": {
+        "A": "我很喜欢，谢谢你的心意。 (Wǒ hěn xǐhuan, xièxie nǐ de xīnyì.)",
+        "B": "谢谢你，太有心了。 (Xièxie nǐ, tài yǒuxīn le.)",
+        "C": "一点小意思，不成敬意。 (Yìdiǎn xiǎo yìsi, bù chéng jìngyì.)",
+        "D": "这怎么好意思呢，你破费了。 (Zhè zěnme hǎoyìsi ne, nǐ pòfèi le.)"
+      },
+      "correct": "D",
+      "explanation": "✗ 我很喜欢，谢谢你的心意。 (Wǒ hěn xǐhuan, xièxie nǐ de xīnyì.) — \"I really love it, thank you for your thoughtfulness\". This belongs to Thanking Someone for a Gift — used to express warm thanks after receiving a gift, often praising the giver's thoughtfulness, not this context.\nSimilar chunks:\n- 谢谢你，太有心了。 (Xièxie nǐ, tài yǒuxīn le.)\n- 你还特意想着我，真是谢谢了。 (Nǐ hái tèyì xiǎngzhe wǒ, zhēnshi xièxie le.)\n\n✗ 谢谢你，太有心了。 (Xièxie nǐ, tài yǒuxīn le.) — \"Thank you, that's so thoughtful of you\". This belongs to Thanking Someone for a Gift — used to express warm thanks after receiving a gift, often praising the giver's thoughtfulness, not this context.\nSimilar chunks:\n- 我很喜欢，谢谢你的心意。 (Wǒ hěn xǐhuan, xièxie nǐ de xīnyì.)\n- 你还特意想着我，真是谢谢了。 (Nǐ hái tèyì xiǎngzhe wǒ, zhēnshi xièxie le.)\n\n✗ 一点小意思，不成敬意。 (Yìdiǎn xiǎo yìsi, bù chéng jìngyì.) — \"It's just a small token, nothing much\". This belongs to Downplaying the Gift — used when handing over a gift, to modestly downplay its value as a show of humility rather than boastfulness, not this context.\nSimilar chunks:\n- 没什么特别的，就是个小礼物。 (Méi shénme tèbié de, jiùshì gè xiǎo lǐwù.)\n- 这个不值什么钱，就是个心意。 (Zhège bù zhí shénme qián, jiùshì gè xīnyì.)\n- 随便带了点东西，别嫌弃。 (Suíbiàn dàile diǎn dōngxi, bié xiánqì.)\n\n✓ Correct — 这怎么好意思呢，你破费了。 (Zhè zěnme hǎoyìsi ne, nǐ pòfèi le.) — \"I couldn't possibly — you've gone to such expense\". This is a chunk for Refusing, Then Accepting: used by the recipient to politely protest a gift once or twice before accepting it, rather than taking it right away.\nSimilar chunks:\n- 哎呀，你太客气了，真不用这样。 (Āiyā, nǐ tài kèqi le, zhēn búyòng zhèyàng.)\n- 好吧好吧，那我就不客气收下了，谢谢你。 (Hǎo ba hǎo ba, nà wǒ jiù bú kèqi shōuxià le, xièxie nǐ.)\n- 下次别再这么花钱了，有心意就好。 (Xiàcì bié zài zhème huāqián le, yǒu xīnyì jiù hǎo.)"
+    },
+    {
+      "id": 6,
+      "ka": "social-culture",
+      "kaName": "Social & Culture",
+      "question": "Someone is offering you a gift, and following etiquette, you wave it off once or twice before finally accepting. Which chunk fits best?",
+      "options": {
+        "A": "谢谢你，太有心了。 (Xièxie nǐ, tài yǒuxīn le.)",
+        "B": "下次别再这么花钱了，有心意就好。 (Xiàcì bié zài zhème huāqián le, yǒu xīnyì jiù hǎo.)",
+        "C": "我很喜欢，谢谢你的心意。 (Wǒ hěn xǐhuan, xièxie nǐ de xīnyì.)",
+        "D": "这是我的一点心意，你收下我才安心。 (Zhè shì wǒ de yìdiǎn xīnyì, nǐ shōuxià wǒ cái ānxīn.)"
+      },
+      "correct": "B",
+      "explanation": "✗ 谢谢你，太有心了。 (Xièxie nǐ, tài yǒuxīn le.) — \"Thank you, that's so thoughtful of you\". This belongs to Thanking Someone for a Gift — used to express warm thanks after receiving a gift, often praising the giver's thoughtfulness, not this context.\nSimilar chunks:\n- 我很喜欢，谢谢你的心意。 (Wǒ hěn xǐhuan, xièxie nǐ de xīnyì.)\n- 你还特意想着我，真是谢谢了。 (Nǐ hái tèyì xiǎngzhe wǒ, zhēnshi xièxie le.)\n\n✓ Correct — 下次别再这么花钱了，有心意就好。 (Xiàcì bié zài zhème huāqián le, yǒu xīnyì jiù hǎo.) — \"Please don't spend so much next time, the thought alone is enough\". This is a chunk for Refusing, Then Accepting: used by the recipient to politely protest a gift once or twice before accepting it, rather than taking it right away.\nSimilar chunks:\n- 哎呀，你太客气了，真不用这样。 (Āiyā, nǐ tài kèqi le, zhēn búyòng zhèyàng.)\n- 这怎么好意思呢，你破费了。 (Zhè zěnme hǎoyìsi ne, nǐ pòfèi le.)\n- 好吧好吧，那我就不客气收下了，谢谢你。 (Hǎo ba hǎo ba, nà wǒ jiù bú kèqi shōuxià le, xièxie nǐ.)\n\n✗ 我很喜欢，谢谢你的心意。 (Wǒ hěn xǐhuan, xièxie nǐ de xīnyì.) — \"I really love it, thank you for your thoughtfulness\". This belongs to Thanking Someone for a Gift — used to express warm thanks after receiving a gift, often praising the giver's thoughtfulness, not this context.\nSimilar chunks:\n- 你还特意想着我，真是谢谢了。 (Nǐ hái tèyì xiǎngzhe wǒ, zhēnshi xièxie le.)\n- 谢谢你，太有心了。 (Xièxie nǐ, tài yǒuxīn le.)\n\n✗ 这是我的一点心意，你收下我才安心。 (Zhè shì wǒ de yìdiǎn xīnyì, nǐ shōuxià wǒ cái ānxīn.) — \"This is just a small token from me — I won't feel at ease unless you accept it\". This belongs to Urging Them to Accept — used to press someone to accept a gift after they hesitate or start to wave it off out of politeness, not this context.\nSimilar chunks:\n- 你一定要收下，不然我不高兴。 (Nǐ yídìng yào shōuxià, bùrán wǒ bù gāoxìng.)\n- 拿着吧，别跟我客气。 (Ná zhe ba, bié gēn wǒ kèqi.)"
+    },
+    {
+      "id": 7,
+      "ka": "social-culture",
+      "kaName": "Social & Culture",
+      "question": "You've just received a thoughtful gift and want to thank the giver warmly. Which chunk fits best?",
+      "options": {
+        "A": "随便带了点东西，别嫌弃。 (Suíbiàn dàile diǎn dōngxi, bié xiánqì.)",
+        "B": "新年快乐，这是给你和家人的一点心意。 (Xīnnián kuàilè, zhè shì gěi nǐ hé jiārén de yìdiǎn xīnyì.)",
+        "C": "我可以现在打开看看吗？ (Wǒ kěyǐ xiànzài dǎkāi kànkan ma?)",
+        "D": "你还特意想着我，真是谢谢了。 (Nǐ hái tèyì xiǎngzhe wǒ, zhēnshi xièxie le.)"
+      },
+      "correct": "D",
+      "explanation": "✗ 随便带了点东西，别嫌弃。 (Suíbiàn dàile diǎn dōngxi, bié xiánqì.) — \"I just picked up a little something — hope you don't mind\". This belongs to Downplaying the Gift — used when handing over a gift, to modestly downplay its value as a show of humility rather than boastfulness, not this context.\nSimilar chunks:\n- 这个不值什么钱，就是个心意。 (Zhège bù zhí shénme qián, jiùshì gè xīnyì.)\n- 没什么特别的，就是个小礼物。 (Méi shénme tèbié de, jiùshì gè xiǎo lǐwù.)\n- 一点小意思，不成敬意。 (Yìdiǎn xiǎo yìsi, bù chéng jìngyì.)\n\n✗ 新年快乐，这是给你和家人的一点心意。 (Xīnnián kuàilè, zhè shì gěi nǐ hé jiārén de yìdiǎn xīnyì.) — \"Happy New Year, this is a small token for you and your family\". This belongs to Bringing a Gift for a Visit — used when bringing a gift for a first home visit or a holiday call, following the custom of not arriving empty-handed, not this context.\nSimilar chunks:\n- 空手来不好意思，就带了点小东西。 (Kōngshǒu lái bù hǎoyìsi, jiù dàile diǎn xiǎo dōngxi.)\n- 第一次去你家，带点水果过去。 (Dì-yī cì qù nǐ jiā, dài diǎn shuǐguǒ guòqù.)\n\n✗ 我可以现在打开看看吗？ (Wǒ kěyǐ xiànzài dǎkāi kànkan ma?) — \"Can I open it and take a look now?\". This belongs to Gift-Opening Etiquette — used around the moment of opening a gift, to ask permission to open it right away or to explain a choice to wait, not this context.\nSimilar chunks:\n- 那我就不当面拆了，回头再慢慢看。 (Nà wǒ jiù bù dāngmiàn chāi le, huítóu zài mànmàn kàn.)\n- 哇，这个正是我需要的，你太懂我了。 (Wa, zhège zhèngshì wǒ xūyào de, nǐ tài dǒng wǒ le.)\n\n✓ Correct — 你还特意想着我，真是谢谢了。 (Nǐ hái tèyì xiǎngzhe wǒ, zhēnshi xièxie le.) — \"You went out of your way to think of me — thank you so much\". This is a chunk for Thanking Someone for a Gift: used to express warm thanks after receiving a gift, often praising the giver's thoughtfulness.\nSimilar chunks:\n- 谢谢你，太有心了。 (Xièxie nǐ, tài yǒuxīn le.)\n- 我很喜欢，谢谢你的心意。 (Wǒ hěn xǐhuan, xièxie nǐ de xīnyì.)"
+    },
+    {
+      "id": 8,
+      "ka": "social-culture",
+      "kaName": "Social & Culture",
+      "question": "You've just received a thoughtful gift and want to thank the giver warmly. Which chunk fits best?",
+      "options": {
+        "A": "拿着吧，别跟我客气。 (Ná zhe ba, bié gēn wǒ kèqi.)",
+        "B": "这个不值什么钱，就是个心意。 (Zhège bù zhí shénme qián, jiùshì gè xīnyì.)",
+        "C": "谢谢你，太有心了。 (Xièxie nǐ, tài yǒuxīn le.)",
+        "D": "第一次去你家，带点水果过去。 (Dì-yī cì qù nǐ jiā, dài diǎn shuǐguǒ guòqù.)"
+      },
+      "correct": "C",
+      "explanation": "✗ 拿着吧，别跟我客气。 (Ná zhe ba, bié gēn wǒ kèqi.) — \"Just take it, don't be so formal with me\". This belongs to Urging Them to Accept — used to press someone to accept a gift after they hesitate or start to wave it off out of politeness, not this context.\nSimilar chunks:\n- 这是我的一点心意，你收下我才安心。 (Zhè shì wǒ de yìdiǎn xīnyì, nǐ shōuxià wǒ cái ānxīn.)\n- 你一定要收下，不然我不高兴。 (Nǐ yídìng yào shōuxià, bùrán wǒ bù gāoxìng.)\n\n✗ 这个不值什么钱，就是个心意。 (Zhège bù zhí shénme qián, jiùshì gè xīnyì.) — \"This isn't worth much, it's just a token of my regard\". This belongs to Downplaying the Gift — used when handing over a gift, to modestly downplay its value as a show of humility rather than boastfulness, not this context.\nSimilar chunks:\n- 没什么特别的，就是个小礼物。 (Méi shénme tèbié de, jiùshì gè xiǎo lǐwù.)\n- 随便带了点东西，别嫌弃。 (Suíbiàn dàile diǎn dōngxi, bié xiánqì.)\n- 一点小意思，不成敬意。 (Yìdiǎn xiǎo yìsi, bù chéng jìngyì.)\n\n✓ Correct — 谢谢你，太有心了。 (Xièxie nǐ, tài yǒuxīn le.) — \"Thank you, that's so thoughtful of you\". This is a chunk for Thanking Someone for a Gift: used to express warm thanks after receiving a gift, often praising the giver's thoughtfulness.\nSimilar chunks:\n- 我很喜欢，谢谢你的心意。 (Wǒ hěn xǐhuan, xièxie nǐ de xīnyì.)\n- 你还特意想着我，真是谢谢了。 (Nǐ hái tèyì xiǎngzhe wǒ, zhēnshi xièxie le.)\n\n✗ 第一次去你家，带点水果过去。 (Dì-yī cì qù nǐ jiā, dài diǎn shuǐguǒ guòqù.) — \"Since it's my first time at your place, I'll bring some fruit\". This belongs to Bringing a Gift for a Visit — used when bringing a gift for a first home visit or a holiday call, following the custom of not arriving empty-handed, not this context.\nSimilar chunks:\n- 新年快乐，这是给你和家人的一点心意。 (Xīnnián kuàilè, zhè shì gěi nǐ hé jiārén de yìdiǎn xīnyì.)\n- 空手来不好意思，就带了点小东西。 (Kōngshǒu lái bù hǎoyìsi, jiù dàile diǎn xiǎo dōngxi.)"
+    },
+    {
+      "id": 9,
+      "ka": "social-culture",
+      "kaName": "Social & Culture",
+      "question": "You're heading to someone's home for the first time, or visiting during a holiday, and want to bring an appropriate gift. Which chunk fits best?",
+      "options": {
+        "A": "第一次去你家，带点水果过去。 (Dì-yī cì qù nǐ jiā, dài diǎn shuǐguǒ guòqù.)",
+        "B": "好吧好吧，那我就不客气收下了，谢谢你。 (Hǎo ba hǎo ba, nà wǒ jiù bú kèqi shōuxià le, xièxie nǐ.)",
+        "C": "我可以现在打开看看吗？ (Wǒ kěyǐ xiànzài dǎkāi kànkan ma?)",
+        "D": "一点小意思，不成敬意。 (Yìdiǎn xiǎo yìsi, bù chéng jìngyì.)"
+      },
+      "correct": "A",
+      "explanation": "✓ Correct — 第一次去你家，带点水果过去。 (Dì-yī cì qù nǐ jiā, dài diǎn shuǐguǒ guòqù.) — \"Since it's my first time at your place, I'll bring some fruit\". This is a chunk for Bringing a Gift for a Visit: used when bringing a gift for a first home visit or a holiday call, following the custom of not arriving empty-handed.\nSimilar chunks:\n- 新年快乐，这是给你和家人的一点心意。 (Xīnnián kuàilè, zhè shì gěi nǐ hé jiārén de yìdiǎn xīnyì.)\n- 空手来不好意思，就带了点小东西。 (Kōngshǒu lái bù hǎoyìsi, jiù dàile diǎn xiǎo dōngxi.)\n\n✗ 好吧好吧，那我就不客气收下了，谢谢你。 (Hǎo ba hǎo ba, nà wǒ jiù bú kèqi shōuxià le, xièxie nǐ.) — \"All right, all right, I'll accept it then without further fuss — thank you\". This belongs to Refusing, Then Accepting — used by the recipient to politely protest a gift once or twice before accepting it, rather than taking it right away, not this context.\nSimilar chunks:\n- 下次别再这么花钱了，有心意就好。 (Xiàcì bié zài zhème huāqián le, yǒu xīnyì jiù hǎo.)\n- 哎呀，你太客气了，真不用这样。 (Āiyā, nǐ tài kèqi le, zhēn búyòng zhèyàng.)\n- 这怎么好意思呢，你破费了。 (Zhè zěnme hǎoyìsi ne, nǐ pòfèi le.)\n\n✗ 我可以现在打开看看吗？ (Wǒ kěyǐ xiànzài dǎkāi kànkan ma?) — \"Can I open it and take a look now?\". This belongs to Gift-Opening Etiquette — used around the moment of opening a gift, to ask permission to open it right away or to explain a choice to wait, not this context.\nSimilar chunks:\n- 哇，这个正是我需要的，你太懂我了。 (Wa, zhège zhèngshì wǒ xūyào de, nǐ tài dǒng wǒ le.)\n- 那我就不当面拆了，回头再慢慢看。 (Nà wǒ jiù bù dāngmiàn chāi le, huítóu zài mànmàn kàn.)\n\n✗ 一点小意思，不成敬意。 (Yìdiǎn xiǎo yìsi, bù chéng jìngyì.) — \"It's just a small token, nothing much\". This belongs to Downplaying the Gift — used when handing over a gift, to modestly downplay its value as a show of humility rather than boastfulness, not this context.\nSimilar chunks:\n- 这个不值什么钱，就是个心意。 (Zhège bù zhí shénme qián, jiùshì gè xīnyì.)\n- 随便带了点东西，别嫌弃。 (Suíbiàn dàile diǎn dōngxi, bié xiánqì.)\n- 没什么特别的，就是个小礼物。 (Méi shénme tèbié de, jiùshì gè xiǎo lǐwù.)"
+    },
+    {
+      "id": 10,
+      "ka": "social-culture",
+      "kaName": "Social & Culture",
+      "question": "You're heading to someone's home for the first time, or visiting during a holiday, and want to bring an appropriate gift. Which chunk fits best?",
+      "options": {
+        "A": "你一定要收下，不然我不高兴。 (Nǐ yídìng yào shōuxià, bùrán wǒ bù gāoxìng.)",
+        "B": "你还特意想着我，真是谢谢了。 (Nǐ hái tèyì xiǎngzhe wǒ, zhēnshi xièxie le.)",
+        "C": "谢谢你，太有心了。 (Xièxie nǐ, tài yǒuxīn le.)",
+        "D": "空手来不好意思，就带了点小东西。 (Kōngshǒu lái bù hǎoyìsi, jiù dàile diǎn xiǎo dōngxi.)"
+      },
+      "correct": "D",
+      "explanation": "✗ 你一定要收下，不然我不高兴。 (Nǐ yídìng yào shōuxià, bùrán wǒ bù gāoxìng.) — \"You have to accept it, or I'll be upset\". This belongs to Urging Them to Accept — used to press someone to accept a gift after they hesitate or start to wave it off out of politeness, not this context.\nSimilar chunks:\n- 这是我的一点心意，你收下我才安心。 (Zhè shì wǒ de yìdiǎn xīnyì, nǐ shōuxià wǒ cái ānxīn.)\n- 拿着吧，别跟我客气。 (Ná zhe ba, bié gēn wǒ kèqi.)\n\n✗ 你还特意想着我，真是谢谢了。 (Nǐ hái tèyì xiǎngzhe wǒ, zhēnshi xièxie le.) — \"You went out of your way to think of me — thank you so much\". This belongs to Thanking Someone for a Gift — used to express warm thanks after receiving a gift, often praising the giver's thoughtfulness, not this context.\nSimilar chunks:\n- 我很喜欢，谢谢你的心意。 (Wǒ hěn xǐhuan, xièxie nǐ de xīnyì.)\n- 谢谢你，太有心了。 (Xièxie nǐ, tài yǒuxīn le.)\n\n✗ 谢谢你，太有心了。 (Xièxie nǐ, tài yǒuxīn le.) — \"Thank you, that's so thoughtful of you\". This belongs to Thanking Someone for a Gift — used to express warm thanks after receiving a gift, often praising the giver's thoughtfulness, not this context.\nSimilar chunks:\n- 我很喜欢，谢谢你的心意。 (Wǒ hěn xǐhuan, xièxie nǐ de xīnyì.)\n- 你还特意想着我，真是谢谢了。 (Nǐ hái tèyì xiǎngzhe wǒ, zhēnshi xièxie le.)\n\n✓ Correct — 空手来不好意思，就带了点小东西。 (Kōngshǒu lái bù hǎoyìsi, jiù dàile diǎn xiǎo dōngxi.) — \"I felt bad showing up empty-handed, so I brought a little something\". This is a chunk for Bringing a Gift for a Visit: used when bringing a gift for a first home visit or a holiday call, following the custom of not arriving empty-handed.\nSimilar chunks:\n- 第一次去你家，带点水果过去。 (Dì-yī cì qù nǐ jiā, dài diǎn shuǐguǒ guòqù.)\n- 新年快乐，这是给你和家人的一点心意。 (Xīnnián kuàilè, zhè shì gěi nǐ hé jiārén de yìdiǎn xīnyì.)"
+    },
+    {
+      "id": 11,
+      "ka": "social-culture",
+      "kaName": "Social & Culture",
+      "question": "You've just been handed a wrapped gift and aren't sure whether to open it right there in front of the giver. Which chunk fits best?",
+      "options": {
+        "A": "没什么特别的，就是个小礼物。 (Méi shénme tèbié de, jiùshì gè xiǎo lǐwù.)",
+        "B": "哎呀，你太客气了，真不用这样。 (Āiyā, nǐ tài kèqi le, zhēn búyòng zhèyàng.)",
+        "C": "那我就不当面拆了，回头再慢慢看。 (Nà wǒ jiù bù dāngmiàn chāi le, huítóu zài mànmàn kàn.)",
+        "D": "好吧好吧，那我就不客气收下了，谢谢你。 (Hǎo ba hǎo ba, nà wǒ jiù bú kèqi shōuxià le, xièxie nǐ.)"
+      },
+      "correct": "C",
+      "explanation": "✗ 没什么特别的，就是个小礼物。 (Méi shénme tèbié de, jiùshì gè xiǎo lǐwù.) — \"It's nothing special, just a little gift\". This belongs to Downplaying the Gift — used when handing over a gift, to modestly downplay its value as a show of humility rather than boastfulness, not this context.\nSimilar chunks:\n- 随便带了点东西，别嫌弃。 (Suíbiàn dàile diǎn dōngxi, bié xiánqì.)\n- 这个不值什么钱，就是个心意。 (Zhège bù zhí shénme qián, jiùshì gè xīnyì.)\n- 一点小意思，不成敬意。 (Yìdiǎn xiǎo yìsi, bù chéng jìngyì.)\n\n✗ 哎呀，你太客气了，真不用这样。 (Āiyā, nǐ tài kèqi le, zhēn búyòng zhèyàng.) — \"Oh, you're too kind, you really didn't need to do this\". This belongs to Refusing, Then Accepting — used by the recipient to politely protest a gift once or twice before accepting it, rather than taking it right away, not this context.\nSimilar chunks:\n- 好吧好吧，那我就不客气收下了，谢谢你。 (Hǎo ba hǎo ba, nà wǒ jiù bú kèqi shōuxià le, xièxie nǐ.)\n- 这怎么好意思呢，你破费了。 (Zhè zěnme hǎoyìsi ne, nǐ pòfèi le.)\n- 下次别再这么花钱了，有心意就好。 (Xiàcì bié zài zhème huāqián le, yǒu xīnyì jiù hǎo.)\n\n✓ Correct — 那我就不当面拆了，回头再慢慢看。 (Nà wǒ jiù bù dāngmiàn chāi le, huítóu zài mànmàn kàn.) — \"I'll wait to open it later rather than unwrap it right in front of you\". This is a chunk for Gift-Opening Etiquette: used around the moment of opening a gift, to ask permission to open it right away or to explain a choice to wait.\nSimilar chunks:\n- 我可以现在打开看看吗？ (Wǒ kěyǐ xiànzài dǎkāi kànkan ma?)\n- 哇，这个正是我需要的，你太懂我了。 (Wa, zhège zhèngshì wǒ xūyào de, nǐ tài dǒng wǒ le.)\n\n✗ 好吧好吧，那我就不客气收下了，谢谢你。 (Hǎo ba hǎo ba, nà wǒ jiù bú kèqi shōuxià le, xièxie nǐ.) — \"All right, all right, I'll accept it then without further fuss — thank you\". This belongs to Refusing, Then Accepting — used by the recipient to politely protest a gift once or twice before accepting it, rather than taking it right away, not this context.\nSimilar chunks:\n- 这怎么好意思呢，你破费了。 (Zhè zěnme hǎoyìsi ne, nǐ pòfèi le.)\n- 下次别再这么花钱了，有心意就好。 (Xiàcì bié zài zhème huāqián le, yǒu xīnyì jiù hǎo.)\n- 哎呀，你太客气了，真不用这样。 (Āiyā, nǐ tài kèqi le, zhēn búyòng zhèyàng.)"
+    },
+    {
+      "id": 12,
+      "ka": "social-culture",
+      "kaName": "Social & Culture",
+      "question": "You've just been handed a wrapped gift and aren't sure whether to open it right there in front of the giver. Which chunk fits best?",
+      "options": {
+        "A": "谢谢你，太有心了。 (Xièxie nǐ, tài yǒuxīn le.)",
+        "B": "新年快乐，这是给你和家人的一点心意。 (Xīnnián kuàilè, zhè shì gěi nǐ hé jiārén de yìdiǎn xīnyì.)",
+        "C": "这是我的一点心意，你收下我才安心。 (Zhè shì wǒ de yìdiǎn xīnyì, nǐ shōuxià wǒ cái ānxīn.)",
+        "D": "哇，这个正是我需要的，你太懂我了。 (Wa, zhège zhèngshì wǒ xūyào de, nǐ tài dǒng wǒ le.)"
+      },
+      "correct": "D",
+      "explanation": "✗ 谢谢你，太有心了。 (Xièxie nǐ, tài yǒuxīn le.) — \"Thank you, that's so thoughtful of you\". This belongs to Thanking Someone for a Gift — used to express warm thanks after receiving a gift, often praising the giver's thoughtfulness, not this context.\nSimilar chunks:\n- 你还特意想着我，真是谢谢了。 (Nǐ hái tèyì xiǎngzhe wǒ, zhēnshi xièxie le.)\n- 我很喜欢，谢谢你的心意。 (Wǒ hěn xǐhuan, xièxie nǐ de xīnyì.)\n\n✗ 新年快乐，这是给你和家人的一点心意。 (Xīnnián kuàilè, zhè shì gěi nǐ hé jiārén de yìdiǎn xīnyì.) — \"Happy New Year, this is a small token for you and your family\". This belongs to Bringing a Gift for a Visit — used when bringing a gift for a first home visit or a holiday call, following the custom of not arriving empty-handed, not this context.\nSimilar chunks:\n- 空手来不好意思，就带了点小东西。 (Kōngshǒu lái bù hǎoyìsi, jiù dàile diǎn xiǎo dōngxi.)\n- 第一次去你家，带点水果过去。 (Dì-yī cì qù nǐ jiā, dài diǎn shuǐguǒ guòqù.)\n\n✗ 这是我的一点心意，你收下我才安心。 (Zhè shì wǒ de yìdiǎn xīnyì, nǐ shōuxià wǒ cái ānxīn.) — \"This is just a small token from me — I won't feel at ease unless you accept it\". This belongs to Urging Them to Accept — used to press someone to accept a gift after they hesitate or start to wave it off out of politeness, not this context.\nSimilar chunks:\n- 拿着吧，别跟我客气。 (Ná zhe ba, bié gēn wǒ kèqi.)\n- 你一定要收下，不然我不高兴。 (Nǐ yídìng yào shōuxià, bùrán wǒ bù gāoxìng.)\n\n✓ Correct — 哇，这个正是我需要的，你太懂我了。 (Wa, zhège zhèngshì wǒ xūyào de, nǐ tài dǒng wǒ le.) — \"Wow, this is exactly what I needed — you know me so well\". This is a chunk for Gift-Opening Etiquette: used around the moment of opening a gift, to ask permission to open it right away or to explain a choice to wait.\nSimilar chunks:\n- 那我就不当面拆了，回头再慢慢看。 (Nà wǒ jiù bù dāngmiàn chāi le, huítóu zài mànmàn kàn.)\n- 我可以现在打开看看吗？ (Wǒ kěyǐ xiànzài dǎkāi kànkan ma?)"
+    }
+  ]
+}

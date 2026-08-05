@@ -1,0 +1,202 @@
+{
+  "examId": "cau-gio-suy-nghi",
+  "title": "Buying Time to Think",
+  "questions": [
+    {
+      "id": 1,
+      "ka": "improvising",
+      "kaName": "Improvising When Stuck",
+      "question": "You've just been asked a question out of the blue and need a split-second to gather your thoughts before answering. Which chunk fits best?",
+      "options": {
+        "A": "这个问题问得好，让我想想怎么回答。 (Zhège wèntí wèn de hǎo, ràng wǒ xiǎngxiǎng zěnme huídá.)",
+        "B": "一下子还真不知道怎么说。 (Yíxiàzi hái zhēn bù zhīdào zěnme shuō.)",
+        "C": "让我想想。 (Ràng wǒ xiǎngxiǎng.)",
+        "D": "我需要再考虑一下，晚点回复你。 (Wǒ xūyào zài kǎolǜ yíxià, wǎndiǎn huífù nǐ.)"
+      },
+      "correct": "C",
+      "explanation": "✗ 这个问题问得好，让我想想怎么回答。 (Zhège wèntí wèn de hǎo, ràng wǒ xiǎngxiǎng zěnme huídá.) — \"That's a great question — let me think about how to answer it\". This belongs to Politely Deflecting a Surprise Question — used to politely acknowledge being caught off guard while stalling for time, not this context.\nSimilar chunks:\n- 一下子还真不知道怎么说。 (Yíxiàzi hái zhēn bù zhīdào zěnme shuō.)\n- 你先说别的，这个我再想想。 (Nǐ xiān shuō biéde, zhège wǒ zài xiǎngxiǎng.)\n\n✗ 一下子还真不知道怎么说。 (Yíxiàzi hái zhēn bù zhīdào zěnme shuō.) — \"I honestly don't know what to say off the top of my head\". This belongs to Politely Deflecting a Surprise Question — used to politely acknowledge being caught off guard while stalling for time, not this context.\nSimilar chunks:\n- 你先说别的，这个我再想想。 (Nǐ xiān shuō biéde, zhège wǒ zài xiǎngxiǎng.)\n- 这个问题问得好，让我想想怎么回答。 (Zhège wèntí wèn de hǎo, ràng wǒ xiǎngxiǎng zěnme huídá.)\n\n✓ Correct — 让我想想。 (Ràng wǒ xiǎngxiǎng.) — \"Let me think\". This is a chunk for Quick Instinctive Stalling: used for a brief, reflexive pause to buy a second or two before responding.\nSimilar chunks:\n- 让我想想看。 (Ràng wǒ xiǎngxiǎng kàn.)\n- 等一下，我想想。 (Děng yíxià, wǒ xiǎngxiǎng.)\n- 我想一下。 (Wǒ xiǎng yíxià.)\n\n✗ 我需要再考虑一下，晚点回复你。 (Wǒ xūyào zài kǎolǜ yíxià, wǎndiǎn huífù nǐ.) — \"I need to think it over some more — I'll get back to you later\". This belongs to Requesting More Time — used to explicitly request additional time to think through a more complex question, not this context.\nSimilar chunks:\n- 这个问题有点复杂，我需要想一下。 (Zhège wèntí yǒudiǎn fùzá, wǒ xūyào xiǎng yíxià.)\n- 这个我得好好想想再说。 (Zhège wǒ děi hǎohǎo xiǎngxiǎng zài shuō.)\n- 能不能给我一点时间想一想？ (Néng bu néng gěi wǒ yìdiǎn shíjiān xiǎng yi xiǎng?)"
+    },
+    {
+      "id": 2,
+      "ka": "improvising",
+      "kaName": "Improvising When Stuck",
+      "question": "You've just been asked a question out of the blue and need a split-second to gather your thoughts before answering. Which chunk fits best?",
+      "options": {
+        "A": "我脑子里有点乱，给我几秒钟整理一下思路。 (Wǒ nǎozi lǐ yǒudiǎn luàn, gěi wǒ jǐ miǎozhōng zhěnglǐ yíxià sīlù.)",
+        "B": "我想一下。 (Wǒ xiǎng yíxià.)",
+        "C": "你是说……？ (Nǐ shì shuō...?)",
+        "D": "一下子还真不知道怎么说。 (Yíxiàzi hái zhēn bù zhīdào zěnme shuō.)"
+      },
+      "correct": "B",
+      "explanation": "✗ 我脑子里有点乱，给我几秒钟整理一下思路。 (Wǒ nǎozi lǐ yǒudiǎn luàn, gěi wǒ jǐ miǎozhōng zhěnglǐ yíxià sīlù.) — \"My thoughts are a bit scattered — give me a few seconds to get organized\". This belongs to Requesting to Skip and Return Later — used to ask permission to skip a question you're unprepared for and revisit it later, not this context.\nSimilar chunks:\n- 这个话题我不太熟，让我先查一下资料。 (Zhège huàtí wǒ bú tài shú, ràng wǒ xiān chá yíxià zīliào.)\n- 这个我还没想清楚，能不能先跳过？ (Zhège wǒ hái méi xiǎng qīngchu, néng bu néng xiān tiàoguò?)\n\n✓ Correct — 我想一下。 (Wǒ xiǎng yíxià.) — \"Let me think for a second\". This is a chunk for Quick Instinctive Stalling: used for a brief, reflexive pause to buy a second or two before responding.\nSimilar chunks:\n- 等一下，我想想。 (Děng yíxià, wǒ xiǎngxiǎng.)\n- 让我想想。 (Ràng wǒ xiǎngxiǎng.)\n- 让我想想看。 (Ràng wǒ xiǎngxiǎng kàn.)\n\n✗ 你是说……？ (Nǐ shì shuō...?) — \"You mean...?\". This belongs to Echoing the Question Back — used to stall by reflecting the question back at the asker instead of answering right away, not this context.\nSimilar chunks:\n- 你问的是哪方面？ (Nǐ wèn de shì nǎ fāngmiàn?)\n- 你的意思是……对吗？ (Nǐ de yìsi shì... duì ma?)\n- 你能再说一下你的问题吗？ (Nǐ néng zài shuō yíxià nǐ de wèntí ma?)\n\n✗ 一下子还真不知道怎么说。 (Yíxiàzi hái zhēn bù zhīdào zěnme shuō.) — \"I honestly don't know what to say off the top of my head\". This belongs to Politely Deflecting a Surprise Question — used to politely acknowledge being caught off guard while stalling for time, not this context.\nSimilar chunks:\n- 你先说别的，这个我再想想。 (Nǐ xiān shuō biéde, zhège wǒ zài xiǎngxiǎng.)\n- 这个问题问得好，让我想想怎么回答。 (Zhège wèntí wèn de hǎo, ràng wǒ xiǎngxiǎng zěnme huídá.)"
+    },
+    {
+      "id": 3,
+      "ka": "improvising",
+      "kaName": "Improvising When Stuck",
+      "question": "Someone has asked you a question that's more involved than you can answer on the spot, and you need to explicitly ask for extra time to work through it. Which chunk fits best?",
+      "options": {
+        "A": "呃，我想想怎么表达。 (È, wǒ xiǎngxiǎng zěnme biǎodá.)",
+        "B": "这个问题问得好，让我想想怎么回答。 (Zhège wèntí wèn de hǎo, ràng wǒ xiǎngxiǎng zěnme huídá.)",
+        "C": "这个问题有点复杂，我需要想一下。 (Zhège wèntí yǒudiǎn fùzá, wǒ xūyào xiǎng yíxià.)",
+        "D": "让我想想。 (Ràng wǒ xiǎngxiǎng.)"
+      },
+      "correct": "C",
+      "explanation": "✗ 呃，我想想怎么表达。 (È, wǒ xiǎngxiǎng zěnme biǎodá.) — \"Uh, let me think how to phrase this\". This belongs to Filling the Silence — used as verbal filler to cover a pause mid-sentence without going completely silent, not this context.\nSimilar chunks:\n- 就是说……那个…… (Jiùshì shuō... nàge...)\n- 这个嘛…… (Zhège ma...)\n- 那个……怎么说呢。 (Nàge... zěnme shuō ne.)\n\n✗ 这个问题问得好，让我想想怎么回答。 (Zhège wèntí wèn de hǎo, ràng wǒ xiǎngxiǎng zěnme huídá.) — \"That's a great question — let me think about how to answer it\". This belongs to Politely Deflecting a Surprise Question — used to politely acknowledge being caught off guard while stalling for time, not this context.\nSimilar chunks:\n- 一下子还真不知道怎么说。 (Yíxiàzi hái zhēn bù zhīdào zěnme shuō.)\n- 你先说别的，这个我再想想。 (Nǐ xiān shuō biéde, zhège wǒ zài xiǎngxiǎng.)\n\n✓ Correct — 这个问题有点复杂，我需要想一下。 (Zhège wèntí yǒudiǎn fùzá, wǒ xūyào xiǎng yíxià.) — \"This question is a bit complicated, I need a moment to think it over\". This is a chunk for Requesting More Time: used to explicitly request additional time to think through a more complex question.\nSimilar chunks:\n- 这个我得好好想想再说。 (Zhège wǒ děi hǎohǎo xiǎngxiǎng zài shuō.)\n- 能不能给我一点时间想一想？ (Néng bu néng gěi wǒ yìdiǎn shíjiān xiǎng yi xiǎng?)\n- 我需要再考虑一下，晚点回复你。 (Wǒ xūyào zài kǎolǜ yíxià, wǎndiǎn huífù nǐ.)\n\n✗ 让我想想。 (Ràng wǒ xiǎngxiǎng.) — \"Let me think\". This belongs to Quick Instinctive Stalling — used for a brief, reflexive pause to buy a second or two before responding, not this context.\nSimilar chunks:\n- 让我想想看。 (Ràng wǒ xiǎngxiǎng kàn.)\n- 等一下，我想想。 (Děng yíxià, wǒ xiǎngxiǎng.)\n- 我想一下。 (Wǒ xiǎng yíxià.)"
+    },
+    {
+      "id": 4,
+      "ka": "improvising",
+      "kaName": "Improvising When Stuck",
+      "question": "Someone has asked you a question that's more involved than you can answer on the spot, and you need to explicitly ask for extra time to work through it. Which chunk fits best?",
+      "options": {
+        "A": "你的意思是……对吗？ (Nǐ de yìsi shì... duì ma?)",
+        "B": "就是说……那个…… (Jiùshì shuō... nàge...)",
+        "C": "让我想想。 (Ràng wǒ xiǎngxiǎng.)",
+        "D": "能不能给我一点时间想一想？ (Néng bu néng gěi wǒ yìdiǎn shíjiān xiǎng yi xiǎng?)"
+      },
+      "correct": "D",
+      "explanation": "✗ 你的意思是……对吗？ (Nǐ de yìsi shì... duì ma?) — \"So you're saying..., right?\". This belongs to Echoing the Question Back — used to stall by reflecting the question back at the asker instead of answering right away, not this context.\nSimilar chunks:\n- 你是说……？ (Nǐ shì shuō...?)\n- 你能再说一下你的问题吗？ (Nǐ néng zài shuō yíxià nǐ de wèntí ma?)\n- 你问的是哪方面？ (Nǐ wèn de shì nǎ fāngmiàn?)\n\n✗ 就是说……那个…… (Jiùshì shuō... nàge...) — \"I mean... that thing\". This belongs to Filling the Silence — used as verbal filler to cover a pause mid-sentence without going completely silent, not this context.\nSimilar chunks:\n- 这个嘛…… (Zhège ma...)\n- 那个……怎么说呢。 (Nàge... zěnme shuō ne.)\n- 呃，我想想怎么表达。 (È, wǒ xiǎngxiǎng zěnme biǎodá.)\n\n✗ 让我想想。 (Ràng wǒ xiǎngxiǎng.) — \"Let me think\". This belongs to Quick Instinctive Stalling — used for a brief, reflexive pause to buy a second or two before responding, not this context.\nSimilar chunks:\n- 我想一下。 (Wǒ xiǎng yíxià.)\n- 让我想想看。 (Ràng wǒ xiǎngxiǎng kàn.)\n- 等一下，我想想。 (Děng yíxià, wǒ xiǎngxiǎng.)\n\n✓ Correct — 能不能给我一点时间想一想？ (Néng bu néng gěi wǒ yìdiǎn shíjiān xiǎng yi xiǎng?) — \"Could you give me a little time to think it over?\". This is a chunk for Requesting More Time: used to explicitly request additional time to think through a more complex question.\nSimilar chunks:\n- 这个问题有点复杂，我需要想一下。 (Zhège wèntí yǒudiǎn fùzá, wǒ xūyào xiǎng yíxià.)\n- 我需要再考虑一下，晚点回复你。 (Wǒ xūyào zài kǎolǜ yíxià, wǎndiǎn huífù nǐ.)\n- 这个我得好好想想再说。 (Zhège wǒ děi hǎohǎo xiǎngxiǎng zài shuō.)"
+    },
+    {
+      "id": 5,
+      "ka": "improvising",
+      "kaName": "Improvising When Stuck",
+      "question": "You're mid-sentence and your mind goes blank for a moment, so you need a filler phrase to cover the gap while you keep thinking. Which chunk fits best?",
+      "options": {
+        "A": "能不能给我一点时间想一想？ (Néng bu néng gěi wǒ yìdiǎn shíjiān xiǎng yi xiǎng?)",
+        "B": "呃，我想想怎么表达。 (È, wǒ xiǎngxiǎng zěnme biǎodá.)",
+        "C": "这个我还没想清楚，能不能先跳过？ (Zhège wǒ hái méi xiǎng qīngchu, néng bu néng xiān tiàoguò?)",
+        "D": "这个我现在不太确定，容我想想再答复你。 (Zhège wǒ xiànzài bú tài quèdìng, róng wǒ xiǎngxiǎng zài dáfù nǐ.)"
+      },
+      "correct": "B",
+      "explanation": "✗ 能不能给我一点时间想一想？ (Néng bu néng gěi wǒ yìdiǎn shíjiān xiǎng yi xiǎng?) — \"Could you give me a little time to think it over?\". This belongs to Requesting More Time — used to explicitly request additional time to think through a more complex question, not this context.\nSimilar chunks:\n- 这个问题有点复杂，我需要想一下。 (Zhège wèntí yǒudiǎn fùzá, wǒ xūyào xiǎng yíxià.)\n- 我需要再考虑一下，晚点回复你。 (Wǒ xūyào zài kǎolǜ yíxià, wǎndiǎn huífù nǐ.)\n- 这个我得好好想想再说。 (Zhège wǒ děi hǎohǎo xiǎngxiǎng zài shuō.)\n\n✓ Correct — 呃，我想想怎么表达。 (È, wǒ xiǎngxiǎng zěnme biǎodá.) — \"Uh, let me think how to phrase this\". This is a chunk for Filling the Silence: used as verbal filler to cover a pause mid-sentence without going completely silent.\nSimilar chunks:\n- 就是说……那个…… (Jiùshì shuō... nàge...)\n- 那个……怎么说呢。 (Nàge... zěnme shuō ne.)\n- 这个嘛…… (Zhège ma...)\n\n✗ 这个我还没想清楚，能不能先跳过？ (Zhège wǒ hái méi xiǎng qīngchu, néng bu néng xiān tiàoguò?) — \"I haven't fully worked this out yet — can we skip it for now?\". This belongs to Requesting to Skip and Return Later — used to ask permission to skip a question you're unprepared for and revisit it later, not this context.\nSimilar chunks:\n- 我脑子里有点乱，给我几秒钟整理一下思路。 (Wǒ nǎozi lǐ yǒudiǎn luàn, gěi wǒ jǐ miǎozhōng zhěnglǐ yíxià sīlù.)\n- 这个话题我不太熟，让我先查一下资料。 (Zhège huàtí wǒ bú tài shú, ràng wǒ xiān chá yíxià zīliào.)\n\n✗ 这个我现在不太确定，容我想想再答复你。 (Zhège wǒ xiànzài bú tài quèdìng, róng wǒ xiǎngxiǎng zài dáfù nǐ.) — \"I'm not too sure about this right now — let me think it over and get back to you\". This belongs to Promising to Follow Up Later — used to openly admit uncertainty and commit to answering at a later, specified time, not this context.\nSimilar chunks:\n- 我先记下来，想清楚了再跟你说。 (Wǒ xiān jìxiàlái, xiǎng qīngchu le zài gēn nǐ shuō.)\n- 这个问题我回去想想，明天答复你。 (Zhège wèntí wǒ huíqù xiǎngxiǎng, míngtiān dáfù nǐ.)"
+    },
+    {
+      "id": 6,
+      "ka": "improvising",
+      "kaName": "Improvising When Stuck",
+      "question": "You're mid-sentence and your mind goes blank for a moment, so you need a filler phrase to cover the gap while you keep thinking. Which chunk fits best?",
+      "options": {
+        "A": "这个嘛…… (Zhège ma...)",
+        "B": "让我想想。 (Ràng wǒ xiǎngxiǎng.)",
+        "C": "这个问题我回去想想，明天答复你。 (Zhège wèntí wǒ huíqù xiǎngxiǎng, míngtiān dáfù nǐ.)",
+        "D": "我需要再考虑一下，晚点回复你。 (Wǒ xūyào zài kǎolǜ yíxià, wǎndiǎn huífù nǐ.)"
+      },
+      "correct": "A",
+      "explanation": "✓ Correct — 这个嘛…… (Zhège ma...) — \"Well, this one\". This is a chunk for Filling the Silence: used as verbal filler to cover a pause mid-sentence without going completely silent.\nSimilar chunks:\n- 那个……怎么说呢。 (Nàge... zěnme shuō ne.)\n- 就是说……那个…… (Jiùshì shuō... nàge...)\n- 呃，我想想怎么表达。 (È, wǒ xiǎngxiǎng zěnme biǎodá.)\n\n✗ 让我想想。 (Ràng wǒ xiǎngxiǎng.) — \"Let me think\". This belongs to Quick Instinctive Stalling — used for a brief, reflexive pause to buy a second or two before responding, not this context.\nSimilar chunks:\n- 等一下，我想想。 (Děng yíxià, wǒ xiǎngxiǎng.)\n- 让我想想看。 (Ràng wǒ xiǎngxiǎng kàn.)\n- 我想一下。 (Wǒ xiǎng yíxià.)\n\n✗ 这个问题我回去想想，明天答复你。 (Zhège wèntí wǒ huíqù xiǎngxiǎng, míngtiān dáfù nǐ.) — \"I'll think this over and give you an answer tomorrow\". This belongs to Promising to Follow Up Later — used to openly admit uncertainty and commit to answering at a later, specified time, not this context.\nSimilar chunks:\n- 我先记下来，想清楚了再跟你说。 (Wǒ xiān jìxiàlái, xiǎng qīngchu le zài gēn nǐ shuō.)\n- 这个我现在不太确定，容我想想再答复你。 (Zhège wǒ xiànzài bú tài quèdìng, róng wǒ xiǎngxiǎng zài dáfù nǐ.)\n\n✗ 我需要再考虑一下，晚点回复你。 (Wǒ xūyào zài kǎolǜ yíxià, wǎndiǎn huífù nǐ.) — \"I need to think it over some more — I'll get back to you later\". This belongs to Requesting More Time — used to explicitly request additional time to think through a more complex question, not this context.\nSimilar chunks:\n- 这个我得好好想想再说。 (Zhège wǒ děi hǎohǎo xiǎngxiǎng zài shuō.)\n- 能不能给我一点时间想一想？ (Néng bu néng gěi wǒ yìdiǎn shíjiān xiǎng yi xiǎng?)\n- 这个问题有点复杂，我需要想一下。 (Zhège wèntí yǒudiǎn fùzá, wǒ xūyào xiǎng yíxià.)"
+    },
+    {
+      "id": 7,
+      "ka": "improvising",
+      "kaName": "Improvising When Stuck",
+      "question": "You've been put on the spot with a question and want a few extra seconds by bouncing it back or asking for clarification before you actually answer. Which chunk fits best?",
+      "options": {
+        "A": "我需要再考虑一下，晚点回复你。 (Wǒ xūyào zài kǎolǜ yíxià, wǎndiǎn huífù nǐ.)",
+        "B": "那个……怎么说呢。 (Nàge... zěnme shuō ne.)",
+        "C": "你是说……？ (Nǐ shì shuō...?)",
+        "D": "这个嘛…… (Zhège ma...)"
+      },
+      "correct": "C",
+      "explanation": "✗ 我需要再考虑一下，晚点回复你。 (Wǒ xūyào zài kǎolǜ yíxià, wǎndiǎn huífù nǐ.) — \"I need to think it over some more — I'll get back to you later\". This belongs to Requesting More Time — used to explicitly request additional time to think through a more complex question, not this context.\nSimilar chunks:\n- 这个我得好好想想再说。 (Zhège wǒ děi hǎohǎo xiǎngxiǎng zài shuō.)\n- 这个问题有点复杂，我需要想一下。 (Zhège wèntí yǒudiǎn fùzá, wǒ xūyào xiǎng yíxià.)\n- 能不能给我一点时间想一想？ (Néng bu néng gěi wǒ yìdiǎn shíjiān xiǎng yi xiǎng?)\n\n✗ 那个……怎么说呢。 (Nàge... zěnme shuō ne.) — \"That... how should I put it\". This belongs to Filling the Silence — used as verbal filler to cover a pause mid-sentence without going completely silent, not this context.\nSimilar chunks:\n- 呃，我想想怎么表达。 (È, wǒ xiǎngxiǎng zěnme biǎodá.)\n- 就是说……那个…… (Jiùshì shuō... nàge...)\n- 这个嘛…… (Zhège ma...)\n\n✓ Correct — 你是说……？ (Nǐ shì shuō...?) — \"You mean...?\". This is a chunk for Echoing the Question Back: used to stall by reflecting the question back at the asker instead of answering right away.\nSimilar chunks:\n- 你的意思是……对吗？ (Nǐ de yìsi shì... duì ma?)\n- 你能再说一下你的问题吗？ (Nǐ néng zài shuō yíxià nǐ de wèntí ma?)\n- 你问的是哪方面？ (Nǐ wèn de shì nǎ fāngmiàn?)\n\n✗ 这个嘛…… (Zhège ma...) — \"Well, this one\". This belongs to Filling the Silence — used as verbal filler to cover a pause mid-sentence without going completely silent, not this context.\nSimilar chunks:\n- 那个……怎么说呢。 (Nàge... zěnme shuō ne.)\n- 就是说……那个…… (Jiùshì shuō... nàge...)\n- 呃，我想想怎么表达。 (È, wǒ xiǎngxiǎng zěnme biǎodá.)"
+    },
+    {
+      "id": 8,
+      "ka": "improvising",
+      "kaName": "Improvising When Stuck",
+      "question": "You've been put on the spot with a question and want a few extra seconds by bouncing it back or asking for clarification before you actually answer. Which chunk fits best?",
+      "options": {
+        "A": "让我想想。 (Ràng wǒ xiǎngxiǎng.)",
+        "B": "这个问题有点复杂，我需要想一下。 (Zhège wèntí yǒudiǎn fùzá, wǒ xūyào xiǎng yíxià.)",
+        "C": "能不能给我一点时间想一想？ (Néng bu néng gěi wǒ yìdiǎn shíjiān xiǎng yi xiǎng?)",
+        "D": "你能再说一下你的问题吗？ (Nǐ néng zài shuō yíxià nǐ de wèntí ma?)"
+      },
+      "correct": "D",
+      "explanation": "✗ 让我想想。 (Ràng wǒ xiǎngxiǎng.) — \"Let me think\". This belongs to Quick Instinctive Stalling — used for a brief, reflexive pause to buy a second or two before responding, not this context.\nSimilar chunks:\n- 等一下，我想想。 (Děng yíxià, wǒ xiǎngxiǎng.)\n- 让我想想看。 (Ràng wǒ xiǎngxiǎng kàn.)\n- 我想一下。 (Wǒ xiǎng yíxià.)\n\n✗ 这个问题有点复杂，我需要想一下。 (Zhège wèntí yǒudiǎn fùzá, wǒ xūyào xiǎng yíxià.) — \"This question is a bit complicated, I need a moment to think it over\". This belongs to Requesting More Time — used to explicitly request additional time to think through a more complex question, not this context.\nSimilar chunks:\n- 我需要再考虑一下，晚点回复你。 (Wǒ xūyào zài kǎolǜ yíxià, wǎndiǎn huífù nǐ.)\n- 这个我得好好想想再说。 (Zhège wǒ děi hǎohǎo xiǎngxiǎng zài shuō.)\n- 能不能给我一点时间想一想？ (Néng bu néng gěi wǒ yìdiǎn shíjiān xiǎng yi xiǎng?)\n\n✗ 能不能给我一点时间想一想？ (Néng bu néng gěi wǒ yìdiǎn shíjiān xiǎng yi xiǎng?) — \"Could you give me a little time to think it over?\". This belongs to Requesting More Time — used to explicitly request additional time to think through a more complex question, not this context.\nSimilar chunks:\n- 这个我得好好想想再说。 (Zhège wǒ děi hǎohǎo xiǎngxiǎng zài shuō.)\n- 我需要再考虑一下，晚点回复你。 (Wǒ xūyào zài kǎolǜ yíxià, wǎndiǎn huífù nǐ.)\n- 这个问题有点复杂，我需要想一下。 (Zhège wèntí yǒudiǎn fùzá, wǒ xūyào xiǎng yíxià.)\n\n✓ Correct — 你能再说一下你的问题吗？ (Nǐ néng zài shuō yíxià nǐ de wèntí ma?) — \"Could you repeat your question for me?\". This is a chunk for Echoing the Question Back: used to stall by reflecting the question back at the asker instead of answering right away.\nSimilar chunks:\n- 你是说……？ (Nǐ shì shuō...?)\n- 你问的是哪方面？ (Nǐ wèn de shì nǎ fāngmiàn?)\n- 你的意思是……对吗？ (Nǐ de yìsi shì... duì ma?)"
+    },
+    {
+      "id": 9,
+      "ka": "improvising",
+      "kaName": "Improvising When Stuck",
+      "question": "You've been asked something you genuinely can't answer right now, so you admit that and commit to getting back to the person at a specific later time. Which chunk fits best?",
+      "options": {
+        "A": "让我想想看。 (Ràng wǒ xiǎngxiǎng kàn.)",
+        "B": "一下子还真不知道怎么说。 (Yíxiàzi hái zhēn bù zhīdào zěnme shuō.)",
+        "C": "这个我现在不太确定，容我想想再答复你。 (Zhège wǒ xiànzài bú tài quèdìng, róng wǒ xiǎngxiǎng zài dáfù nǐ.)",
+        "D": "呃，我想想怎么表达。 (È, wǒ xiǎngxiǎng zěnme biǎodá.)"
+      },
+      "correct": "C",
+      "explanation": "✗ 让我想想看。 (Ràng wǒ xiǎngxiǎng kàn.) — \"Let me think about that for a moment\". This belongs to Quick Instinctive Stalling — used for a brief, reflexive pause to buy a second or two before responding, not this context.\nSimilar chunks:\n- 让我想想。 (Ràng wǒ xiǎngxiǎng.)\n- 我想一下。 (Wǒ xiǎng yíxià.)\n- 等一下，我想想。 (Děng yíxià, wǒ xiǎngxiǎng.)\n\n✗ 一下子还真不知道怎么说。 (Yíxiàzi hái zhēn bù zhīdào zěnme shuō.) — \"I honestly don't know what to say off the top of my head\". This belongs to Politely Deflecting a Surprise Question — used to politely acknowledge being caught off guard while stalling for time, not this context.\nSimilar chunks:\n- 你先说别的，这个我再想想。 (Nǐ xiān shuō biéde, zhège wǒ zài xiǎngxiǎng.)\n- 这个问题问得好，让我想想怎么回答。 (Zhège wèntí wèn de hǎo, ràng wǒ xiǎngxiǎng zěnme huídá.)\n\n✓ Correct — 这个我现在不太确定，容我想想再答复你。 (Zhège wǒ xiànzài bú tài quèdìng, róng wǒ xiǎngxiǎng zài dáfù nǐ.) — \"I'm not too sure about this right now — let me think it over and get back to you\". This is a chunk for Promising to Follow Up Later: used to openly admit uncertainty and commit to answering at a later, specified time.\nSimilar chunks:\n- 这个问题我回去想想，明天答复你。 (Zhège wèntí wǒ huíqù xiǎngxiǎng, míngtiān dáfù nǐ.)\n- 我先记下来，想清楚了再跟你说。 (Wǒ xiān jìxiàlái, xiǎng qīngchu le zài gēn nǐ shuō.)\n\n✗ 呃，我想想怎么表达。 (È, wǒ xiǎngxiǎng zěnme biǎodá.) — \"Uh, let me think how to phrase this\". This belongs to Filling the Silence — used as verbal filler to cover a pause mid-sentence without going completely silent, not this context.\nSimilar chunks:\n- 这个嘛…… (Zhège ma...)\n- 那个……怎么说呢。 (Nàge... zěnme shuō ne.)\n- 就是说……那个…… (Jiùshì shuō... nàge...)"
+    },
+    {
+      "id": 10,
+      "ka": "improvising",
+      "kaName": "Improvising When Stuck",
+      "question": "You've been asked something you genuinely can't answer right now, so you admit that and commit to getting back to the person at a specific later time. Which chunk fits best?",
+      "options": {
+        "A": "我先记下来，想清楚了再跟你说。 (Wǒ xiān jìxiàlái, xiǎng qīngchu le zài gēn nǐ shuō.)",
+        "B": "这个问题问得好，让我想想怎么回答。 (Zhège wèntí wèn de hǎo, ràng wǒ xiǎngxiǎng zěnme huídá.)",
+        "C": "这个问题有点复杂，我需要想一下。 (Zhège wèntí yǒudiǎn fùzá, wǒ xūyào xiǎng yíxià.)",
+        "D": "一下子还真不知道怎么说。 (Yíxiàzi hái zhēn bù zhīdào zěnme shuō.)"
+      },
+      "correct": "A",
+      "explanation": "✓ Correct — 我先记下来，想清楚了再跟你说。 (Wǒ xiān jìxiàlái, xiǎng qīngchu le zài gēn nǐ shuō.) — \"Let me jot this down for now, and I'll fill you in once I've worked it out\". This is a chunk for Promising to Follow Up Later: used to openly admit uncertainty and commit to answering at a later, specified time.\nSimilar chunks:\n- 这个我现在不太确定，容我想想再答复你。 (Zhège wǒ xiànzài bú tài quèdìng, róng wǒ xiǎngxiǎng zài dáfù nǐ.)\n- 这个问题我回去想想，明天答复你。 (Zhège wèntí wǒ huíqù xiǎngxiǎng, míngtiān dáfù nǐ.)\n\n✗ 这个问题问得好，让我想想怎么回答。 (Zhège wèntí wèn de hǎo, ràng wǒ xiǎngxiǎng zěnme huídá.) — \"That's a great question — let me think about how to answer it\". This belongs to Politely Deflecting a Surprise Question — used to politely acknowledge being caught off guard while stalling for time, not this context.\nSimilar chunks:\n- 一下子还真不知道怎么说。 (Yíxiàzi hái zhēn bù zhīdào zěnme shuō.)\n- 你先说别的，这个我再想想。 (Nǐ xiān shuō biéde, zhège wǒ zài xiǎngxiǎng.)\n\n✗ 这个问题有点复杂，我需要想一下。 (Zhège wèntí yǒudiǎn fùzá, wǒ xūyào xiǎng yíxià.) — \"This question is a bit complicated, I need a moment to think it over\". This belongs to Requesting More Time — used to explicitly request additional time to think through a more complex question, not this context.\nSimilar chunks:\n- 我需要再考虑一下，晚点回复你。 (Wǒ xūyào zài kǎolǜ yíxià, wǎndiǎn huífù nǐ.)\n- 这个我得好好想想再说。 (Zhège wǒ děi hǎohǎo xiǎngxiǎng zài shuō.)\n- 能不能给我一点时间想一想？ (Néng bu néng gěi wǒ yìdiǎn shíjiān xiǎng yi xiǎng?)\n\n✗ 一下子还真不知道怎么说。 (Yíxiàzi hái zhēn bù zhīdào zěnme shuō.) — \"I honestly don't know what to say off the top of my head\". This belongs to Politely Deflecting a Surprise Question — used to politely acknowledge being caught off guard while stalling for time, not this context.\nSimilar chunks:\n- 这个问题问得好，让我想想怎么回答。 (Zhège wèntí wèn de hǎo, ràng wǒ xiǎngxiǎng zěnme huídá.)\n- 你先说别的，这个我再想想。 (Nǐ xiān shuō biéde, zhège wǒ zài xiǎngxiǎng.)"
+    },
+    {
+      "id": 11,
+      "ka": "improvising",
+      "kaName": "Improvising When Stuck",
+      "question": "You've been caught off guard by a question mid-conversation and want a graceful, polite way to buy time without seeming rude. Which chunk fits best?",
+      "options": {
+        "A": "你是说……？ (Nǐ shì shuō...?)",
+        "B": "就是说……那个…… (Jiùshì shuō... nàge...)",
+        "C": "呃，我想想怎么表达。 (È, wǒ xiǎngxiǎng zěnme biǎodá.)",
+        "D": "你先说别的，这个我再想想。 (Nǐ xiān shuō biéde, zhège wǒ zài xiǎngxiǎng.)"
+      },
+      "correct": "D",
+      "explanation": "✗ 你是说……？ (Nǐ shì shuō...?) — \"You mean...?\". This belongs to Echoing the Question Back — used to stall by reflecting the question back at the asker instead of answering right away, not this context.\nSimilar chunks:\n- 你能再说一下你的问题吗？ (Nǐ néng zài shuō yíxià nǐ de wèntí ma?)\n- 你问的是哪方面？ (Nǐ wèn de shì nǎ fāngmiàn?)\n- 你的意思是……对吗？ (Nǐ de yìsi shì... duì ma?)\n\n✗ 就是说……那个…… (Jiùshì shuō... nàge...) — \"I mean... that thing\". This belongs to Filling the Silence — used as verbal filler to cover a pause mid-sentence without going completely silent, not this context.\nSimilar chunks:\n- 这个嘛…… (Zhège ma...)\n- 那个……怎么说呢。 (Nàge... zěnme shuō ne.)\n- 呃，我想想怎么表达。 (È, wǒ xiǎngxiǎng zěnme biǎodá.)\n\n✗ 呃，我想想怎么表达。 (È, wǒ xiǎngxiǎng zěnme biǎodá.) — \"Uh, let me think how to phrase this\". This belongs to Filling the Silence — used as verbal filler to cover a pause mid-sentence without going completely silent, not this context.\nSimilar chunks:\n- 那个……怎么说呢。 (Nàge... zěnme shuō ne.)\n- 就是说……那个…… (Jiùshì shuō... nàge...)\n- 这个嘛…… (Zhège ma...)\n\n✓ Correct — 你先说别的，这个我再想想。 (Nǐ xiān shuō biéde, zhège wǒ zài xiǎngxiǎng.) — \"Go ahead and talk about something else first — I'll keep mulling this over\". This is a chunk for Politely Deflecting a Surprise Question: used to politely acknowledge being caught off guard while stalling for time.\nSimilar chunks:\n- 一下子还真不知道怎么说。 (Yíxiàzi hái zhēn bù zhīdào zěnme shuō.)\n- 这个问题问得好，让我想想怎么回答。 (Zhège wèntí wèn de hǎo, ràng wǒ xiǎngxiǎng zěnme huídá.)"
+    },
+    {
+      "id": 12,
+      "ka": "improvising",
+      "kaName": "Improvising When Stuck",
+      "question": "You've been caught off guard by a question mid-conversation and want a graceful, polite way to buy time without seeming rude. Which chunk fits best?",
+      "options": {
+        "A": "这个嘛…… (Zhège ma...)",
+        "B": "就是说……那个…… (Jiùshì shuō... nàge...)",
+        "C": "你是说……？ (Nǐ shì shuō...?)",
+        "D": "一下子还真不知道怎么说。 (Yíxiàzi hái zhēn bù zhīdào zěnme shuō.)"
+      },
+      "correct": "D",
+      "explanation": "✗ 这个嘛…… (Zhège ma...) — \"Well, this one\". This belongs to Filling the Silence — used as verbal filler to cover a pause mid-sentence without going completely silent, not this context.\nSimilar chunks:\n- 呃，我想想怎么表达。 (È, wǒ xiǎngxiǎng zěnme biǎodá.)\n- 那个……怎么说呢。 (Nàge... zěnme shuō ne.)\n- 就是说……那个…… (Jiùshì shuō... nàge...)\n\n✗ 就是说……那个…… (Jiùshì shuō... nàge...) — \"I mean... that thing\". This belongs to Filling the Silence — used as verbal filler to cover a pause mid-sentence without going completely silent, not this context.\nSimilar chunks:\n- 这个嘛…… (Zhège ma...)\n- 那个……怎么说呢。 (Nàge... zěnme shuō ne.)\n- 呃，我想想怎么表达。 (È, wǒ xiǎngxiǎng zěnme biǎodá.)\n\n✗ 你是说……？ (Nǐ shì shuō...?) — \"You mean...?\". This belongs to Echoing the Question Back — used to stall by reflecting the question back at the asker instead of answering right away, not this context.\nSimilar chunks:\n- 你问的是哪方面？ (Nǐ wèn de shì nǎ fāngmiàn?)\n- 你的意思是……对吗？ (Nǐ de yìsi shì... duì ma?)\n- 你能再说一下你的问题吗？ (Nǐ néng zài shuō yíxià nǐ de wèntí ma?)\n\n✓ Correct — 一下子还真不知道怎么说。 (Yíxiàzi hái zhēn bù zhīdào zěnme shuō.) — \"I honestly don't know what to say off the top of my head\". This is a chunk for Politely Deflecting a Surprise Question: used to politely acknowledge being caught off guard while stalling for time.\nSimilar chunks:\n- 这个问题问得好，让我想想怎么回答。 (Zhège wèntí wèn de hǎo, ràng wǒ xiǎngxiǎng zěnme huídá.)\n- 你先说别的，这个我再想想。 (Nǐ xiān shuō biéde, zhège wǒ zài xiǎngxiǎng.)"
+    },
+    {
+      "id": 13,
+      "ka": "improvising",
+      "kaName": "Improvising When Stuck",
+      "question": "You realize you're not prepared enough to answer a particular question right now and want permission to set it aside and come back to it. Which chunk fits best?",
+      "options": {
+        "A": "让我想想。 (Ràng wǒ xiǎngxiǎng.)",
+        "B": "这个我还没想清楚，能不能先跳过？ (Zhège wǒ hái méi xiǎng qīngchu, néng bu néng xiān tiàoguò?)",
+        "C": "这个问题有点复杂，我需要想一下。 (Zhège wèntí yǒudiǎn fùzá, wǒ xūyào xiǎng yíxià.)",
+        "D": "我先记下来，想清楚了再跟你说。 (Wǒ xiān jìxiàlái, xiǎng qīngchu le zài gēn nǐ shuō.)"
+      },
+      "correct": "B",
+      "explanation": "✗ 让我想想。 (Ràng wǒ xiǎngxiǎng.) — \"Let me think\". This belongs to Quick Instinctive Stalling — used for a brief, reflexive pause to buy a second or two before responding, not this context.\nSimilar chunks:\n- 让我想想看。 (Ràng wǒ xiǎngxiǎng kàn.)\n- 我想一下。 (Wǒ xiǎng yíxià.)\n- 等一下，我想想。 (Děng yíxià, wǒ xiǎngxiǎng.)\n\n✓ Correct — 这个我还没想清楚，能不能先跳过？ (Zhège wǒ hái méi xiǎng qīngchu, néng bu néng xiān tiàoguò?) — \"I haven't fully worked this out yet — can we skip it for now?\". This is a chunk for Requesting to Skip and Return Later: used to ask permission to skip a question you're unprepared for and revisit it later.\nSimilar chunks:\n- 我脑子里有点乱，给我几秒钟整理一下思路。 (Wǒ nǎozi lǐ yǒudiǎn luàn, gěi wǒ jǐ miǎozhōng zhěnglǐ yíxià sīlù.)\n- 这个话题我不太熟，让我先查一下资料。 (Zhège huàtí wǒ bú tài shú, ràng wǒ xiān chá yíxià zīliào.)\n\n✗ 这个问题有点复杂，我需要想一下。 (Zhège wèntí yǒudiǎn fùzá, wǒ xūyào xiǎng yíxià.) — \"This question is a bit complicated, I need a moment to think it over\". This belongs to Requesting More Time — used to explicitly request additional time to think through a more complex question, not this context.\nSimilar chunks:\n- 这个我得好好想想再说。 (Zhège wǒ děi hǎohǎo xiǎngxiǎng zài shuō.)\n- 能不能给我一点时间想一想？ (Néng bu néng gěi wǒ yìdiǎn shíjiān xiǎng yi xiǎng?)\n- 我需要再考虑一下，晚点回复你。 (Wǒ xūyào zài kǎolǜ yíxià, wǎndiǎn huífù nǐ.)\n\n✗ 我先记下来，想清楚了再跟你说。 (Wǒ xiān jìxiàlái, xiǎng qīngchu le zài gēn nǐ shuō.) — \"Let me jot this down for now, and I'll fill you in once I've worked it out\". This belongs to Promising to Follow Up Later — used to openly admit uncertainty and commit to answering at a later, specified time, not this context.\nSimilar chunks:\n- 这个我现在不太确定，容我想想再答复你。 (Zhège wǒ xiànzài bú tài quèdìng, róng wǒ xiǎngxiǎng zài dáfù nǐ.)\n- 这个问题我回去想想，明天答复你。 (Zhège wèntí wǒ huíqù xiǎngxiǎng, míngtiān dáfù nǐ.)"
+    },
+    {
+      "id": 14,
+      "ka": "improvising",
+      "kaName": "Improvising When Stuck",
+      "question": "You realize you're not prepared enough to answer a particular question right now and want permission to set it aside and come back to it. Which chunk fits best?",
+      "options": {
+        "A": "你问的是哪方面？ (Nǐ wèn de shì nǎ fāngmiàn?)",
+        "B": "这个问题我回去想想，明天答复你。 (Zhège wèntí wǒ huíqù xiǎngxiǎng, míngtiān dáfù nǐ.)",
+        "C": "这个话题我不太熟，让我先查一下资料。 (Zhège huàtí wǒ bú tài shú, ràng wǒ xiān chá yíxià zīliào.)",
+        "D": "你是说……？ (Nǐ shì shuō...?)"
+      },
+      "correct": "C",
+      "explanation": "✗ 你问的是哪方面？ (Nǐ wèn de shì nǎ fāngmiàn?) — \"Which aspect are you asking about?\". This belongs to Echoing the Question Back — used to stall by reflecting the question back at the asker instead of answering right away, not this context.\nSimilar chunks:\n- 你的意思是……对吗？ (Nǐ de yìsi shì... duì ma?)\n- 你能再说一下你的问题吗？ (Nǐ néng zài shuō yíxià nǐ de wèntí ma?)\n- 你是说……？ (Nǐ shì shuō...?)\n\n✗ 这个问题我回去想想，明天答复你。 (Zhège wèntí wǒ huíqù xiǎngxiǎng, míngtiān dáfù nǐ.) — \"I'll think this over and give you an answer tomorrow\". This belongs to Promising to Follow Up Later — used to openly admit uncertainty and commit to answering at a later, specified time, not this context.\nSimilar chunks:\n- 这个我现在不太确定，容我想想再答复你。 (Zhège wǒ xiànzài bú tài quèdìng, róng wǒ xiǎngxiǎng zài dáfù nǐ.)\n- 我先记下来，想清楚了再跟你说。 (Wǒ xiān jìxiàlái, xiǎng qīngchu le zài gēn nǐ shuō.)\n\n✓ Correct — 这个话题我不太熟，让我先查一下资料。 (Zhège huàtí wǒ bú tài shú, ràng wǒ xiān chá yíxià zīliào.) — \"I'm not too familiar with this topic — let me look into it first\". This is a chunk for Requesting to Skip and Return Later: used to ask permission to skip a question you're unprepared for and revisit it later.\nSimilar chunks:\n- 这个我还没想清楚，能不能先跳过？ (Zhège wǒ hái méi xiǎng qīngchu, néng bu néng xiān tiàoguò?)\n- 我脑子里有点乱，给我几秒钟整理一下思路。 (Wǒ nǎozi lǐ yǒudiǎn luàn, gěi wǒ jǐ miǎozhōng zhěnglǐ yíxià sīlù.)\n\n✗ 你是说……？ (Nǐ shì shuō...?) — \"You mean...?\". This belongs to Echoing the Question Back — used to stall by reflecting the question back at the asker instead of answering right away, not this context.\nSimilar chunks:\n- 你的意思是……对吗？ (Nǐ de yìsi shì... duì ma?)\n- 你能再说一下你的问题吗？ (Nǐ néng zài shuō yíxià nǐ de wèntí ma?)\n- 你问的是哪方面？ (Nǐ wèn de shì nǎ fāngmiàn?)"
+    }
+  ]
+}

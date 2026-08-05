@@ -1,0 +1,174 @@
+{
+  "examId": "mua-sam-tra-gia",
+  "title": "Shopping & Bargaining",
+  "questions": [
+    {
+      "id": 1,
+      "ka": "everyday-practical",
+      "kaName": "Everyday Practical",
+      "question": "You've picked up an item in a shop and want to find out how much it costs. Which chunk fits best?",
+      "options": {
+        "A": "就这个吧，我要了。 (Jiù zhège ba, wǒ yào le.)",
+        "B": "别的地方卖得更便宜。 (Bié de dìfang mài de gèng piányi.)",
+        "C": "这个多少钱？ (Zhège duōshao qián?)",
+        "D": "能不能给我抹个零头？ (Néng bu néng gěi wǒ mǒ ge língtóu?)"
+      },
+      "correct": "C",
+      "explanation": "✗ 就这个吧，我要了。 (Jiù zhège ba, wǒ yào le.) — \"This one then, I'll take it\". This belongs to Deciding to Buy or Not — used to signal a purchase decision — buying it, holding off, or walking away, not this context.\nSimilar chunks:\n- 我再考虑一下。 (Wǒ zài kǎolǜ yíxià.)\n- 我先看看别的。 (Wǒ xiān kànkan biéde.)\n- 那我不要了，谢谢。 (Nà wǒ bú yào le, xièxie.)\n\n✗ 别的地方卖得更便宜。 (Bié de dìfang mài de gèng piányi.) — \"It's cheaper somewhere else\". This belongs to Bargaining — used to push back on a price and negotiate it down, typically at a market or small shop, not this context.\nSimilar chunks:\n- 能不能再便宜一点？ (Néng bu néng zài piányi yìdiǎn?)\n- 能便宜点吗？ (Néng piányi diǎn ma?)\n- 太贵了，便宜点吧。 (Tài guì le, piányi diǎn ba.)\n\n✓ Correct — 这个多少钱？ (Zhège duōshao qián?) — \"How much is this?\". This is a chunk for Asking the Price: used to ask how much something costs or to check the total before paying.\nSimilar chunks:\n- 这个是原价还是打折价？ (Zhège shì yuánjià háishi dǎzhé jià?)\n- 一共多少钱？ (Yígòng duōshao qián?)\n- 这件衣服怎么卖？ (Zhè jiàn yīfu zěnme mài?)\n\n✗ 能不能给我抹个零头？ (Néng bu néng gěi wǒ mǒ ge língtóu?) — \"Could you just round it down for me?\". This belongs to Asking for a Discount — used to ask about promotions, bulk discounts, or rounding a price down, rather than haggling item by item, not this context.\nSimilar chunks:\n- 买两件有没有优惠？ (Mǎi liǎng jiàn yǒu méiyǒu yōuhuì?)\n- 老顾客有没有折扣？ (Lǎo gùkè yǒu méiyǒu zhékòu?)\n- 可以打折吗？ (Kěyǐ dǎzhé ma?)"
+    },
+    {
+      "id": 2,
+      "ka": "everyday-practical",
+      "kaName": "Everyday Practical",
+      "question": "You've picked up an item in a shop and want to find out how much it costs. Which chunk fits best?",
+      "options": {
+        "A": "可以打折吗？ (Kěyǐ dǎzhé ma?)",
+        "B": "这个价格我接受不了。 (Zhège jiàgé wǒ jiēshòu bùliǎo.)",
+        "C": "一共多少钱？ (Yígòng duōshao qián?)",
+        "D": "有没有大一点的号？ (Yǒu méiyǒu dà yìdiǎn de hào?)"
+      },
+      "correct": "C",
+      "explanation": "✗ 可以打折吗？ (Kěyǐ dǎzhé ma?) — \"Is there a discount available?\". This belongs to Asking for a Discount — used to ask about promotions, bulk discounts, or rounding a price down, rather than haggling item by item, not this context.\nSimilar chunks:\n- 买两件有没有优惠？ (Mǎi liǎng jiàn yǒu méiyǒu yōuhuì?)\n- 老顾客有没有折扣？ (Lǎo gùkè yǒu méiyǒu zhékòu?)\n- 能不能给我抹个零头？ (Néng bu néng gěi wǒ mǒ ge língtóu?)\n\n✗ 这个价格我接受不了。 (Zhège jiàgé wǒ jiēshòu bùliǎo.) — \"I can't accept that price\". This belongs to Bargaining — used to push back on a price and negotiate it down, typically at a market or small shop, not this context.\nSimilar chunks:\n- 别的地方卖得更便宜。 (Bié de dìfang mài de gèng piányi.)\n- 太贵了，便宜点吧。 (Tài guì le, piányi diǎn ba.)\n- 能便宜点吗？ (Néng piányi diǎn ma?)\n\n✓ Correct — 一共多少钱？ (Yígòng duōshao qián?) — \"How much does it come to altogether?\". This is a chunk for Asking the Price: used to ask how much something costs or to check the total before paying.\nSimilar chunks:\n- 这个是原价还是打折价？ (Zhège shì yuánjià háishi dǎzhé jià?)\n- 这个多少钱？ (Zhège duōshao qián?)\n- 这件衣服怎么卖？ (Zhè jiàn yīfu zěnme mài?)\n\n✗ 有没有大一点的号？ (Yǒu méiyǒu dà yìdiǎn de hào?) — \"Do you have a bigger size?\". This belongs to Trying On or Looking at Items — used to ask permission to try something on, examine it more closely, or request a different size or color, not this context.\nSimilar chunks:\n- 我可以看一下这个吗？ (Wǒ kěyǐ kàn yíxià zhège ma?)\n- 可以试穿一下吗？ (Kěyǐ shìchuān yíxià ma?)\n- 有别的颜色吗？ (Yǒu bié de yánsè ma?)"
+    },
+    {
+      "id": 3,
+      "ka": "everyday-practical",
+      "kaName": "Everyday Practical",
+      "question": "You want to look more closely at an item or try it on before deciding whether to buy it. Which chunk fits best?",
+      "options": {
+        "A": "有别的颜色吗？ (Yǒu bié de yánsè ma?)",
+        "B": "这件衣服怎么卖？ (Zhè jiàn yīfu zěnme mài?)",
+        "C": "可以打折吗？ (Kěyǐ dǎzhé ma?)",
+        "D": "那我不要了，谢谢。 (Nà wǒ bú yào le, xièxie.)"
+      },
+      "correct": "A",
+      "explanation": "✓ Correct — 有别的颜色吗？ (Yǒu bié de yánsè ma?) — \"Do you have this in other colors?\". This is a chunk for Trying On or Looking at Items: used to ask permission to try something on, examine it more closely, or request a different size or color.\nSimilar chunks:\n- 可以试穿一下吗？ (Kěyǐ shìchuān yíxià ma?)\n- 试衣间在哪儿？ (Shìyījiān zài nǎr?)\n- 有没有大一点的号？ (Yǒu méiyǒu dà yìdiǎn de hào?)\n\n✗ 这件衣服怎么卖？ (Zhè jiàn yīfu zěnme mài?) — \"What's the price on this shirt?\". This belongs to Asking the Price — used to ask how much something costs or to check the total before paying, not this context.\nSimilar chunks:\n- 这个多少钱？ (Zhège duōshao qián?)\n- 这个是原价还是打折价？ (Zhège shì yuánjià háishi dǎzhé jià?)\n- 一共多少钱？ (Yígòng duōshao qián?)\n\n✗ 可以打折吗？ (Kěyǐ dǎzhé ma?) — \"Is there a discount available?\". This belongs to Asking for a Discount — used to ask about promotions, bulk discounts, or rounding a price down, rather than haggling item by item, not this context.\nSimilar chunks:\n- 老顾客有没有折扣？ (Lǎo gùkè yǒu méiyǒu zhékòu?)\n- 能不能给我抹个零头？ (Néng bu néng gěi wǒ mǒ ge língtóu?)\n- 买两件有没有优惠？ (Mǎi liǎng jiàn yǒu méiyǒu yōuhuì?)\n\n✗ 那我不要了，谢谢。 (Nà wǒ bú yào le, xièxie.) — \"I won't take it then, thanks anyway\". This belongs to Deciding to Buy or Not — used to signal a purchase decision — buying it, holding off, or walking away, not this context.\nSimilar chunks:\n- 我先看看别的。 (Wǒ xiān kànkan biéde.)\n- 就这个吧，我要了。 (Jiù zhège ba, wǒ yào le.)\n- 我再考虑一下。 (Wǒ zài kǎolǜ yíxià.)"
+    },
+    {
+      "id": 4,
+      "ka": "everyday-practical",
+      "kaName": "Everyday Practical",
+      "question": "You want to look more closely at an item or try it on before deciding whether to buy it. Which chunk fits best?",
+      "options": {
+        "A": "太贵了，便宜点吧。 (Tài guì le, piányi diǎn ba.)",
+        "B": "有没有大一点的号？ (Yǒu méiyǒu dà yìdiǎn de hào?)",
+        "C": "我先看看别的。 (Wǒ xiān kànkan biéde.)",
+        "D": "买两件有没有优惠？ (Mǎi liǎng jiàn yǒu méiyǒu yōuhuì?)"
+      },
+      "correct": "B",
+      "explanation": "✗ 太贵了，便宜点吧。 (Tài guì le, piányi diǎn ba.) — \"That's too expensive, come down a bit\". This belongs to Bargaining — used to push back on a price and negotiate it down, typically at a market or small shop, not this context.\nSimilar chunks:\n- 别的地方卖得更便宜。 (Bié de dìfang mài de gèng piányi.)\n- 这个价格我接受不了。 (Zhège jiàgé wǒ jiēshòu bùliǎo.)\n- 能不能再便宜一点？ (Néng bu néng zài piányi yìdiǎn?)\n\n✓ Correct — 有没有大一点的号？ (Yǒu méiyǒu dà yìdiǎn de hào?) — \"Do you have a bigger size?\". This is a chunk for Trying On or Looking at Items: used to ask permission to try something on, examine it more closely, or request a different size or color.\nSimilar chunks:\n- 有别的颜色吗？ (Yǒu bié de yánsè ma?)\n- 我可以看一下这个吗？ (Wǒ kěyǐ kàn yíxià zhège ma?)\n- 可以试穿一下吗？ (Kěyǐ shìchuān yíxià ma?)\n\n✗ 我先看看别的。 (Wǒ xiān kànkan biéde.) — \"I'll check out other things first\". This belongs to Deciding to Buy or Not — used to signal a purchase decision — buying it, holding off, or walking away, not this context.\nSimilar chunks:\n- 那我不要了，谢谢。 (Nà wǒ bú yào le, xièxie.)\n- 我再考虑一下。 (Wǒ zài kǎolǜ yíxià.)\n- 就这个吧，我要了。 (Jiù zhège ba, wǒ yào le.)\n\n✗ 买两件有没有优惠？ (Mǎi liǎng jiàn yǒu méiyǒu yōuhuì?) — \"Is there a deal if I buy two?\". This belongs to Asking for a Discount — used to ask about promotions, bulk discounts, or rounding a price down, rather than haggling item by item, not this context.\nSimilar chunks:\n- 老顾客有没有折扣？ (Lǎo gùkè yǒu méiyǒu zhékòu?)\n- 可以打折吗？ (Kěyǐ dǎzhé ma?)\n- 能不能给我抹个零头？ (Néng bu néng gěi wǒ mǒ ge língtóu?)"
+    },
+    {
+      "id": 5,
+      "ka": "everyday-practical",
+      "kaName": "Everyday Practical",
+      "question": "You think the price is too high and want to talk the seller down. Which chunk fits best?",
+      "options": {
+        "A": "就这个吧，我要了。 (Jiù zhège ba, wǒ yào le.)",
+        "B": "可以试穿一下吗？ (Kěyǐ shìchuān yíxià ma?)",
+        "C": "这件衣服怎么卖？ (Zhè jiàn yīfu zěnme mài?)",
+        "D": "这个价格我接受不了。 (Zhège jiàgé wǒ jiēshòu bùliǎo.)"
+      },
+      "correct": "D",
+      "explanation": "✗ 就这个吧，我要了。 (Jiù zhège ba, wǒ yào le.) — \"This one then, I'll take it\". This belongs to Deciding to Buy or Not — used to signal a purchase decision — buying it, holding off, or walking away, not this context.\nSimilar chunks:\n- 那我不要了，谢谢。 (Nà wǒ bú yào le, xièxie.)\n- 我先看看别的。 (Wǒ xiān kànkan biéde.)\n- 我再考虑一下。 (Wǒ zài kǎolǜ yíxià.)\n\n✗ 可以试穿一下吗？ (Kěyǐ shìchuān yíxià ma?) — \"Can I try this on?\". This belongs to Trying On or Looking at Items — used to ask permission to try something on, examine it more closely, or request a different size or color, not this context.\nSimilar chunks:\n- 有没有大一点的号？ (Yǒu méiyǒu dà yìdiǎn de hào?)\n- 有别的颜色吗？ (Yǒu bié de yánsè ma?)\n- 试衣间在哪儿？ (Shìyījiān zài nǎr?)\n\n✗ 这件衣服怎么卖？ (Zhè jiàn yīfu zěnme mài?) — \"What's the price on this shirt?\". This belongs to Asking the Price — used to ask how much something costs or to check the total before paying, not this context.\nSimilar chunks:\n- 这个是原价还是打折价？ (Zhège shì yuánjià háishi dǎzhé jià?)\n- 一共多少钱？ (Yígòng duōshao qián?)\n- 这个多少钱？ (Zhège duōshao qián?)\n\n✓ Correct — 这个价格我接受不了。 (Zhège jiàgé wǒ jiēshòu bùliǎo.) — \"I can't accept that price\". This is a chunk for Bargaining: used to push back on a price and negotiate it down, typically at a market or small shop.\nSimilar chunks:\n- 能便宜点吗？ (Néng piányi diǎn ma?)\n- 能不能再便宜一点？ (Néng bu néng zài piányi yìdiǎn?)\n- 别的地方卖得更便宜。 (Bié de dìfang mài de gèng piányi.)"
+    },
+    {
+      "id": 6,
+      "ka": "everyday-practical",
+      "kaName": "Everyday Practical",
+      "question": "You think the price is too high and want to talk the seller down. Which chunk fits best?",
+      "options": {
+        "A": "一共多少钱？ (Yígòng duōshao qián?)",
+        "B": "试衣间在哪儿？ (Shìyījiān zài nǎr?)",
+        "C": "太贵了，便宜点吧。 (Tài guì le, piányi diǎn ba.)",
+        "D": "买两件有没有优惠？ (Mǎi liǎng jiàn yǒu méiyǒu yōuhuì?)"
+      },
+      "correct": "C",
+      "explanation": "✗ 一共多少钱？ (Yígòng duōshao qián?) — \"How much does it come to altogether?\". This belongs to Asking the Price — used to ask how much something costs or to check the total before paying, not this context.\nSimilar chunks:\n- 这个是原价还是打折价？ (Zhège shì yuánjià háishi dǎzhé jià?)\n- 这个多少钱？ (Zhège duōshao qián?)\n- 这件衣服怎么卖？ (Zhè jiàn yīfu zěnme mài?)\n\n✗ 试衣间在哪儿？ (Shìyījiān zài nǎr?) — \"Where's the fitting room?\". This belongs to Trying On or Looking at Items — used to ask permission to try something on, examine it more closely, or request a different size or color, not this context.\nSimilar chunks:\n- 可以试穿一下吗？ (Kěyǐ shìchuān yíxià ma?)\n- 有没有大一点的号？ (Yǒu méiyǒu dà yìdiǎn de hào?)\n- 有别的颜色吗？ (Yǒu bié de yánsè ma?)\n\n✓ Correct — 太贵了，便宜点吧。 (Tài guì le, piányi diǎn ba.) — \"That's too expensive, come down a bit\". This is a chunk for Bargaining: used to push back on a price and negotiate it down, typically at a market or small shop.\nSimilar chunks:\n- 别的地方卖得更便宜。 (Bié de dìfang mài de gèng piányi.)\n- 能便宜点吗？ (Néng piányi diǎn ma?)\n- 能不能再便宜一点？ (Néng bu néng zài piányi yìdiǎn?)\n\n✗ 买两件有没有优惠？ (Mǎi liǎng jiàn yǒu méiyǒu yōuhuì?) — \"Is there a deal if I buy two?\". This belongs to Asking for a Discount — used to ask about promotions, bulk discounts, or rounding a price down, rather than haggling item by item, not this context.\nSimilar chunks:\n- 可以打折吗？ (Kěyǐ dǎzhé ma?)\n- 能不能给我抹个零头？ (Néng bu néng gěi wǒ mǒ ge língtóu?)\n- 老顾客有没有折扣？ (Lǎo gùkè yǒu méiyǒu zhékòu?)"
+    },
+    {
+      "id": 7,
+      "ka": "everyday-practical",
+      "kaName": "Everyday Practical",
+      "question": "You're about to pay and want to check whether any kind of deal or discount applies. Which chunk fits best?",
+      "options": {
+        "A": "找您钱。 (Zhǎo nín qián.)",
+        "B": "可以刷卡吗？ (Kěyǐ shuākǎ ma?)",
+        "C": "买两件有没有优惠？ (Mǎi liǎng jiàn yǒu méiyǒu yōuhuì?)",
+        "D": "可以试穿一下吗？ (Kěyǐ shìchuān yíxià ma?)"
+      },
+      "correct": "C",
+      "explanation": "✗ 找您钱。 (Zhǎo nín qián.) — \"Here's your change\". This belongs to Paying — used at checkout to specify a payment method or request a receipt, not this context.\nSimilar chunks:\n- 可以刷卡吗？ (Kěyǐ shuākǎ ma?)\n- 我要现金付。 (Wǒ yào xiànjīn fù.)\n- 可以开发票吗？ (Kěyǐ kāi fāpiào ma?)\n\n✗ 可以刷卡吗？ (Kěyǐ shuākǎ ma?) — \"Can I pay by card?\". This belongs to Paying — used at checkout to specify a payment method or request a receipt, not this context.\nSimilar chunks:\n- 可以开发票吗？ (Kěyǐ kāi fāpiào ma?)\n- 找您钱。 (Zhǎo nín qián.)\n- 可以用微信支付吗？ (Kěyǐ yòng Wēixìn zhīfù ma?)\n\n✓ Correct — 买两件有没有优惠？ (Mǎi liǎng jiàn yǒu méiyǒu yōuhuì?) — \"Is there a deal if I buy two?\". This is a chunk for Asking for a Discount: used to ask about promotions, bulk discounts, or rounding a price down, rather than haggling item by item.\nSimilar chunks:\n- 能不能给我抹个零头？ (Néng bu néng gěi wǒ mǒ ge língtóu?)\n- 可以打折吗？ (Kěyǐ dǎzhé ma?)\n- 老顾客有没有折扣？ (Lǎo gùkè yǒu méiyǒu zhékòu?)\n\n✗ 可以试穿一下吗？ (Kěyǐ shìchuān yíxià ma?) — \"Can I try this on?\". This belongs to Trying On or Looking at Items — used to ask permission to try something on, examine it more closely, or request a different size or color, not this context.\nSimilar chunks:\n- 有没有大一点的号？ (Yǒu méiyǒu dà yìdiǎn de hào?)\n- 有别的颜色吗？ (Yǒu bié de yánsè ma?)\n- 试衣间在哪儿？ (Shìyījiān zài nǎr?)"
+    },
+    {
+      "id": 8,
+      "ka": "everyday-practical",
+      "kaName": "Everyday Practical",
+      "question": "You're about to pay and want to check whether any kind of deal or discount applies. Which chunk fits best?",
+      "options": {
+        "A": "可以刷卡吗？ (Kěyǐ shuākǎ ma?)",
+        "B": "就这个吧，我要了。 (Jiù zhège ba, wǒ yào le.)",
+        "C": "可以打折吗？ (Kěyǐ dǎzhé ma?)",
+        "D": "我再考虑一下。 (Wǒ zài kǎolǜ yíxià.)"
+      },
+      "correct": "C",
+      "explanation": "✗ 可以刷卡吗？ (Kěyǐ shuākǎ ma?) — \"Can I pay by card?\". This belongs to Paying — used at checkout to specify a payment method or request a receipt, not this context.\nSimilar chunks:\n- 找您钱。 (Zhǎo nín qián.)\n- 我要现金付。 (Wǒ yào xiànjīn fù.)\n- 可以开发票吗？ (Kěyǐ kāi fāpiào ma?)\n\n✗ 就这个吧，我要了。 (Jiù zhège ba, wǒ yào le.) — \"This one then, I'll take it\". This belongs to Deciding to Buy or Not — used to signal a purchase decision — buying it, holding off, or walking away, not this context.\nSimilar chunks:\n- 我先看看别的。 (Wǒ xiān kànkan biéde.)\n- 那我不要了，谢谢。 (Nà wǒ bú yào le, xièxie.)\n- 我再考虑一下。 (Wǒ zài kǎolǜ yíxià.)\n\n✓ Correct — 可以打折吗？ (Kěyǐ dǎzhé ma?) — \"Is there a discount available?\". This is a chunk for Asking for a Discount: used to ask about promotions, bulk discounts, or rounding a price down, rather than haggling item by item.\nSimilar chunks:\n- 买两件有没有优惠？ (Mǎi liǎng jiàn yǒu méiyǒu yōuhuì?)\n- 能不能给我抹个零头？ (Néng bu néng gěi wǒ mǒ ge língtóu?)\n- 老顾客有没有折扣？ (Lǎo gùkè yǒu méiyǒu zhékòu?)\n\n✗ 我再考虑一下。 (Wǒ zài kǎolǜ yíxià.) — \"Let me think about it a bit more\". This belongs to Deciding to Buy or Not — used to signal a purchase decision — buying it, holding off, or walking away, not this context.\nSimilar chunks:\n- 就这个吧，我要了。 (Jiù zhège ba, wǒ yào le.)\n- 我先看看别的。 (Wǒ xiān kànkan biéde.)\n- 那我不要了，谢谢。 (Nà wǒ bú yào le, xièxie.)"
+    },
+    {
+      "id": 9,
+      "ka": "everyday-practical",
+      "kaName": "Everyday Practical",
+      "question": "You've weighed the item and the price, and now need to tell the seller whether you'll take it. Which chunk fits best?",
+      "options": {
+        "A": "有别的颜色吗？ (Yǒu bié de yánsè ma?)",
+        "B": "找您钱。 (Zhǎo nín qián.)",
+        "C": "我再考虑一下。 (Wǒ zài kǎolǜ yíxià.)",
+        "D": "太贵了，便宜点吧。 (Tài guì le, piányi diǎn ba.)"
+      },
+      "correct": "C",
+      "explanation": "✗ 有别的颜色吗？ (Yǒu bié de yánsè ma?) — \"Do you have this in other colors?\". This belongs to Trying On or Looking at Items — used to ask permission to try something on, examine it more closely, or request a different size or color, not this context.\nSimilar chunks:\n- 有没有大一点的号？ (Yǒu méiyǒu dà yìdiǎn de hào?)\n- 我可以看一下这个吗？ (Wǒ kěyǐ kàn yíxià zhège ma?)\n- 可以试穿一下吗？ (Kěyǐ shìchuān yíxià ma?)\n\n✗ 找您钱。 (Zhǎo nín qián.) — \"Here's your change\". This belongs to Paying — used at checkout to specify a payment method or request a receipt, not this context.\nSimilar chunks:\n- 我要现金付。 (Wǒ yào xiànjīn fù.)\n- 可以刷卡吗？ (Kěyǐ shuākǎ ma?)\n- 可以用微信支付吗？ (Kěyǐ yòng Wēixìn zhīfù ma?)\n\n✓ Correct — 我再考虑一下。 (Wǒ zài kǎolǜ yíxià.) — \"Let me think about it a bit more\". This is a chunk for Deciding to Buy or Not: used to signal a purchase decision — buying it, holding off, or walking away.\nSimilar chunks:\n- 那我不要了，谢谢。 (Nà wǒ bú yào le, xièxie.)\n- 就这个吧，我要了。 (Jiù zhège ba, wǒ yào le.)\n- 我先看看别的。 (Wǒ xiān kànkan biéde.)\n\n✗ 太贵了，便宜点吧。 (Tài guì le, piányi diǎn ba.) — \"That's too expensive, come down a bit\". This belongs to Bargaining — used to push back on a price and negotiate it down, typically at a market or small shop, not this context.\nSimilar chunks:\n- 这个价格我接受不了。 (Zhège jiàgé wǒ jiēshòu bùliǎo.)\n- 能不能再便宜一点？ (Néng bu néng zài piányi yìdiǎn?)\n- 别的地方卖得更便宜。 (Bié de dìfang mài de gèng piányi.)"
+    },
+    {
+      "id": 10,
+      "ka": "everyday-practical",
+      "kaName": "Everyday Practical",
+      "question": "You've weighed the item and the price, and now need to tell the seller whether you'll take it. Which chunk fits best?",
+      "options": {
+        "A": "有没有大一点的号？ (Yǒu méiyǒu dà yìdiǎn de hào?)",
+        "B": "这件衣服怎么卖？ (Zhè jiàn yīfu zěnme mài?)",
+        "C": "这个是原价还是打折价？ (Zhège shì yuánjià háishi dǎzhé jià?)",
+        "D": "那我不要了，谢谢。 (Nà wǒ bú yào le, xièxie.)"
+      },
+      "correct": "D",
+      "explanation": "✗ 有没有大一点的号？ (Yǒu méiyǒu dà yìdiǎn de hào?) — \"Do you have a bigger size?\". This belongs to Trying On or Looking at Items — used to ask permission to try something on, examine it more closely, or request a different size or color, not this context.\nSimilar chunks:\n- 有别的颜色吗？ (Yǒu bié de yánsè ma?)\n- 可以试穿一下吗？ (Kěyǐ shìchuān yíxià ma?)\n- 我可以看一下这个吗？ (Wǒ kěyǐ kàn yíxià zhège ma?)\n\n✗ 这件衣服怎么卖？ (Zhè jiàn yīfu zěnme mài?) — \"What's the price on this shirt?\". This belongs to Asking the Price — used to ask how much something costs or to check the total before paying, not this context.\nSimilar chunks:\n- 这个多少钱？ (Zhège duōshao qián?)\n- 一共多少钱？ (Yígòng duōshao qián?)\n- 这个是原价还是打折价？ (Zhège shì yuánjià háishi dǎzhé jià?)\n\n✗ 这个是原价还是打折价？ (Zhège shì yuánjià háishi dǎzhé jià?) — \"Is this the original price or a discounted one?\". This belongs to Asking the Price — used to ask how much something costs or to check the total before paying, not this context.\nSimilar chunks:\n- 一共多少钱？ (Yígòng duōshao qián?)\n- 这件衣服怎么卖？ (Zhè jiàn yīfu zěnme mài?)\n- 这个多少钱？ (Zhège duōshao qián?)\n\n✓ Correct — 那我不要了，谢谢。 (Nà wǒ bú yào le, xièxie.) — \"I won't take it then, thanks anyway\". This is a chunk for Deciding to Buy or Not: used to signal a purchase decision — buying it, holding off, or walking away.\nSimilar chunks:\n- 我再考虑一下。 (Wǒ zài kǎolǜ yíxià.)\n- 我先看看别的。 (Wǒ xiān kànkan biéde.)\n- 就这个吧，我要了。 (Jiù zhège ba, wǒ yào le.)"
+    },
+    {
+      "id": 11,
+      "ka": "everyday-practical",
+      "kaName": "Everyday Practical",
+      "question": "You've decided to buy the item and now need to settle up at the register. Which chunk fits best?",
+      "options": {
+        "A": "这个是原价还是打折价？ (Zhège shì yuánjià háishi dǎzhé jià?)",
+        "B": "可以打折吗？ (Kěyǐ dǎzhé ma?)",
+        "C": "老顾客有没有折扣？ (Lǎo gùkè yǒu méiyǒu zhékòu?)",
+        "D": "我要现金付。 (Wǒ yào xiànjīn fù.)"
+      },
+      "correct": "D",
+      "explanation": "✗ 这个是原价还是打折价？ (Zhège shì yuánjià háishi dǎzhé jià?) — \"Is this the original price or a discounted one?\". This belongs to Asking the Price — used to ask how much something costs or to check the total before paying, not this context.\nSimilar chunks:\n- 一共多少钱？ (Yígòng duōshao qián?)\n- 这个多少钱？ (Zhège duōshao qián?)\n- 这件衣服怎么卖？ (Zhè jiàn yīfu zěnme mài?)\n\n✗ 可以打折吗？ (Kěyǐ dǎzhé ma?) — \"Is there a discount available?\". This belongs to Asking for a Discount — used to ask about promotions, bulk discounts, or rounding a price down, rather than haggling item by item, not this context.\nSimilar chunks:\n- 老顾客有没有折扣？ (Lǎo gùkè yǒu méiyǒu zhékòu?)\n- 能不能给我抹个零头？ (Néng bu néng gěi wǒ mǒ ge língtóu?)\n- 买两件有没有优惠？ (Mǎi liǎng jiàn yǒu méiyǒu yōuhuì?)\n\n✗ 老顾客有没有折扣？ (Lǎo gùkè yǒu méiyǒu zhékòu?) — \"Is there a discount for regular customers?\". This belongs to Asking for a Discount — used to ask about promotions, bulk discounts, or rounding a price down, rather than haggling item by item, not this context.\nSimilar chunks:\n- 能不能给我抹个零头？ (Néng bu néng gěi wǒ mǒ ge língtóu?)\n- 可以打折吗？ (Kěyǐ dǎzhé ma?)\n- 买两件有没有优惠？ (Mǎi liǎng jiàn yǒu méiyǒu yōuhuì?)\n\n✓ Correct — 我要现金付。 (Wǒ yào xiànjīn fù.) — \"I'll pay in cash\". This is a chunk for Paying: used at checkout to specify a payment method or request a receipt.\nSimilar chunks:\n- 可以用微信支付吗？ (Kěyǐ yòng Wēixìn zhīfù ma?)\n- 找您钱。 (Zhǎo nín qián.)\n- 可以刷卡吗？ (Kěyǐ shuākǎ ma?)"
+    },
+    {
+      "id": 12,
+      "ka": "everyday-practical",
+      "kaName": "Everyday Practical",
+      "question": "You've decided to buy the item and now need to settle up at the register. Which chunk fits best?",
+      "options": {
+        "A": "能便宜点吗？ (Néng piányi diǎn ma?)",
+        "B": "就这个吧，我要了。 (Jiù zhège ba, wǒ yào le.)",
+        "C": "可以刷卡吗？ (Kěyǐ shuākǎ ma?)",
+        "D": "那我不要了，谢谢。 (Nà wǒ bú yào le, xièxie.)"
+      },
+      "correct": "C",
+      "explanation": "✗ 能便宜点吗？ (Néng piányi diǎn ma?) — \"Can you make it a bit cheaper?\". This belongs to Bargaining — used to push back on a price and negotiate it down, typically at a market or small shop, not this context.\nSimilar chunks:\n- 别的地方卖得更便宜。 (Bié de dìfang mài de gèng piányi.)\n- 太贵了，便宜点吧。 (Tài guì le, piányi diǎn ba.)\n- 这个价格我接受不了。 (Zhège jiàgé wǒ jiēshòu bùliǎo.)\n\n✗ 就这个吧，我要了。 (Jiù zhège ba, wǒ yào le.) — \"This one then, I'll take it\". This belongs to Deciding to Buy or Not — used to signal a purchase decision — buying it, holding off, or walking away, not this context.\nSimilar chunks:\n- 我先看看别的。 (Wǒ xiān kànkan biéde.)\n- 那我不要了，谢谢。 (Nà wǒ bú yào le, xièxie.)\n- 我再考虑一下。 (Wǒ zài kǎolǜ yíxià.)\n\n✓ Correct — 可以刷卡吗？ (Kěyǐ shuākǎ ma?) — \"Can I pay by card?\". This is a chunk for Paying: used at checkout to specify a payment method or request a receipt.\nSimilar chunks:\n- 可以用微信支付吗？ (Kěyǐ yòng Wēixìn zhīfù ma?)\n- 可以开发票吗？ (Kěyǐ kāi fāpiào ma?)\n- 找您钱。 (Zhǎo nín qián.)\n\n✗ 那我不要了，谢谢。 (Nà wǒ bú yào le, xièxie.) — \"I won't take it then, thanks anyway\". This belongs to Deciding to Buy or Not — used to signal a purchase decision — buying it, holding off, or walking away, not this context.\nSimilar chunks:\n- 就这个吧，我要了。 (Jiù zhège ba, wǒ yào le.)\n- 我再考虑一下。 (Wǒ zài kǎolǜ yíxià.)\n- 我先看看别的。 (Wǒ xiān kànkan biéde.)"
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "examId": "moi-an-ban-tiec",
+  "title": "Dining Invitations & Table Talk",
+  "questions": [
+    {
+      "id": 1,
+      "ka": "social-culture",
+      "kaName": "Social & Culture",
+      "question": "You want to invite a friend or colleague out for a meal or a drink and offer to treat them. Which chunk fits best?",
+      "options": {
+        "A": "下次让你请，这次我来。 (Xiàcì ràng nǐ qǐng, zhè cì wǒ lái.)",
+        "B": "今天谢谢你请客。 (Jīntiān xièxie nǐ qǐngkè.)",
+        "C": "今天我请客，你想吃什么？ (Jīntiān wǒ qǐngkè, nǐ xiǎng chī shénme?)",
+        "D": "别客气，多吃点儿。 (Bié kèqi, duō chī diǎnr.)"
+      },
+      "correct": "C",
+      "explanation": "✗ 下次让你请，这次我来。 (Xiàcì ràng nǐ qǐng, zhè cì wǒ lái.) — \"You can treat next time, this one's mine\". This belongs to Fighting Over the Bill — used when insisting on paying the bill (or negotiating who will), reflecting the social ritual of competing to treat as a show of generosity, not this context.\nSimilar chunks:\n- 这顿我来买单。 (Zhè dùn wǒ lái mǎidān.)\n- 我已经付过了。 (Wǒ yǐjīng fùguo le.)\n- 别抢，这次算我的。 (Bié qiǎng, zhè cì suàn wǒ de.)\n\n✗ 今天谢谢你请客。 (Jīntiān xièxie nǐ qǐngkè.) — \"Thanks for treating me today\". This belongs to Thanking Your Host Afterward — used after a meal to thank the person who hosted or paid, expressing appreciation for their hospitality, not this context.\nSimilar chunks:\n- 下次一定要让我请。 (Xiàcì yídìng yào ràng wǒ qǐng.)\n- 麻烦你了，吃得太好了。 (Máfan nǐ le, chī de tài hǎo le.)\n- 吃得很开心，谢谢招待。 (Chī de hěn kāixīn, xièxie zhāodài.)\n\n✓ Correct — 今天我请客，你想吃什么？ (Jīntiān wǒ qǐngkè, nǐ xiǎng chī shénme?) — \"It's my treat today — what do you feel like eating?\". This is a chunk for Inviting Someone to Eat or Drink: used to invite someone to eat or drink, often signaling that the speaker intends to treat.\nSimilar chunks:\n- 一起吃个便饭吧。 (Yìqǐ chī gè biànfàn ba.)\n- 一起喝一杯吧。 (Yìqǐ hē yì bēi ba.)\n- 改天请你吃饭。 (Gǎitiān qǐng nǐ chīfàn.)\n\n✗ 别客气，多吃点儿。 (Bié kèqi, duō chī diǎnr.) — \"Don't be shy, eat some more\". This belongs to Serving Food to a Guest — used when urging a guest to eat more or physically serving them food, a common gesture of hospitality at Chinese meals, not this context.\nSimilar chunks:\n- 这个菜很好吃，你多吃点儿。 (Zhège cài hěn hǎochī, nǐ duō chī diǎnr.)\n- 来，尝尝这个菜。 (Lái, chángchang zhège cài.)\n- 我给你夹一点儿。 (Wǒ gěi nǐ jiā yìdiǎnr.)"
+    },
+    {
+      "id": 2,
+      "ka": "social-culture",
+      "kaName": "Social & Culture",
+      "question": "You want to invite a friend or colleague out for a meal or a drink and offer to treat them. Which chunk fits best?",
+      "options": {
+        "A": "来，尝尝这个菜。 (Lái, chángchang zhège cài.)",
+        "B": "这顿我来买单。 (Zhè dùn wǒ lái mǎidān.)",
+        "C": "下次让你请，这次我来。 (Xiàcì ràng nǐ qǐng, zhè cì wǒ lái.)",
+        "D": "喝点儿什么？啤酒还是白酒？ (Hē diǎnr shénme? Píjiǔ háishi báijiǔ?)"
+      },
+      "correct": "D",
+      "explanation": "✗ 来，尝尝这个菜。 (Lái, chángchang zhège cài.) — \"Here, try this dish\". This belongs to Serving Food to a Guest — used when urging a guest to eat more or physically serving them food, a common gesture of hospitality at Chinese meals, not this context.\nSimilar chunks:\n- 别客气，多吃点儿。 (Bié kèqi, duō chī diǎnr.)\n- 这个菜很好吃，你多吃点儿。 (Zhège cài hěn hǎochī, nǐ duō chī diǎnr.)\n- 我给你夹一点儿。 (Wǒ gěi nǐ jiā yìdiǎnr.)\n\n✗ 这顿我来买单。 (Zhè dùn wǒ lái mǎidān.) — \"This one's on me\". This belongs to Fighting Over the Bill — used when insisting on paying the bill (or negotiating who will), reflecting the social ritual of competing to treat as a show of generosity, not this context.\nSimilar chunks:\n- 别抢，这次算我的。 (Bié qiǎng, zhè cì suàn wǒ de.)\n- 我已经付过了。 (Wǒ yǐjīng fùguo le.)\n- AA制就行，别争了。 (AA zhì jiù xíng, bié zhēng le.)\n\n✗ 下次让你请，这次我来。 (Xiàcì ràng nǐ qǐng, zhè cì wǒ lái.) — \"You can treat next time, this one's mine\". This belongs to Fighting Over the Bill — used when insisting on paying the bill (or negotiating who will), reflecting the social ritual of competing to treat as a show of generosity, not this context.\nSimilar chunks:\n- 这顿我来买单。 (Zhè dùn wǒ lái mǎidān.)\n- AA制就行，别争了。 (AA zhì jiù xíng, bié zhēng le.)\n- 我已经付过了。 (Wǒ yǐjīng fùguo le.)\n\n✓ Correct — 喝点儿什么？啤酒还是白酒？ (Hē diǎnr shénme? Píjiǔ háishi báijiǔ?) — \"What would you like to drink — beer or baijiu?\". This is a chunk for Inviting Someone to Eat or Drink: used to invite someone to eat or drink, often signaling that the speaker intends to treat.\nSimilar chunks:\n- 改天请你吃饭。 (Gǎitiān qǐng nǐ chīfàn.)\n- 一起喝一杯吧。 (Yìqǐ hē yì bēi ba.)\n- 一起吃个便饭吧。 (Yìqǐ chī gè biànfàn ba.)"
+    },
+    {
+      "id": 3,
+      "ka": "social-culture",
+      "kaName": "Social & Culture",
+      "question": "It's time to raise your glass at the table and propose a toast to the group or to a specific guest. Which chunk fits best?",
+      "options": {
+        "A": "随意，不会喝就随意。 (Suíyì, bú huì hē jiù suíyì.)",
+        "B": "下次让你请，这次我来。 (Xiàcì ràng nǐ qǐng, zhè cì wǒ lái.)",
+        "C": "一起喝一杯吧。 (Yìqǐ hē yì bēi ba.)",
+        "D": "AA制就行，别争了。 (AA zhì jiù xíng, bié zhēng le.)"
+      },
+      "correct": "A",
+      "explanation": "✓ Correct — 随意，不会喝就随意。 (Suíyì, bú huì hē jiù suíyì.) — \"No pressure — if you can't drink much, just do what's comfortable\". This is a chunk for Toasting Etiquette: used when proposing or responding to a toast at a meal, part of the ritual of showing respect and hospitality through drinking.\nSimilar chunks:\n- 这杯我先干为敬。 (Zhè bēi wǒ xiān gān wéi jìng.)\n- 我敬您一杯。 (Wǒ jìng nín yì bēi.)\n- 感谢大家赏光，我敬大家一杯。 (Gǎnxiè dàjiā shǎngguāng, wǒ jìng dàjiā yì bēi.)\n\n✗ 下次让你请，这次我来。 (Xiàcì ràng nǐ qǐng, zhè cì wǒ lái.) — \"You can treat next time, this one's mine\". This belongs to Fighting Over the Bill — used when insisting on paying the bill (or negotiating who will), reflecting the social ritual of competing to treat as a show of generosity, not this context.\nSimilar chunks:\n- 这顿我来买单。 (Zhè dùn wǒ lái mǎidān.)\n- AA制就行，别争了。 (AA zhì jiù xíng, bié zhēng le.)\n- 我已经付过了。 (Wǒ yǐjīng fùguo le.)\n\n✗ 一起喝一杯吧。 (Yìqǐ hē yì bēi ba.) — \"Let's have a drink together\". This belongs to Inviting Someone to Eat or Drink — used to invite someone to eat or drink, often signaling that the speaker intends to treat, not this context.\nSimilar chunks:\n- 今天我请客，你想吃什么？ (Jīntiān wǒ qǐngkè, nǐ xiǎng chī shénme?)\n- 改天请你吃饭。 (Gǎitiān qǐng nǐ chīfàn.)\n- 一起吃个便饭吧。 (Yìqǐ chī gè biànfàn ba.)\n\n✗ AA制就行，别争了。 (AA zhì jiù xíng, bié zhēng le.) — \"Let's just split it, no need to argue\". This belongs to Fighting Over the Bill — used when insisting on paying the bill (or negotiating who will), reflecting the social ritual of competing to treat as a show of generosity, not this context.\nSimilar chunks:\n- 别抢，这次算我的。 (Bié qiǎng, zhè cì suàn wǒ de.)\n- 我已经付过了。 (Wǒ yǐjīng fùguo le.)\n- 这顿我来买单。 (Zhè dùn wǒ lái mǎidān.)"
+    },
+    {
+      "id": 4,
+      "ka": "social-culture",
+      "kaName": "Social & Culture",
+      "question": "It's time to raise your glass at the table and propose a toast to the group or to a specific guest. Which chunk fits best?",
+      "options": {
+        "A": "吃得很开心，谢谢招待。 (Chī de hěn kāixīn, xièxie zhāodài.)",
+        "B": "下次一定要让我请。 (Xiàcì yídìng yào ràng wǒ qǐng.)",
+        "C": "我随便吃点儿就好，别忙活了。 (Wǒ suíbiàn chī diǎnr jiù hǎo, bié mánghuo le.)",
+        "D": "感谢大家赏光，我敬大家一杯。 (Gǎnxiè dàjiā shǎngguāng, wǒ jìng dàjiā yì bēi.)"
+      },
+      "correct": "D",
+      "explanation": "✗ 吃得很开心，谢谢招待。 (Chī de hěn kāixīn, xièxie zhāodài.) — \"I had a great time, thanks for having me\". This belongs to Thanking Your Host Afterward — used after a meal to thank the person who hosted or paid, expressing appreciation for their hospitality, not this context.\nSimilar chunks:\n- 麻烦你了，吃得太好了。 (Máfan nǐ le, chī de tài hǎo le.)\n- 下次一定要让我请。 (Xiàcì yídìng yào ràng wǒ qǐng.)\n- 今天谢谢你请客。 (Jīntiān xièxie nǐ qǐngkè.)\n\n✗ 下次一定要让我请。 (Xiàcì yídìng yào ràng wǒ qǐng.) — \"Next time it's definitely my turn to treat\". This belongs to Thanking Your Host Afterward — used after a meal to thank the person who hosted or paid, expressing appreciation for their hospitality, not this context.\nSimilar chunks:\n- 麻烦你了，吃得太好了。 (Máfan nǐ le, chī de tài hǎo le.)\n- 吃得很开心，谢谢招待。 (Chī de hěn kāixīn, xièxie zhāodài.)\n- 今天谢谢你请客。 (Jīntiān xièxie nǐ qǐngkè.)\n\n✗ 我随便吃点儿就好，别忙活了。 (Wǒ suíbiàn chī diǎnr jiù hǎo, bié mánghuo le.) — \"I'll just eat a little, don't go to any trouble\". This belongs to Politely Declining or Accepting Food — used when politely turning down or accepting an offer of food or drink at the table, balancing courtesy with not overdoing the refusal, not this context.\nSimilar chunks:\n- 谢谢，我自己来就行。 (Xièxie, wǒ zìjǐ lái jiù xíng.)\n- 不用了，我吃饱了。 (Búyòng le, wǒ chībǎo le.)\n- 好，那我就不客气了。 (Hǎo, nà wǒ jiù bú kèqi le.)\n\n✓ Correct — 感谢大家赏光，我敬大家一杯。 (Gǎnxiè dàjiā shǎngguāng, wǒ jìng dàjiā yì bēi.) — \"Thanks everyone for coming — let me propose a toast to you all\". This is a chunk for Toasting Etiquette: used when proposing or responding to a toast at a meal, part of the ritual of showing respect and hospitality through drinking.\nSimilar chunks:\n- 随意，不会喝就随意。 (Suíyì, bú huì hē jiù suíyì.)\n- 来，我们干一杯！ (Lái, wǒmen gān yì bēi!)\n- 这杯我先干为敬。 (Zhè bēi wǒ xiān gān wéi jìng.)"
+    },
+    {
+      "id": 5,
+      "ka": "social-culture",
+      "kaName": "Social & Culture",
+      "question": "You're hosting at the table and want to actively encourage your guest to eat by offering them more or serving food onto their plate. Which chunk fits best?",
+      "options": {
+        "A": "来，尝尝这个菜。 (Lái, chángchang zhège cài.)",
+        "B": "一起吃个便饭吧。 (Yìqǐ chī gè biànfàn ba.)",
+        "C": "下次一定要让我请。 (Xiàcì yídìng yào ràng wǒ qǐng.)",
+        "D": "这杯我先干为敬。 (Zhè bēi wǒ xiān gān wéi jìng.)"
+      },
+      "correct": "A",
+      "explanation": "✓ Correct — 来，尝尝这个菜。 (Lái, chángchang zhège cài.) — \"Here, try this dish\". This is a chunk for Serving Food to a Guest: used when urging a guest to eat more or physically serving them food, a common gesture of hospitality at Chinese meals.\nSimilar chunks:\n- 我给你夹一点儿。 (Wǒ gěi nǐ jiā yìdiǎnr.)\n- 别客气，多吃点儿。 (Bié kèqi, duō chī diǎnr.)\n- 这个菜很好吃，你多吃点儿。 (Zhège cài hěn hǎochī, nǐ duō chī diǎnr.)\n\n✗ 一起吃个便饭吧。 (Yìqǐ chī gè biànfàn ba.) — \"Let's grab a casual meal together\". This belongs to Inviting Someone to Eat or Drink — used to invite someone to eat or drink, often signaling that the speaker intends to treat, not this context.\nSimilar chunks:\n- 今天我请客，你想吃什么？ (Jīntiān wǒ qǐngkè, nǐ xiǎng chī shénme?)\n- 改天请你吃饭。 (Gǎitiān qǐng nǐ chīfàn.)\n- 一起喝一杯吧。 (Yìqǐ hē yì bēi ba.)\n\n✗ 下次一定要让我请。 (Xiàcì yídìng yào ràng wǒ qǐng.) — \"Next time it's definitely my turn to treat\". This belongs to Thanking Your Host Afterward — used after a meal to thank the person who hosted or paid, expressing appreciation for their hospitality, not this context.\nSimilar chunks:\n- 吃得很开心，谢谢招待。 (Chī de hěn kāixīn, xièxie zhāodài.)\n- 麻烦你了，吃得太好了。 (Máfan nǐ le, chī de tài hǎo le.)\n- 今天谢谢你请客。 (Jīntiān xièxie nǐ qǐngkè.)\n\n✗ 这杯我先干为敬。 (Zhè bēi wǒ xiān gān wéi jìng.) — \"Let me drink this one first as a sign of respect\". This belongs to Toasting Etiquette — used when proposing or responding to a toast at a meal, part of the ritual of showing respect and hospitality through drinking, not this context.\nSimilar chunks:\n- 我敬您一杯。 (Wǒ jìng nín yì bēi.)\n- 随意，不会喝就随意。 (Suíyì, bú huì hē jiù suíyì.)\n- 来，我们干一杯！ (Lái, wǒmen gān yì bēi!)"
+    },
+    {
+      "id": 6,
+      "ka": "social-culture",
+      "kaName": "Social & Culture",
+      "question": "You're hosting at the table and want to actively encourage your guest to eat by offering them more or serving food onto their plate. Which chunk fits best?",
+      "options": {
+        "A": "我给你夹一点儿。 (Wǒ gěi nǐ jiā yìdiǎnr.)",
+        "B": "来，我们干一杯！ (Lái, wǒmen gān yì bēi!)",
+        "C": "一起喝一杯吧。 (Yìqǐ hē yì bēi ba.)",
+        "D": "麻烦你了，吃得太好了。 (Máfan nǐ le, chī de tài hǎo le.)"
+      },
+      "correct": "A",
+      "explanation": "✓ Correct — 我给你夹一点儿。 (Wǒ gěi nǐ jiā yìdiǎnr.) — \"Let me serve you some\". This is a chunk for Serving Food to a Guest: used when urging a guest to eat more or physically serving them food, a common gesture of hospitality at Chinese meals.\nSimilar chunks:\n- 来，尝尝这个菜。 (Lái, chángchang zhège cài.)\n- 这个菜很好吃，你多吃点儿。 (Zhège cài hěn hǎochī, nǐ duō chī diǎnr.)\n- 别客气，多吃点儿。 (Bié kèqi, duō chī diǎnr.)\n\n✗ 来，我们干一杯！ (Lái, wǒmen gān yì bēi!) — \"Come on, let's drink to that!\". This belongs to Toasting Etiquette — used when proposing or responding to a toast at a meal, part of the ritual of showing respect and hospitality through drinking, not this context.\nSimilar chunks:\n- 感谢大家赏光，我敬大家一杯。 (Gǎnxiè dàjiā shǎngguāng, wǒ jìng dàjiā yì bēi.)\n- 这杯我先干为敬。 (Zhè bēi wǒ xiān gān wéi jìng.)\n- 我敬您一杯。 (Wǒ jìng nín yì bēi.)\n\n✗ 一起喝一杯吧。 (Yìqǐ hē yì bēi ba.) — \"Let's have a drink together\". This belongs to Inviting Someone to Eat or Drink — used to invite someone to eat or drink, often signaling that the speaker intends to treat, not this context.\nSimilar chunks:\n- 改天请你吃饭。 (Gǎitiān qǐng nǐ chīfàn.)\n- 一起吃个便饭吧。 (Yìqǐ chī gè biànfàn ba.)\n- 今天我请客，你想吃什么？ (Jīntiān wǒ qǐngkè, nǐ xiǎng chī shénme?)\n\n✗ 麻烦你了，吃得太好了。 (Máfan nǐ le, chī de tài hǎo le.) — \"Sorry for the trouble, the food was amazing\". This belongs to Thanking Your Host Afterward — used after a meal to thank the person who hosted or paid, expressing appreciation for their hospitality, not this context.\nSimilar chunks:\n- 下次一定要让我请。 (Xiàcì yídìng yào ràng wǒ qǐng.)\n- 吃得很开心，谢谢招待。 (Chī de hěn kāixīn, xièxie zhāodài.)\n- 今天谢谢你请客。 (Jīntiān xièxie nǐ qǐngkè.)"
+    },
+    {
+      "id": 7,
+      "ka": "social-culture",
+      "kaName": "Social & Culture",
+      "question": "Your host keeps offering you more food or drink, and you need to politely decline or graciously accept. Which chunk fits best?",
+      "options": {
+        "A": "今天我请客，你想吃什么？ (Jīntiān wǒ qǐngkè, nǐ xiǎng chī shénme?)",
+        "B": "一起喝一杯吧。 (Yìqǐ hē yì bēi ba.)",
+        "C": "我敬您一杯。 (Wǒ jìng nín yì bēi.)",
+        "D": "好，那我就不客气了。 (Hǎo, nà wǒ jiù bú kèqi le.)"
+      },
+      "correct": "D",
+      "explanation": "✗ 今天我请客，你想吃什么？ (Jīntiān wǒ qǐngkè, nǐ xiǎng chī shénme?) — \"It's my treat today — what do you feel like eating?\". This belongs to Inviting Someone to Eat or Drink — used to invite someone to eat or drink, often signaling that the speaker intends to treat, not this context.\nSimilar chunks:\n- 一起吃个便饭吧。 (Yìqǐ chī gè biànfàn ba.)\n- 一起喝一杯吧。 (Yìqǐ hē yì bēi ba.)\n- 喝点儿什么？啤酒还是白酒？ (Hē diǎnr shénme? Píjiǔ háishi báijiǔ?)\n\n✗ 一起喝一杯吧。 (Yìqǐ hē yì bēi ba.) — \"Let's have a drink together\". This belongs to Inviting Someone to Eat or Drink — used to invite someone to eat or drink, often signaling that the speaker intends to treat, not this context.\nSimilar chunks:\n- 改天请你吃饭。 (Gǎitiān qǐng nǐ chīfàn.)\n- 一起吃个便饭吧。 (Yìqǐ chī gè biànfàn ba.)\n- 喝点儿什么？啤酒还是白酒？ (Hē diǎnr shénme? Píjiǔ háishi báijiǔ?)\n\n✗ 我敬您一杯。 (Wǒ jìng nín yì bēi.) — \"Allow me to raise a toast to you\". This belongs to Toasting Etiquette — used when proposing or responding to a toast at a meal, part of the ritual of showing respect and hospitality through drinking, not this context.\nSimilar chunks:\n- 来，我们干一杯！ (Lái, wǒmen gān yì bēi!)\n- 感谢大家赏光，我敬大家一杯。 (Gǎnxiè dàjiā shǎngguāng, wǒ jìng dàjiā yì bēi.)\n- 这杯我先干为敬。 (Zhè bēi wǒ xiān gān wéi jìng.)\n\n✓ Correct — 好，那我就不客气了。 (Hǎo, nà wǒ jiù bú kèqi le.) — \"Alright then, I won't be shy about it\". This is a chunk for Politely Declining or Accepting Food: used when politely turning down or accepting an offer of food or drink at the table, balancing courtesy with not overdoing the refusal.\nSimilar chunks:\n- 我随便吃点儿就好，别忙活了。 (Wǒ suíbiàn chī diǎnr jiù hǎo, bié mánghuo le.)\n- 谢谢，我自己来就行。 (Xièxie, wǒ zìjǐ lái jiù xíng.)\n- 不用了，我吃饱了。 (Búyòng le, wǒ chībǎo le.)"
+    },
+    {
+      "id": 8,
+      "ka": "social-culture",
+      "kaName": "Social & Culture",
+      "question": "Your host keeps offering you more food or drink, and you need to politely decline or graciously accept. Which chunk fits best?",
+      "options": {
+        "A": "麻烦你了，吃得太好了。 (Máfan nǐ le, chī de tài hǎo le.)",
+        "B": "下次让你请，这次我来。 (Xiàcì ràng nǐ qǐng, zhè cì wǒ lái.)",
+        "C": "来，我们干一杯！ (Lái, wǒmen gān yì bēi!)",
+        "D": "不用了，我吃饱了。 (Búyòng le, wǒ chībǎo le.)"
+      },
+      "correct": "D",
+      "explanation": "✗ 麻烦你了，吃得太好了。 (Máfan nǐ le, chī de tài hǎo le.) — \"Sorry for the trouble, the food was amazing\". This belongs to Thanking Your Host Afterward — used after a meal to thank the person who hosted or paid, expressing appreciation for their hospitality, not this context.\nSimilar chunks:\n- 吃得很开心，谢谢招待。 (Chī de hěn kāixīn, xièxie zhāodài.)\n- 今天谢谢你请客。 (Jīntiān xièxie nǐ qǐngkè.)\n- 下次一定要让我请。 (Xiàcì yídìng yào ràng wǒ qǐng.)\n\n✗ 下次让你请，这次我来。 (Xiàcì ràng nǐ qǐng, zhè cì wǒ lái.) — \"You can treat next time, this one's mine\". This belongs to Fighting Over the Bill — used when insisting on paying the bill (or negotiating who will), reflecting the social ritual of competing to treat as a show of generosity, not this context.\nSimilar chunks:\n- 别抢，这次算我的。 (Bié qiǎng, zhè cì suàn wǒ de.)\n- AA制就行，别争了。 (AA zhì jiù xíng, bié zhēng le.)\n- 我已经付过了。 (Wǒ yǐjīng fùguo le.)\n\n✗ 来，我们干一杯！ (Lái, wǒmen gān yì bēi!) — \"Come on, let's drink to that!\". This belongs to Toasting Etiquette — used when proposing or responding to a toast at a meal, part of the ritual of showing respect and hospitality through drinking, not this context.\nSimilar chunks:\n- 随意，不会喝就随意。 (Suíyì, bú huì hē jiù suíyì.)\n- 感谢大家赏光，我敬大家一杯。 (Gǎnxiè dàjiā shǎngguāng, wǒ jìng dàjiā yì bēi.)\n- 我敬您一杯。 (Wǒ jìng nín yì bēi.)\n\n✓ Correct — 不用了，我吃饱了。 (Búyòng le, wǒ chībǎo le.) — \"No thanks, I'm full\". This is a chunk for Politely Declining or Accepting Food: used when politely turning down or accepting an offer of food or drink at the table, balancing courtesy with not overdoing the refusal.\nSimilar chunks:\n- 好，那我就不客气了。 (Hǎo, nà wǒ jiù bú kèqi le.)\n- 谢谢，我自己来就行。 (Xièxie, wǒ zìjǐ lái jiù xíng.)\n- 我随便吃点儿就好，别忙活了。 (Wǒ suíbiàn chī diǎnr jiù hǎo, bié mánghuo le.)"
+    },
+    {
+      "id": 9,
+      "ka": "social-culture",
+      "kaName": "Social & Culture",
+      "question": "The meal is over and the check arrives — you want to insist on paying before anyone else can grab it. Which chunk fits best?",
+      "options": {
+        "A": "我给你夹一点儿。 (Wǒ gěi nǐ jiā yìdiǎnr.)",
+        "B": "我已经付过了。 (Wǒ yǐjīng fùguo le.)",
+        "C": "今天我请客，你想吃什么？ (Jīntiān wǒ qǐngkè, nǐ xiǎng chī shénme?)",
+        "D": "吃得很开心，谢谢招待。 (Chī de hěn kāixīn, xièxie zhāodài.)"
+      },
+      "correct": "B",
+      "explanation": "✗ 我给你夹一点儿。 (Wǒ gěi nǐ jiā yìdiǎnr.) — \"Let me serve you some\". This belongs to Serving Food to a Guest — used when urging a guest to eat more or physically serving them food, a common gesture of hospitality at Chinese meals, not this context.\nSimilar chunks:\n- 这个菜很好吃，你多吃点儿。 (Zhège cài hěn hǎochī, nǐ duō chī diǎnr.)\n- 来，尝尝这个菜。 (Lái, chángchang zhège cài.)\n- 别客气，多吃点儿。 (Bié kèqi, duō chī diǎnr.)\n\n✓ Correct — 我已经付过了。 (Wǒ yǐjīng fùguo le.) — \"I already paid\". This is a chunk for Fighting Over the Bill: used when insisting on paying the bill (or negotiating who will), reflecting the social ritual of competing to treat as a show of generosity.\nSimilar chunks:\n- 别抢，这次算我的。 (Bié qiǎng, zhè cì suàn wǒ de.)\n- 下次让你请，这次我来。 (Xiàcì ràng nǐ qǐng, zhè cì wǒ lái.)\n- AA制就行，别争了。 (AA zhì jiù xíng, bié zhēng le.)\n\n✗ 今天我请客，你想吃什么？ (Jīntiān wǒ qǐngkè, nǐ xiǎng chī shénme?) — \"It's my treat today — what do you feel like eating?\". This belongs to Inviting Someone to Eat or Drink — used to invite someone to eat or drink, often signaling that the speaker intends to treat, not this context.\nSimilar chunks:\n- 一起喝一杯吧。 (Yìqǐ hē yì bēi ba.)\n- 一起吃个便饭吧。 (Yìqǐ chī gè biànfàn ba.)\n- 改天请你吃饭。 (Gǎitiān qǐng nǐ chīfàn.)\n\n✗ 吃得很开心，谢谢招待。 (Chī de hěn kāixīn, xièxie zhāodài.) — \"I had a great time, thanks for having me\". This belongs to Thanking Your Host Afterward — used after a meal to thank the person who hosted or paid, expressing appreciation for their hospitality, not this context.\nSimilar chunks:\n- 下次一定要让我请。 (Xiàcì yídìng yào ràng wǒ qǐng.)\n- 麻烦你了，吃得太好了。 (Máfan nǐ le, chī de tài hǎo le.)\n- 今天谢谢你请客。 (Jīntiān xièxie nǐ qǐngkè.)"
+    },
+    {
+      "id": 10,
+      "ka": "social-culture",
+      "kaName": "Social & Culture",
+      "question": "The meal is over and the check arrives — you want to insist on paying before anyone else can grab it. Which chunk fits best?",
+      "options": {
+        "A": "下次让你请，这次我来。 (Xiàcì ràng nǐ qǐng, zhè cì wǒ lái.)",
+        "B": "喝点儿什么？啤酒还是白酒？ (Hē diǎnr shénme? Píjiǔ háishi báijiǔ?)",
+        "C": "我给你夹一点儿。 (Wǒ gěi nǐ jiā yìdiǎnr.)",
+        "D": "下次一定要让我请。 (Xiàcì yídìng yào ràng wǒ qǐng.)"
+      },
+      "correct": "A",
+      "explanation": "✓ Correct — 下次让你请，这次我来。 (Xiàcì ràng nǐ qǐng, zhè cì wǒ lái.) — \"You can treat next time, this one's mine\". This is a chunk for Fighting Over the Bill: used when insisting on paying the bill (or negotiating who will), reflecting the social ritual of competing to treat as a show of generosity.\nSimilar chunks:\n- 这顿我来买单。 (Zhè dùn wǒ lái mǎidān.)\n- AA制就行，别争了。 (AA zhì jiù xíng, bié zhēng le.)\n- 我已经付过了。 (Wǒ yǐjīng fùguo le.)\n\n✗ 喝点儿什么？啤酒还是白酒？ (Hē diǎnr shénme? Píjiǔ háishi báijiǔ?) — \"What would you like to drink — beer or baijiu?\". This belongs to Inviting Someone to Eat or Drink — used to invite someone to eat or drink, often signaling that the speaker intends to treat, not this context.\nSimilar chunks:\n- 一起吃个便饭吧。 (Yìqǐ chī gè biànfàn ba.)\n- 今天我请客，你想吃什么？ (Jīntiān wǒ qǐngkè, nǐ xiǎng chī shénme?)\n- 改天请你吃饭。 (Gǎitiān qǐng nǐ chīfàn.)\n\n✗ 我给你夹一点儿。 (Wǒ gěi nǐ jiā yìdiǎnr.) — \"Let me serve you some\". This belongs to Serving Food to a Guest — used when urging a guest to eat more or physically serving them food, a common gesture of hospitality at Chinese meals, not this context.\nSimilar chunks:\n- 这个菜很好吃，你多吃点儿。 (Zhège cài hěn hǎochī, nǐ duō chī diǎnr.)\n- 来，尝尝这个菜。 (Lái, chángchang zhège cài.)\n- 别客气，多吃点儿。 (Bié kèqi, duō chī diǎnr.)\n\n✗ 下次一定要让我请。 (Xiàcì yídìng yào ràng wǒ qǐng.) — \"Next time it's definitely my turn to treat\". This belongs to Thanking Your Host Afterward — used after a meal to thank the person who hosted or paid, expressing appreciation for their hospitality, not this context.\nSimilar chunks:\n- 麻烦你了，吃得太好了。 (Máfan nǐ le, chī de tài hǎo le.)\n- 今天谢谢你请客。 (Jīntiān xièxie nǐ qǐngkè.)\n- 吃得很开心，谢谢招待。 (Chī de hěn kāixīn, xièxie zhāodài.)"
+    },
+    {
+      "id": 11,
+      "ka": "social-culture",
+      "kaName": "Social & Culture",
+      "question": "The meal has wrapped up and you want to thank whoever treated you before you head out. Which chunk fits best?",
+      "options": {
+        "A": "来，我们干一杯！ (Lái, wǒmen gān yì bēi!)",
+        "B": "AA制就行，别争了。 (AA zhì jiù xíng, bié zhēng le.)",
+        "C": "今天谢谢你请客。 (Jīntiān xièxie nǐ qǐngkè.)",
+        "D": "我已经付过了。 (Wǒ yǐjīng fùguo le.)"
+      },
+      "correct": "C",
+      "explanation": "✗ 来，我们干一杯！ (Lái, wǒmen gān yì bēi!) — \"Come on, let's drink to that!\". This belongs to Toasting Etiquette — used when proposing or responding to a toast at a meal, part of the ritual of showing respect and hospitality through drinking, not this context.\nSimilar chunks:\n- 随意，不会喝就随意。 (Suíyì, bú huì hē jiù suíyì.)\n- 感谢大家赏光，我敬大家一杯。 (Gǎnxiè dàjiā shǎngguāng, wǒ jìng dàjiā yì bēi.)\n- 这杯我先干为敬。 (Zhè bēi wǒ xiān gān wéi jìng.)\n\n✗ AA制就行，别争了。 (AA zhì jiù xíng, bié zhēng le.) — \"Let's just split it, no need to argue\". This belongs to Fighting Over the Bill — used when insisting on paying the bill (or negotiating who will), reflecting the social ritual of competing to treat as a show of generosity, not this context.\nSimilar chunks:\n- 我已经付过了。 (Wǒ yǐjīng fùguo le.)\n- 下次让你请，这次我来。 (Xiàcì ràng nǐ qǐng, zhè cì wǒ lái.)\n- 这顿我来买单。 (Zhè dùn wǒ lái mǎidān.)\n\n✓ Correct — 今天谢谢你请客。 (Jīntiān xièxie nǐ qǐngkè.) — \"Thanks for treating me today\". This is a chunk for Thanking Your Host Afterward: used after a meal to thank the person who hosted or paid, expressing appreciation for their hospitality.\nSimilar chunks:\n- 麻烦你了，吃得太好了。 (Máfan nǐ le, chī de tài hǎo le.)\n- 下次一定要让我请。 (Xiàcì yídìng yào ràng wǒ qǐng.)\n- 吃得很开心，谢谢招待。 (Chī de hěn kāixīn, xièxie zhāodài.)\n\n✗ 我已经付过了。 (Wǒ yǐjīng fùguo le.) — \"I already paid\". This belongs to Fighting Over the Bill — used when insisting on paying the bill (or negotiating who will), reflecting the social ritual of competing to treat as a show of generosity, not this context.\nSimilar chunks:\n- 下次让你请，这次我来。 (Xiàcì ràng nǐ qǐng, zhè cì wǒ lái.)\n- 别抢，这次算我的。 (Bié qiǎng, zhè cì suàn wǒ de.)\n- AA制就行，别争了。 (AA zhì jiù xíng, bié zhēng le.)"
+    },
+    {
+      "id": 12,
+      "ka": "social-culture",
+      "kaName": "Social & Culture",
+      "question": "The meal has wrapped up and you want to thank whoever treated you before you head out. Which chunk fits best?",
+      "options": {
+        "A": "下次一定要让我请。 (Xiàcì yídìng yào ràng wǒ qǐng.)",
+        "B": "来，我们干一杯！ (Lái, wǒmen gān yì bēi!)",
+        "C": "别客气，多吃点儿。 (Bié kèqi, duō chī diǎnr.)",
+        "D": "我随便吃点儿就好，别忙活了。 (Wǒ suíbiàn chī diǎnr jiù hǎo, bié mánghuo le.)"
+      },
+      "correct": "A",
+      "explanation": "✓ Correct — 下次一定要让我请。 (Xiàcì yídìng yào ràng wǒ qǐng.) — \"Next time it's definitely my turn to treat\". This is a chunk for Thanking Your Host Afterward: used after a meal to thank the person who hosted or paid, expressing appreciation for their hospitality.\nSimilar chunks:\n- 今天谢谢你请客。 (Jīntiān xièxie nǐ qǐngkè.)\n- 吃得很开心，谢谢招待。 (Chī de hěn kāixīn, xièxie zhāodài.)\n- 麻烦你了，吃得太好了。 (Máfan nǐ le, chī de tài hǎo le.)\n\n✗ 来，我们干一杯！ (Lái, wǒmen gān yì bēi!) — \"Come on, let's drink to that!\". This belongs to Toasting Etiquette — used when proposing or responding to a toast at a meal, part of the ritual of showing respect and hospitality through drinking, not this context.\nSimilar chunks:\n- 感谢大家赏光，我敬大家一杯。 (Gǎnxiè dàjiā shǎngguāng, wǒ jìng dàjiā yì bēi.)\n- 这杯我先干为敬。 (Zhè bēi wǒ xiān gān wéi jìng.)\n- 随意，不会喝就随意。 (Suíyì, bú huì hē jiù suíyì.)\n\n✗ 别客气，多吃点儿。 (Bié kèqi, duō chī diǎnr.) — \"Don't be shy, eat some more\". This belongs to Serving Food to a Guest — used when urging a guest to eat more or physically serving them food, a common gesture of hospitality at Chinese meals, not this context.\nSimilar chunks:\n- 这个菜很好吃，你多吃点儿。 (Zhège cài hěn hǎochī, nǐ duō chī diǎnr.)\n- 我给你夹一点儿。 (Wǒ gěi nǐ jiā yìdiǎnr.)\n- 来，尝尝这个菜。 (Lái, chángchang zhège cài.)\n\n✗ 我随便吃点儿就好，别忙活了。 (Wǒ suíbiàn chī diǎnr jiù hǎo, bié mánghuo le.) — \"I'll just eat a little, don't go to any trouble\". This belongs to Politely Declining or Accepting Food — used when politely turning down or accepting an offer of food or drink at the table, balancing courtesy with not overdoing the refusal, not this context.\nSimilar chunks:\n- 谢谢，我自己来就行。 (Xièxie, wǒ zìjǐ lái jiù xíng.)\n- 好，那我就不客气了。 (Hǎo, nà wǒ jiù bú kèqi le.)\n- 不用了，我吃饱了。 (Búyòng le, wǒ chībǎo le.)"
+    }
+  ]
+}

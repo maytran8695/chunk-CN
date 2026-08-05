@@ -1,0 +1,202 @@
+{
+  "examId": "mo-dau-cuoc-hop",
+  "title": "Opening & Leading a Meeting",
+  "questions": [
+    {
+      "id": 1,
+      "ka": "work-meetings",
+      "kaName": "Work & Meetings",
+      "question": "You've just walked into the meeting room and everyone is seated, ready to begin. Which chunk fits best?",
+      "options": {
+        "A": "大家好，我们开始吧。 (Dàjiā hǎo, wǒmen kāishǐ ba.)",
+        "B": "今天主要有三个议题。 (Jīntiān zhǔyào yǒu sān gè yìtí.)",
+        "C": "先从这个问题说起。 (Xiān cóng zhège wèntí shuō qǐ.)",
+        "D": "这次会议的目标是... (Zhè cì huìyì de mùbiāo shì...)"
+      },
+      "correct": "A",
+      "explanation": "✓ Correct — 大家好，我们开始吧。 (Dàjiā hǎo, wǒmen kāishǐ ba.) — \"Hi everyone, let's get started\". This is a chunk for Starting the Meeting: used to formally kick off a meeting once people have gathered, including thanking attendees or asking for a short delay to wait for stragglers.\nSimilar chunks:\n- 我们再等两分钟，等大家都到。 (Wǒmen zài děng liǎng fēnzhōng, děng dàjiā dōu dào.)\n- 人都到齐了，我们开始吧。 (Rén dōu dàoqí le, wǒmen kāishǐ ba.)\n- 谢谢大家抽空过来开会。 (Xièxie dàjiā chōukòng guòlái kāihuì.)\n\n✗ 今天主要有三个议题。 (Jīntiān zhǔyào yǒu sān gè yìtí.) — \"There are three main items on today's agenda\". This belongs to Stating the Purpose & Agenda — used right after opening a meeting to explain its purpose or run through the agenda so everyone knows what's coming, not this context.\nSimilar chunks:\n- 今天这个会主要是讨论一下... (Jīntiān zhège huì zhǔyào shì tǎolùn yíxià...)\n- 我们先过一下今天的议程。 (Wǒmen xiān guò yíxià jīntiān de yìchéng.)\n- 这次会议的目标是... (Zhè cì huìyì de mùbiāo shì...)\n\n✗ 先从这个问题说起。 (Xiān cóng zhège wèntí shuō qǐ.) — \"Let's start with this issue first\". This belongs to Getting to the Main Point — used to signal a shift from preamble or small talk into the core topic or background of the discussion, not this context.\nSimilar chunks:\n- 我先简单介绍一下背景。 (Wǒ xiān jiǎndān jièshào yíxià bèijǐng.)\n- 那我们进入正题吧。 (Nà wǒmen jìnrù zhèngtí ba.)\n\n✗ 这次会议的目标是... (Zhè cì huìyì de mùbiāo shì...) — \"The goal of this meeting is\". This belongs to Stating the Purpose & Agenda — used right after opening a meeting to explain its purpose or run through the agenda so everyone knows what's coming, not this context.\nSimilar chunks:\n- 今天主要有三个议题。 (Jīntiān zhǔyào yǒu sān gè yìtí.)\n- 我们先过一下今天的议程。 (Wǒmen xiān guò yíxià jīntiān de yìchéng.)\n- 今天这个会主要是讨论一下... (Jīntiān zhège huì zhǔyào shì tǎolùn yíxià...)"
+    },
+    {
+      "id": 2,
+      "ka": "work-meetings",
+      "kaName": "Work & Meetings",
+      "question": "You've just walked into the meeting room and everyone is seated, ready to begin. Which chunk fits best?",
+      "options": {
+        "A": "人都到齐了，我们开始吧。 (Rén dōu dàoqí le, wǒmen kāishǐ ba.)",
+        "B": "今天主要有三个议题。 (Jīntiān zhǔyào yǒu sān gè yìtí.)",
+        "C": "有没有人要补充一下？ (Yǒu méiyǒu rén yào bǔchōng yíxià?)",
+        "D": "我们先集中说一下这个问题。 (Wǒmen xiān jízhōng shuō yíxià zhège wèntí.)"
+      },
+      "correct": "A",
+      "explanation": "✓ Correct — 人都到齐了，我们开始吧。 (Rén dōu dàoqí le, wǒmen kāishǐ ba.) — \"Everyone's here, so let's get started\". This is a chunk for Starting the Meeting: used to formally kick off a meeting once people have gathered, including thanking attendees or asking for a short delay to wait for stragglers.\nSimilar chunks:\n- 谢谢大家抽空过来开会。 (Xièxie dàjiā chōukòng guòlái kāihuì.)\n- 大家好，我们开始吧。 (Dàjiā hǎo, wǒmen kāishǐ ba.)\n- 我们再等两分钟，等大家都到。 (Wǒmen zài děng liǎng fēnzhōng, děng dàjiā dōu dào.)\n\n✗ 今天主要有三个议题。 (Jīntiān zhǔyào yǒu sān gè yìtí.) — \"There are three main items on today's agenda\". This belongs to Stating the Purpose & Agenda — used right after opening a meeting to explain its purpose or run through the agenda so everyone knows what's coming, not this context.\nSimilar chunks:\n- 我们先过一下今天的议程。 (Wǒmen xiān guò yíxià jīntiān de yìchéng.)\n- 今天这个会主要是讨论一下... (Jīntiān zhège huì zhǔyào shì tǎolùn yíxià...)\n- 这次会议的目标是... (Zhè cì huìyì de mùbiāo shì...)\n\n✗ 有没有人要补充一下？ (Yǒu méiyǒu rén yào bǔchōng yíxià?) — \"Does anyone want to add anything?\". This belongs to Inviting Others to Speak — used to invite another participant to share their opinion or add input during a meeting, not this context.\nSimilar chunks:\n- 你那边有什么想法？ (Nǐ nàbiān yǒu shénme xiǎngfǎ?)\n- 我们听听你的看法。 (Wǒmen tīngting nǐ de kànfǎ.)\n\n✗ 我们先集中说一下这个问题。 (Wǒmen xiān jízhōng shuō yíxià zhège wèntí.) — \"Let's focus on this issue first\". This belongs to Refocusing the Discussion — used to politely rein in a discussion that has wandered off track and bring attention back to the main issue, not this context.\nSimilar chunks:\n- 这个我们晚点再聊，先说重点。 (Zhège wǒmen wǎndiǎn zài liáo, xiān shuō zhòngdiǎn.)\n- 好像有点跑题了，我们回到刚才的话题。 (Hǎoxiàng yǒudiǎn pǎotí le, wǒmen huídào gāngcái de huàtí.)"
+    },
+    {
+      "id": 3,
+      "ka": "work-meetings",
+      "kaName": "Work & Meetings",
+      "question": "Before diving in, you want to lay out what today's meeting is meant to cover. Which chunk fits best?",
+      "options": {
+        "A": "今天主要有三个议题。 (Jīntiān zhǔyào yǒu sān gè yìtí.)",
+        "B": "好像有点跑题了，我们回到刚才的话题。 (Hǎoxiàng yǒudiǎn pǎotí le, wǒmen huídào gāngcái de huàtí.)",
+        "C": "你那边有什么想法？ (Nǐ nàbiān yǒu shénme xiǎngfǎ?)",
+        "D": "这个我们晚点再聊，先说重点。 (Zhège wǒmen wǎndiǎn zài liáo, xiān shuō zhòngdiǎn.)"
+      },
+      "correct": "A",
+      "explanation": "✓ Correct — 今天主要有三个议题。 (Jīntiān zhǔyào yǒu sān gè yìtí.) — \"There are three main items on today's agenda\". This is a chunk for Stating the Purpose & Agenda: used right after opening a meeting to explain its purpose or run through the agenda so everyone knows what's coming.\nSimilar chunks:\n- 这次会议的目标是... (Zhè cì huìyì de mùbiāo shì...)\n- 今天这个会主要是讨论一下... (Jīntiān zhège huì zhǔyào shì tǎolùn yíxià...)\n- 我们先过一下今天的议程。 (Wǒmen xiān guò yíxià jīntiān de yìchéng.)\n\n✗ 好像有点跑题了，我们回到刚才的话题。 (Hǎoxiàng yǒudiǎn pǎotí le, wǒmen huídào gāngcái de huàtí.) — \"We seem to have gotten a bit off track, let's go back to what we were just discussing\". This belongs to Refocusing the Discussion — used to politely rein in a discussion that has wandered off track and bring attention back to the main issue, not this context.\nSimilar chunks:\n- 我们先集中说一下这个问题。 (Wǒmen xiān jízhōng shuō yíxià zhège wèntí.)\n- 这个我们晚点再聊，先说重点。 (Zhège wǒmen wǎndiǎn zài liáo, xiān shuō zhòngdiǎn.)\n\n✗ 你那边有什么想法？ (Nǐ nàbiān yǒu shénme xiǎngfǎ?) — \"Do you have any thoughts on your end?\". This belongs to Inviting Others to Speak — used to invite another participant to share their opinion or add input during a meeting, not this context.\nSimilar chunks:\n- 有没有人要补充一下？ (Yǒu méiyǒu rén yào bǔchōng yíxià?)\n- 我们听听你的看法。 (Wǒmen tīngting nǐ de kànfǎ.)\n\n✗ 这个我们晚点再聊，先说重点。 (Zhège wǒmen wǎndiǎn zài liáo, xiān shuō zhòngdiǎn.) — \"Let's talk about that later, and focus on the main point for now\". This belongs to Refocusing the Discussion — used to politely rein in a discussion that has wandered off track and bring attention back to the main issue, not this context.\nSimilar chunks:\n- 好像有点跑题了，我们回到刚才的话题。 (Hǎoxiàng yǒudiǎn pǎotí le, wǒmen huídào gāngcái de huàtí.)\n- 我们先集中说一下这个问题。 (Wǒmen xiān jízhōng shuō yíxià zhège wèntí.)"
+    },
+    {
+      "id": 4,
+      "ka": "work-meetings",
+      "kaName": "Work & Meetings",
+      "question": "Before diving in, you want to lay out what today's meeting is meant to cover. Which chunk fits best?",
+      "options": {
+        "A": "今天这个会主要是讨论一下... (Jīntiān zhège huì zhǔyào shì tǎolùn yíxià...)",
+        "B": "大家好，我们开始吧。 (Dàjiā hǎo, wǒmen kāishǐ ba.)",
+        "C": "会议就开到这里，大家散会吧。 (Huìyì jiù kāi dào zhèlǐ, dàjiā sànhuì ba.)",
+        "D": "谢谢大家，辛苦了。 (Xièxie dàjiā, xīnkǔ le.)"
+      },
+      "correct": "A",
+      "explanation": "✓ Correct — 今天这个会主要是讨论一下... (Jīntiān zhège huì zhǔyào shì tǎolùn yíxià...) — \"Today's meeting is mainly to discuss\". This is a chunk for Stating the Purpose & Agenda: used right after opening a meeting to explain its purpose or run through the agenda so everyone knows what's coming.\nSimilar chunks:\n- 这次会议的目标是... (Zhè cì huìyì de mùbiāo shì...)\n- 我们先过一下今天的议程。 (Wǒmen xiān guò yíxià jīntiān de yìchéng.)\n- 今天主要有三个议题。 (Jīntiān zhǔyào yǒu sān gè yìtí.)\n\n✗ 大家好，我们开始吧。 (Dàjiā hǎo, wǒmen kāishǐ ba.) — \"Hi everyone, let's get started\". This belongs to Starting the Meeting — used to formally kick off a meeting once people have gathered, including thanking attendees or asking for a short delay to wait for stragglers, not this context.\nSimilar chunks:\n- 我们再等两分钟，等大家都到。 (Wǒmen zài děng liǎng fēnzhōng, děng dàjiā dōu dào.)\n- 人都到齐了，我们开始吧。 (Rén dōu dàoqí le, wǒmen kāishǐ ba.)\n- 谢谢大家抽空过来开会。 (Xièxie dàjiā chōukòng guòlái kāihuì.)\n\n✗ 会议就开到这里，大家散会吧。 (Huìyì jiù kāi dào zhèlǐ, dàjiā sànhuì ba.) — \"That's it for the meeting, everyone's dismissed\". This belongs to Wrapping Up the Meeting — used to formally end a meeting, thank participants, or note that discussion will continue next time, not this context.\nSimilar chunks:\n- 我们下次会议再继续讨论。 (Wǒmen xiàcì huìyì zài jìxù tǎolùn.)\n- 谢谢大家，辛苦了。 (Xièxie dàjiā, xīnkǔ le.)\n- 那今天就先到这里。 (Nà jīntiān jiù xiān dào zhèlǐ.)\n\n✗ 谢谢大家，辛苦了。 (Xièxie dàjiā, xīnkǔ le.) — \"Thanks everyone, great work today\". This belongs to Wrapping Up the Meeting — used to formally end a meeting, thank participants, or note that discussion will continue next time, not this context.\nSimilar chunks:\n- 我们下次会议再继续讨论。 (Wǒmen xiàcì huìyì zài jìxù tǎolùn.)\n- 会议就开到这里，大家散会吧。 (Huìyì jiù kāi dào zhèlǐ, dàjiā sànhuì ba.)\n- 那今天就先到这里。 (Nà jīntiān jiù xiān dào zhèlǐ.)"
+    },
+    {
+      "id": 5,
+      "ka": "work-meetings",
+      "kaName": "Work & Meetings",
+      "question": "The small talk is done and you're ready to move into the actual substance of the meeting. Which chunk fits best?",
+      "options": {
+        "A": "这次会议的目标是... (Zhè cì huìyì de mùbiāo shì...)",
+        "B": "我先简单介绍一下背景。 (Wǒ xiān jiǎndān jièshào yíxià bèijǐng.)",
+        "C": "那我们继续下一项。 (Nà wǒmen jìxù xià yí xiàng.)",
+        "D": "我们再等两分钟，等大家都到。 (Wǒmen zài děng liǎng fēnzhōng, děng dàjiā dōu dào.)"
+      },
+      "correct": "B",
+      "explanation": "✗ 这次会议的目标是... (Zhè cì huìyì de mùbiāo shì...) — \"The goal of this meeting is\". This belongs to Stating the Purpose & Agenda — used right after opening a meeting to explain its purpose or run through the agenda so everyone knows what's coming, not this context.\nSimilar chunks:\n- 今天这个会主要是讨论一下... (Jīntiān zhège huì zhǔyào shì tǎolùn yíxià...)\n- 我们先过一下今天的议程。 (Wǒmen xiān guò yíxià jīntiān de yìchéng.)\n- 今天主要有三个议题。 (Jīntiān zhǔyào yǒu sān gè yìtí.)\n\n✓ Correct — 我先简单介绍一下背景。 (Wǒ xiān jiǎndān jièshào yíxià bèijǐng.) — \"Let me first give a quick rundown of the background\". This is a chunk for Getting to the Main Point: used to signal a shift from preamble or small talk into the core topic or background of the discussion.\nSimilar chunks:\n- 先从这个问题说起。 (Xiān cóng zhège wèntí shuō qǐ.)\n- 那我们进入正题吧。 (Nà wǒmen jìnrù zhèngtí ba.)\n\n✗ 那我们继续下一项。 (Nà wǒmen jìxù xià yí xiàng.) — \"Let's move on to the next item\". This belongs to Moving to the Next Topic — used to close out one agenda item and transition smoothly into the next, not this context.\nSimilar chunks:\n- 关于这个问题先说到这儿，我们看看下一个。 (Guānyú zhège wèntí xiān shuō dào zhèr, wǒmen kànkan xià yí gè.)\n- 接下来我们看一下第二个问题。 (Jiēxiàlái wǒmen kàn yíxià dì-èr gè wèntí.)\n\n✗ 我们再等两分钟，等大家都到。 (Wǒmen zài děng liǎng fēnzhōng, děng dàjiā dōu dào.) — \"Let's wait two more minutes for everyone to arrive\". This belongs to Starting the Meeting — used to formally kick off a meeting once people have gathered, including thanking attendees or asking for a short delay to wait for stragglers, not this context.\nSimilar chunks:\n- 大家好，我们开始吧。 (Dàjiā hǎo, wǒmen kāishǐ ba.)\n- 谢谢大家抽空过来开会。 (Xièxie dàjiā chōukòng guòlái kāihuì.)\n- 人都到齐了，我们开始吧。 (Rén dōu dàoqí le, wǒmen kāishǐ ba.)"
+    },
+    {
+      "id": 6,
+      "ka": "work-meetings",
+      "kaName": "Work & Meetings",
+      "question": "The small talk is done and you're ready to move into the actual substance of the meeting. Which chunk fits best?",
+      "options": {
+        "A": "人都到齐了，我们开始吧。 (Rén dōu dàoqí le, wǒmen kāishǐ ba.)",
+        "B": "你那边有什么想法？ (Nǐ nàbiān yǒu shénme xiǎngfǎ?)",
+        "C": "我们先集中说一下这个问题。 (Wǒmen xiān jízhōng shuō yíxià zhège wèntí.)",
+        "D": "那我们进入正题吧。 (Nà wǒmen jìnrù zhèngtí ba.)"
+      },
+      "correct": "D",
+      "explanation": "✗ 人都到齐了，我们开始吧。 (Rén dōu dàoqí le, wǒmen kāishǐ ba.) — \"Everyone's here, so let's get started\". This belongs to Starting the Meeting — used to formally kick off a meeting once people have gathered, including thanking attendees or asking for a short delay to wait for stragglers, not this context.\nSimilar chunks:\n- 我们再等两分钟，等大家都到。 (Wǒmen zài děng liǎng fēnzhōng, děng dàjiā dōu dào.)\n- 谢谢大家抽空过来开会。 (Xièxie dàjiā chōukòng guòlái kāihuì.)\n- 大家好，我们开始吧。 (Dàjiā hǎo, wǒmen kāishǐ ba.)\n\n✗ 你那边有什么想法？ (Nǐ nàbiān yǒu shénme xiǎngfǎ?) — \"Do you have any thoughts on your end?\". This belongs to Inviting Others to Speak — used to invite another participant to share their opinion or add input during a meeting, not this context.\nSimilar chunks:\n- 有没有人要补充一下？ (Yǒu méiyǒu rén yào bǔchōng yíxià?)\n- 我们听听你的看法。 (Wǒmen tīngting nǐ de kànfǎ.)\n\n✗ 我们先集中说一下这个问题。 (Wǒmen xiān jízhōng shuō yíxià zhège wèntí.) — \"Let's focus on this issue first\". This belongs to Refocusing the Discussion — used to politely rein in a discussion that has wandered off track and bring attention back to the main issue, not this context.\nSimilar chunks:\n- 好像有点跑题了，我们回到刚才的话题。 (Hǎoxiàng yǒudiǎn pǎotí le, wǒmen huídào gāngcái de huàtí.)\n- 这个我们晚点再聊，先说重点。 (Zhège wǒmen wǎndiǎn zài liáo, xiān shuō zhòngdiǎn.)\n\n✓ Correct — 那我们进入正题吧。 (Nà wǒmen jìnrù zhèngtí ba.) — \"Alright, let's get down to business\". This is a chunk for Getting to the Main Point: used to signal a shift from preamble or small talk into the core topic or background of the discussion.\nSimilar chunks:\n- 先从这个问题说起。 (Xiān cóng zhège wèntí shuō qǐ.)\n- 我先简单介绍一下背景。 (Wǒ xiān jiǎndān jièshào yíxià bèijǐng.)"
+    },
+    {
+      "id": 7,
+      "ka": "work-meetings",
+      "kaName": "Work & Meetings",
+      "question": "You've wrapped up discussion on the first item and it's time to move things along to the next one. Which chunk fits best?",
+      "options": {
+        "A": "我们下次会议再继续讨论。 (Wǒmen xiàcì huìyì zài jìxù tǎolùn.)",
+        "B": "谢谢大家，辛苦了。 (Xièxie dàjiā, xīnkǔ le.)",
+        "C": "人都到齐了，我们开始吧。 (Rén dōu dàoqí le, wǒmen kāishǐ ba.)",
+        "D": "接下来我们看一下第二个问题。 (Jiēxiàlái wǒmen kàn yíxià dì-èr gè wèntí.)"
+      },
+      "correct": "D",
+      "explanation": "✗ 我们下次会议再继续讨论。 (Wǒmen xiàcì huìyì zài jìxù tǎolùn.) — \"We'll continue this discussion at the next meeting\". This belongs to Wrapping Up the Meeting — used to formally end a meeting, thank participants, or note that discussion will continue next time, not this context.\nSimilar chunks:\n- 谢谢大家，辛苦了。 (Xièxie dàjiā, xīnkǔ le.)\n- 会议就开到这里，大家散会吧。 (Huìyì jiù kāi dào zhèlǐ, dàjiā sànhuì ba.)\n- 那今天就先到这里。 (Nà jīntiān jiù xiān dào zhèlǐ.)\n\n✗ 谢谢大家，辛苦了。 (Xièxie dàjiā, xīnkǔ le.) — \"Thanks everyone, great work today\". This belongs to Wrapping Up the Meeting — used to formally end a meeting, thank participants, or note that discussion will continue next time, not this context.\nSimilar chunks:\n- 会议就开到这里，大家散会吧。 (Huìyì jiù kāi dào zhèlǐ, dàjiā sànhuì ba.)\n- 我们下次会议再继续讨论。 (Wǒmen xiàcì huìyì zài jìxù tǎolùn.)\n- 那今天就先到这里。 (Nà jīntiān jiù xiān dào zhèlǐ.)\n\n✗ 人都到齐了，我们开始吧。 (Rén dōu dàoqí le, wǒmen kāishǐ ba.) — \"Everyone's here, so let's get started\". This belongs to Starting the Meeting — used to formally kick off a meeting once people have gathered, including thanking attendees or asking for a short delay to wait for stragglers, not this context.\nSimilar chunks:\n- 谢谢大家抽空过来开会。 (Xièxie dàjiā chōukòng guòlái kāihuì.)\n- 我们再等两分钟，等大家都到。 (Wǒmen zài děng liǎng fēnzhōng, děng dàjiā dōu dào.)\n- 大家好，我们开始吧。 (Dàjiā hǎo, wǒmen kāishǐ ba.)\n\n✓ Correct — 接下来我们看一下第二个问题。 (Jiēxiàlái wǒmen kàn yíxià dì-èr gè wèntí.) — \"Next, let's take a look at the second issue\". This is a chunk for Moving to the Next Topic: used to close out one agenda item and transition smoothly into the next.\nSimilar chunks:\n- 那我们继续下一项。 (Nà wǒmen jìxù xià yí xiàng.)\n- 关于这个问题先说到这儿，我们看看下一个。 (Guānyú zhège wèntí xiān shuō dào zhèr, wǒmen kànkan xià yí gè.)"
+    },
+    {
+      "id": 8,
+      "ka": "work-meetings",
+      "kaName": "Work & Meetings",
+      "question": "You've wrapped up discussion on the first item and it's time to move things along to the next one. Which chunk fits best?",
+      "options": {
+        "A": "人都到齐了，我们开始吧。 (Rén dōu dàoqí le, wǒmen kāishǐ ba.)",
+        "B": "那我们进入正题吧。 (Nà wǒmen jìnrù zhèngtí ba.)",
+        "C": "关于这个问题先说到这儿，我们看看下一个。 (Guānyú zhège wèntí xiān shuō dào zhèr, wǒmen kànkan xià yí gè.)",
+        "D": "我先简单介绍一下背景。 (Wǒ xiān jiǎndān jièshào yíxià bèijǐng.)"
+      },
+      "correct": "C",
+      "explanation": "✗ 人都到齐了，我们开始吧。 (Rén dōu dàoqí le, wǒmen kāishǐ ba.) — \"Everyone's here, so let's get started\". This belongs to Starting the Meeting — used to formally kick off a meeting once people have gathered, including thanking attendees or asking for a short delay to wait for stragglers, not this context.\nSimilar chunks:\n- 谢谢大家抽空过来开会。 (Xièxie dàjiā chōukòng guòlái kāihuì.)\n- 我们再等两分钟，等大家都到。 (Wǒmen zài děng liǎng fēnzhōng, děng dàjiā dōu dào.)\n- 大家好，我们开始吧。 (Dàjiā hǎo, wǒmen kāishǐ ba.)\n\n✗ 那我们进入正题吧。 (Nà wǒmen jìnrù zhèngtí ba.) — \"Alright, let's get down to business\". This belongs to Getting to the Main Point — used to signal a shift from preamble or small talk into the core topic or background of the discussion, not this context.\nSimilar chunks:\n- 先从这个问题说起。 (Xiān cóng zhège wèntí shuō qǐ.)\n- 我先简单介绍一下背景。 (Wǒ xiān jiǎndān jièshào yíxià bèijǐng.)\n\n✓ Correct — 关于这个问题先说到这儿，我们看看下一个。 (Guānyú zhège wèntí xiān shuō dào zhèr, wǒmen kànkan xià yí gè.) — \"Let's leave this issue here for now and move on to the next one\". This is a chunk for Moving to the Next Topic: used to close out one agenda item and transition smoothly into the next.\nSimilar chunks:\n- 那我们继续下一项。 (Nà wǒmen jìxù xià yí xiàng.)\n- 接下来我们看一下第二个问题。 (Jiēxiàlái wǒmen kàn yíxià dì-èr gè wèntí.)\n\n✗ 我先简单介绍一下背景。 (Wǒ xiān jiǎndān jièshào yíxià bèijǐng.) — \"Let me first give a quick rundown of the background\". This belongs to Getting to the Main Point — used to signal a shift from preamble or small talk into the core topic or background of the discussion, not this context.\nSimilar chunks:\n- 那我们进入正题吧。 (Nà wǒmen jìnrù zhèngtí ba.)\n- 先从这个问题说起。 (Xiān cóng zhège wèntí shuō qǐ.)"
+    },
+    {
+      "id": 9,
+      "ka": "work-meetings",
+      "kaName": "Work & Meetings",
+      "question": "You've made your point and now want to hear what someone else in the room thinks. Which chunk fits best?",
+      "options": {
+        "A": "那我们继续下一项。 (Nà wǒmen jìxù xià yí xiàng.)",
+        "B": "今天这个会主要是讨论一下... (Jīntiān zhège huì zhǔyào shì tǎolùn yíxià...)",
+        "C": "我们听听你的看法。 (Wǒmen tīngting nǐ de kànfǎ.)",
+        "D": "接下来我们看一下第二个问题。 (Jiēxiàlái wǒmen kàn yíxià dì-èr gè wèntí.)"
+      },
+      "correct": "C",
+      "explanation": "✗ 那我们继续下一项。 (Nà wǒmen jìxù xià yí xiàng.) — \"Let's move on to the next item\". This belongs to Moving to the Next Topic — used to close out one agenda item and transition smoothly into the next, not this context.\nSimilar chunks:\n- 接下来我们看一下第二个问题。 (Jiēxiàlái wǒmen kàn yíxià dì-èr gè wèntí.)\n- 关于这个问题先说到这儿，我们看看下一个。 (Guānyú zhège wèntí xiān shuō dào zhèr, wǒmen kànkan xià yí gè.)\n\n✗ 今天这个会主要是讨论一下... (Jīntiān zhège huì zhǔyào shì tǎolùn yíxià...) — \"Today's meeting is mainly to discuss\". This belongs to Stating the Purpose & Agenda — used right after opening a meeting to explain its purpose or run through the agenda so everyone knows what's coming, not this context.\nSimilar chunks:\n- 我们先过一下今天的议程。 (Wǒmen xiān guò yíxià jīntiān de yìchéng.)\n- 这次会议的目标是... (Zhè cì huìyì de mùbiāo shì...)\n- 今天主要有三个议题。 (Jīntiān zhǔyào yǒu sān gè yìtí.)\n\n✓ Correct — 我们听听你的看法。 (Wǒmen tīngting nǐ de kànfǎ.) — \"Let's hear your take on this\". This is a chunk for Inviting Others to Speak: used to invite another participant to share their opinion or add input during a meeting.\nSimilar chunks:\n- 你那边有什么想法？ (Nǐ nàbiān yǒu shénme xiǎngfǎ?)\n- 有没有人要补充一下？ (Yǒu méiyǒu rén yào bǔchōng yíxià?)\n\n✗ 接下来我们看一下第二个问题。 (Jiēxiàlái wǒmen kàn yíxià dì-èr gè wèntí.) — \"Next, let's take a look at the second issue\". This belongs to Moving to the Next Topic — used to close out one agenda item and transition smoothly into the next, not this context.\nSimilar chunks:\n- 那我们继续下一项。 (Nà wǒmen jìxù xià yí xiàng.)\n- 关于这个问题先说到这儿，我们看看下一个。 (Guānyú zhège wèntí xiān shuō dào zhèr, wǒmen kànkan xià yí gè.)"
+    },
+    {
+      "id": 10,
+      "ka": "work-meetings",
+      "kaName": "Work & Meetings",
+      "question": "You've made your point and now want to hear what someone else in the room thinks. Which chunk fits best?",
+      "options": {
+        "A": "我们再等两分钟，等大家都到。 (Wǒmen zài děng liǎng fēnzhōng, děng dàjiā dōu dào.)",
+        "B": "你那边有什么想法？ (Nǐ nàbiān yǒu shénme xiǎngfǎ?)",
+        "C": "那我们继续下一项。 (Nà wǒmen jìxù xià yí xiàng.)",
+        "D": "我们下次会议再继续讨论。 (Wǒmen xiàcì huìyì zài jìxù tǎolùn.)"
+      },
+      "correct": "B",
+      "explanation": "✗ 我们再等两分钟，等大家都到。 (Wǒmen zài děng liǎng fēnzhōng, děng dàjiā dōu dào.) — \"Let's wait two more minutes for everyone to arrive\". This belongs to Starting the Meeting — used to formally kick off a meeting once people have gathered, including thanking attendees or asking for a short delay to wait for stragglers, not this context.\nSimilar chunks:\n- 谢谢大家抽空过来开会。 (Xièxie dàjiā chōukòng guòlái kāihuì.)\n- 大家好，我们开始吧。 (Dàjiā hǎo, wǒmen kāishǐ ba.)\n- 人都到齐了，我们开始吧。 (Rén dōu dàoqí le, wǒmen kāishǐ ba.)\n\n✓ Correct — 你那边有什么想法？ (Nǐ nàbiān yǒu shénme xiǎngfǎ?) — \"Do you have any thoughts on your end?\". This is a chunk for Inviting Others to Speak: used to invite another participant to share their opinion or add input during a meeting.\nSimilar chunks:\n- 有没有人要补充一下？ (Yǒu méiyǒu rén yào bǔchōng yíxià?)\n- 我们听听你的看法。 (Wǒmen tīngting nǐ de kànfǎ.)\n\n✗ 那我们继续下一项。 (Nà wǒmen jìxù xià yí xiàng.) — \"Let's move on to the next item\". This belongs to Moving to the Next Topic — used to close out one agenda item and transition smoothly into the next, not this context.\nSimilar chunks:\n- 关于这个问题先说到这儿，我们看看下一个。 (Guānyú zhège wèntí xiān shuō dào zhèr, wǒmen kànkan xià yí gè.)\n- 接下来我们看一下第二个问题。 (Jiēxiàlái wǒmen kàn yíxià dì-èr gè wèntí.)\n\n✗ 我们下次会议再继续讨论。 (Wǒmen xiàcì huìyì zài jìxù tǎolùn.) — \"We'll continue this discussion at the next meeting\". This belongs to Wrapping Up the Meeting — used to formally end a meeting, thank participants, or note that discussion will continue next time, not this context.\nSimilar chunks:\n- 那今天就先到这里。 (Nà jīntiān jiù xiān dào zhèlǐ.)\n- 会议就开到这里，大家散会吧。 (Huìyì jiù kāi dào zhèlǐ, dàjiā sànhuì ba.)\n- 谢谢大家，辛苦了。 (Xièxie dàjiā, xīnkǔ le.)"
+    },
+    {
+      "id": 11,
+      "ka": "work-meetings",
+      "kaName": "Work & Meetings",
+      "question": "The conversation has drifted off-topic and you need to steer it back to the point at hand. Which chunk fits best?",
+      "options": {
+        "A": "人都到齐了，我们开始吧。 (Rén dōu dàoqí le, wǒmen kāishǐ ba.)",
+        "B": "先从这个问题说起。 (Xiān cóng zhège wèntí shuō qǐ.)",
+        "C": "好像有点跑题了，我们回到刚才的话题。 (Hǎoxiàng yǒudiǎn pǎotí le, wǒmen huídào gāngcái de huàtí.)",
+        "D": "我们再等两分钟，等大家都到。 (Wǒmen zài děng liǎng fēnzhōng, děng dàjiā dōu dào.)"
+      },
+      "correct": "C",
+      "explanation": "✗ 人都到齐了，我们开始吧。 (Rén dōu dàoqí le, wǒmen kāishǐ ba.) — \"Everyone's here, so let's get started\". This belongs to Starting the Meeting — used to formally kick off a meeting once people have gathered, including thanking attendees or asking for a short delay to wait for stragglers, not this context.\nSimilar chunks:\n- 谢谢大家抽空过来开会。 (Xièxie dàjiā chōukòng guòlái kāihuì.)\n- 我们再等两分钟，等大家都到。 (Wǒmen zài děng liǎng fēnzhōng, děng dàjiā dōu dào.)\n- 大家好，我们开始吧。 (Dàjiā hǎo, wǒmen kāishǐ ba.)\n\n✗ 先从这个问题说起。 (Xiān cóng zhège wèntí shuō qǐ.) — \"Let's start with this issue first\". This belongs to Getting to the Main Point — used to signal a shift from preamble or small talk into the core topic or background of the discussion, not this context.\nSimilar chunks:\n- 那我们进入正题吧。 (Nà wǒmen jìnrù zhèngtí ba.)\n- 我先简单介绍一下背景。 (Wǒ xiān jiǎndān jièshào yíxià bèijǐng.)\n\n✓ Correct — 好像有点跑题了，我们回到刚才的话题。 (Hǎoxiàng yǒudiǎn pǎotí le, wǒmen huídào gāngcái de huàtí.) — \"We seem to have gotten a bit off track, let's go back to what we were just discussing\". This is a chunk for Refocusing the Discussion: used to politely rein in a discussion that has wandered off track and bring attention back to the main issue.\nSimilar chunks:\n- 我们先集中说一下这个问题。 (Wǒmen xiān jízhōng shuō yíxià zhège wèntí.)\n- 这个我们晚点再聊，先说重点。 (Zhège wǒmen wǎndiǎn zài liáo, xiān shuō zhòngdiǎn.)\n\n✗ 我们再等两分钟，等大家都到。 (Wǒmen zài děng liǎng fēnzhōng, děng dàjiā dōu dào.) — \"Let's wait two more minutes for everyone to arrive\". This belongs to Starting the Meeting — used to formally kick off a meeting once people have gathered, including thanking attendees or asking for a short delay to wait for stragglers, not this context.\nSimilar chunks:\n- 人都到齐了，我们开始吧。 (Rén dōu dàoqí le, wǒmen kāishǐ ba.)\n- 谢谢大家抽空过来开会。 (Xièxie dàjiā chōukòng guòlái kāihuì.)\n- 大家好，我们开始吧。 (Dàjiā hǎo, wǒmen kāishǐ ba.)"
+    },
+    {
+      "id": 12,
+      "ka": "work-meetings",
+      "kaName": "Work & Meetings",
+      "question": "The conversation has drifted off-topic and you need to steer it back to the point at hand. Which chunk fits best?",
+      "options": {
+        "A": "我们先过一下今天的议程。 (Wǒmen xiān guò yíxià jīntiān de yìchéng.)",
+        "B": "这个我们晚点再聊，先说重点。 (Zhège wǒmen wǎndiǎn zài liáo, xiān shuō zhòngdiǎn.)",
+        "C": "你那边有什么想法？ (Nǐ nàbiān yǒu shénme xiǎngfǎ?)",
+        "D": "我们下次会议再继续讨论。 (Wǒmen xiàcì huìyì zài jìxù tǎolùn.)"
+      },
+      "correct": "B",
+      "explanation": "✗ 我们先过一下今天的议程。 (Wǒmen xiān guò yíxià jīntiān de yìchéng.) — \"Let's first run through today's agenda\". This belongs to Stating the Purpose & Agenda — used right after opening a meeting to explain its purpose or run through the agenda so everyone knows what's coming, not this context.\nSimilar chunks:\n- 这次会议的目标是... (Zhè cì huìyì de mùbiāo shì...)\n- 今天主要有三个议题。 (Jīntiān zhǔyào yǒu sān gè yìtí.)\n- 今天这个会主要是讨论一下... (Jīntiān zhège huì zhǔyào shì tǎolùn yíxià...)\n\n✓ Correct — 这个我们晚点再聊，先说重点。 (Zhège wǒmen wǎndiǎn zài liáo, xiān shuō zhòngdiǎn.) — \"Let's talk about that later, and focus on the main point for now\". This is a chunk for Refocusing the Discussion: used to politely rein in a discussion that has wandered off track and bring attention back to the main issue.\nSimilar chunks:\n- 我们先集中说一下这个问题。 (Wǒmen xiān jízhōng shuō yíxià zhège wèntí.)\n- 好像有点跑题了，我们回到刚才的话题。 (Hǎoxiàng yǒudiǎn pǎotí le, wǒmen huídào gāngcái de huàtí.)\n\n✗ 你那边有什么想法？ (Nǐ nàbiān yǒu shénme xiǎngfǎ?) — \"Do you have any thoughts on your end?\". This belongs to Inviting Others to Speak — used to invite another participant to share their opinion or add input during a meeting, not this context.\nSimilar chunks:\n- 有没有人要补充一下？ (Yǒu méiyǒu rén yào bǔchōng yíxià?)\n- 我们听听你的看法。 (Wǒmen tīngting nǐ de kànfǎ.)\n\n✗ 我们下次会议再继续讨论。 (Wǒmen xiàcì huìyì zài jìxù tǎolùn.) — \"We'll continue this discussion at the next meeting\". This belongs to Wrapping Up the Meeting — used to formally end a meeting, thank participants, or note that discussion will continue next time, not this context.\nSimilar chunks:\n- 会议就开到这里，大家散会吧。 (Huìyì jiù kāi dào zhèlǐ, dàjiā sànhuì ba.)\n- 谢谢大家，辛苦了。 (Xièxie dàjiā, xīnkǔ le.)\n- 那今天就先到这里。 (Nà jīntiān jiù xiān dào zhèlǐ.)"
+    },
+    {
+      "id": 13,
+      "ka": "work-meetings",
+      "kaName": "Work & Meetings",
+      "question": "The discussion has covered everything it needs to and you're ready to close the meeting out. Which chunk fits best?",
+      "options": {
+        "A": "今天主要有三个议题。 (Jīntiān zhǔyào yǒu sān gè yìtí.)",
+        "B": "我先简单介绍一下背景。 (Wǒ xiān jiǎndān jièshào yíxià bèijǐng.)",
+        "C": "我们下次会议再继续讨论。 (Wǒmen xiàcì huìyì zài jìxù tǎolùn.)",
+        "D": "今天这个会主要是讨论一下... (Jīntiān zhège huì zhǔyào shì tǎolùn yíxià...)"
+      },
+      "correct": "C",
+      "explanation": "✗ 今天主要有三个议题。 (Jīntiān zhǔyào yǒu sān gè yìtí.) — \"There are three main items on today's agenda\". This belongs to Stating the Purpose & Agenda — used right after opening a meeting to explain its purpose or run through the agenda so everyone knows what's coming, not this context.\nSimilar chunks:\n- 我们先过一下今天的议程。 (Wǒmen xiān guò yíxià jīntiān de yìchéng.)\n- 今天这个会主要是讨论一下... (Jīntiān zhège huì zhǔyào shì tǎolùn yíxià...)\n- 这次会议的目标是... (Zhè cì huìyì de mùbiāo shì...)\n\n✗ 我先简单介绍一下背景。 (Wǒ xiān jiǎndān jièshào yíxià bèijǐng.) — \"Let me first give a quick rundown of the background\". This belongs to Getting to the Main Point — used to signal a shift from preamble or small talk into the core topic or background of the discussion, not this context.\nSimilar chunks:\n- 那我们进入正题吧。 (Nà wǒmen jìnrù zhèngtí ba.)\n- 先从这个问题说起。 (Xiān cóng zhège wèntí shuō qǐ.)\n\n✓ Correct — 我们下次会议再继续讨论。 (Wǒmen xiàcì huìyì zài jìxù tǎolùn.) — \"We'll continue this discussion at the next meeting\". This is a chunk for Wrapping Up the Meeting: used to formally end a meeting, thank participants, or note that discussion will continue next time.\nSimilar chunks:\n- 那今天就先到这里。 (Nà jīntiān jiù xiān dào zhèlǐ.)\n- 谢谢大家，辛苦了。 (Xièxie dàjiā, xīnkǔ le.)\n- 会议就开到这里，大家散会吧。 (Huìyì jiù kāi dào zhèlǐ, dàjiā sànhuì ba.)\n\n✗ 今天这个会主要是讨论一下... (Jīntiān zhège huì zhǔyào shì tǎolùn yíxià...) — \"Today's meeting is mainly to discuss\". This belongs to Stating the Purpose & Agenda — used right after opening a meeting to explain its purpose or run through the agenda so everyone knows what's coming, not this context.\nSimilar chunks:\n- 今天主要有三个议题。 (Jīntiān zhǔyào yǒu sān gè yìtí.)\n- 我们先过一下今天的议程。 (Wǒmen xiān guò yíxià jīntiān de yìchéng.)\n- 这次会议的目标是... (Zhè cì huìyì de mùbiāo shì...)"
+    },
+    {
+      "id": 14,
+      "ka": "work-meetings",
+      "kaName": "Work & Meetings",
+      "question": "The discussion has covered everything it needs to and you're ready to close the meeting out. Which chunk fits best?",
+      "options": {
+        "A": "谢谢大家抽空过来开会。 (Xièxie dàjiā chōukòng guòlái kāihuì.)",
+        "B": "那我们进入正题吧。 (Nà wǒmen jìnrù zhèngtí ba.)",
+        "C": "那今天就先到这里。 (Nà jīntiān jiù xiān dào zhèlǐ.)",
+        "D": "这次会议的目标是... (Zhè cì huìyì de mùbiāo shì...)"
+      },
+      "correct": "C",
+      "explanation": "✗ 谢谢大家抽空过来开会。 (Xièxie dàjiā chōukòng guòlái kāihuì.) — \"Thanks everyone for taking the time to come to this meeting\". This belongs to Starting the Meeting — used to formally kick off a meeting once people have gathered, including thanking attendees or asking for a short delay to wait for stragglers, not this context.\nSimilar chunks:\n- 大家好，我们开始吧。 (Dàjiā hǎo, wǒmen kāishǐ ba.)\n- 我们再等两分钟，等大家都到。 (Wǒmen zài děng liǎng fēnzhōng, děng dàjiā dōu dào.)\n- 人都到齐了，我们开始吧。 (Rén dōu dàoqí le, wǒmen kāishǐ ba.)\n\n✗ 那我们进入正题吧。 (Nà wǒmen jìnrù zhèngtí ba.) — \"Alright, let's get down to business\". This belongs to Getting to the Main Point — used to signal a shift from preamble or small talk into the core topic or background of the discussion, not this context.\nSimilar chunks:\n- 我先简单介绍一下背景。 (Wǒ xiān jiǎndān jièshào yíxià bèijǐng.)\n- 先从这个问题说起。 (Xiān cóng zhège wèntí shuō qǐ.)\n\n✓ Correct — 那今天就先到这里。 (Nà jīntiān jiù xiān dào zhèlǐ.) — \"Let's leave it here for today\". This is a chunk for Wrapping Up the Meeting: used to formally end a meeting, thank participants, or note that discussion will continue next time.\nSimilar chunks:\n- 谢谢大家，辛苦了。 (Xièxie dàjiā, xīnkǔ le.)\n- 会议就开到这里，大家散会吧。 (Huìyì jiù kāi dào zhèlǐ, dàjiā sànhuì ba.)\n- 我们下次会议再继续讨论。 (Wǒmen xiàcì huìyì zài jìxù tǎolùn.)\n\n✗ 这次会议的目标是... (Zhè cì huìyì de mùbiāo shì...) — \"The goal of this meeting is\". This belongs to Stating the Purpose & Agenda — used right after opening a meeting to explain its purpose or run through the agenda so everyone knows what's coming, not this context.\nSimilar chunks:\n- 我们先过一下今天的议程。 (Wǒmen xiān guò yíxià jīntiān de yìchéng.)\n- 今天这个会主要是讨论一下... (Jīntiān zhège huì zhǔyào shì tǎolùn yíxià...)\n- 今天主要有三个议题。 (Jīntiān zhǔyào yǒu sān gè yìtí.)"
+    }
+  ]
+}

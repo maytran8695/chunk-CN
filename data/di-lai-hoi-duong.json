@@ -1,0 +1,174 @@
+{
+  "examId": "di-lai-hoi-duong",
+  "title": "Getting Around, Directions & Taxis",
+  "questions": [
+    {
+      "id": 1,
+      "ka": "everyday-practical",
+      "kaName": "Everyday Practical",
+      "question": "You're not sure how to get somewhere and need to stop a stranger to ask for directions. Which chunk fits best?",
+      "options": {
+        "A": "大概多远？ (Dàgài duō yuǎn?)",
+        "B": "车已经到了。 (Chē yǐjīng dào le.)",
+        "C": "请问，去火车站怎么走？ (Qǐngwèn, qù huǒchēzhàn zěnme zǒu?)",
+        "D": "就在前面停一下就行。 (Jiù zài qiánmiàn tíng yíxià jiù xíng.)"
+      },
+      "correct": "C",
+      "explanation": "✗ 大概多远？ (Dàgài duō yuǎn?) — \"About how far is it?\". This belongs to Asking About Time and Distance — used to ask about travel time, distance, traffic conditions, or the fare before or during a trip, not this context.\nSimilar chunks:\n- 到那儿大概要多长时间？ (Dào nàr dàgài yào duō cháng shíjiān?)\n- 堵车吗？ (Dǔchē ma?)\n- 大概多少钱？ (Dàgài duōshao qián?)\n\n✗ 车已经到了。 (Chē yǐjīng dào le.) — \"The car has arrived\". This belongs to Hailing a Taxi or Booking a Ride — used to request a taxi, book a ride through an app, or confirm you've found your driver and the car has arrived, not this context.\nSimilar chunks:\n- 您是来接我的吗？ (Nín shì lái jiē wǒ de ma?)\n- 帮我叫一辆出租车。 (Bāng wǒ jiào yí liàng chūzūchē.)\n- 我用滴滴打车。 (Wǒ yòng Dīdī dǎchē.)\n\n✓ Correct — 请问，去火车站怎么走？ (Qǐngwèn, qù huǒchēzhàn zěnme zǒu?) — \"Excuse me, how do I get to the train station?\". This is a chunk for Asking for Directions: used to open a request for directions, ask whether a place is nearby or far, or admit you're lost.\nSimilar chunks:\n- 离这儿远不远？ (Lí zhèr yuǎn bu yuǎn?)\n- 这附近有地铁站吗？ (Zhè fùjìn yǒu dìtiězhàn ma?)\n- 打扰一下，我迷路了。 (Dǎrǎo yíxià, wǒ mílù le.)\n\n✗ 就在前面停一下就行。 (Jiù zài qiánmiàn tíng yíxià jiù xíng.) — \"Just pull over up ahead, that's fine\". This belongs to Telling the Driver Where to Go — used once inside the vehicle to give the destination, request a stop, or make requests of the driver such as slowing down, not this context.\nSimilar chunks:\n- 麻烦开慢一点。 (Máfan kāi màn yìdiǎn.)\n- 到了，谢谢师傅。 (Dào le, xièxie shīfu.)\n- 麻烦到机场，谢谢。 (Máfan dào jīchǎng, xièxie.)"
+    },
+    {
+      "id": 2,
+      "ka": "everyday-practical",
+      "kaName": "Everyday Practical",
+      "question": "You're not sure how to get somewhere and need to stop a stranger to ask for directions. Which chunk fits best?",
+      "options": {
+        "A": "我用滴滴打车。 (Wǒ yòng Dīdī dǎchē.)",
+        "B": "地铁卡在哪儿充值？ (Dìtiěkǎ zài nǎr chōngzhí?)",
+        "C": "麻烦开慢一点。 (Máfan kāi màn yìdiǎn.)",
+        "D": "离这儿远不远？ (Lí zhèr yuǎn bu yuǎn?)"
+      },
+      "correct": "D",
+      "explanation": "✗ 我用滴滴打车。 (Wǒ yòng Dīdī dǎchē.) — \"I'll book a ride with Didi\". This belongs to Hailing a Taxi or Booking a Ride — used to request a taxi, book a ride through an app, or confirm you've found your driver and the car has arrived, not this context.\nSimilar chunks:\n- 帮我叫一辆出租车。 (Bāng wǒ jiào yí liàng chūzūchē.)\n- 师傅，这儿能打车吗？ (Shīfu, zhèr néng dǎchē ma?)\n- 您是来接我的吗？ (Nín shì lái jiē wǒ de ma?)\n\n✗ 地铁卡在哪儿充值？ (Dìtiěkǎ zài nǎr chōngzhí?) — \"Where can I top up my subway card?\". This belongs to Taking the Subway or Bus — used when riding public transit to check a route, confirm your stop, ask about transfers, or top up a transit card, not this context.\nSimilar chunks:\n- 这趟车到不到市中心？ (Zhè tàng chē dào bu dào shìzhōngxīn?)\n- 需要换乘吗？ (Xūyào huànchéng ma?)\n- 末班车是几点？ (Mòbānchē shì jǐ diǎn?)\n\n✗ 麻烦开慢一点。 (Máfan kāi màn yìdiǎn.) — \"Could you drive a little slower, please\". This belongs to Telling the Driver Where to Go — used once inside the vehicle to give the destination, request a stop, or make requests of the driver such as slowing down, not this context.\nSimilar chunks:\n- 师傅，去这个地址。 (Shīfu, qù zhège dìzhǐ.)\n- 到了，谢谢师傅。 (Dào le, xièxie shīfu.)\n- 就在前面停一下就行。 (Jiù zài qiánmiàn tíng yíxià jiù xíng.)\n\n✓ Correct — 离这儿远不远？ (Lí zhèr yuǎn bu yuǎn?) — \"Is it far from here?\". This is a chunk for Asking for Directions: used to open a request for directions, ask whether a place is nearby or far, or admit you're lost.\nSimilar chunks:\n- 这附近有地铁站吗？ (Zhè fùjìn yǒu dìtiězhàn ma?)\n- 打扰一下，我迷路了。 (Dǎrǎo yíxià, wǒ mílù le.)\n- 请问洗手间在哪儿？ (Qǐngwèn xǐshǒujiān zài nǎr?)"
+    },
+    {
+      "id": 3,
+      "ka": "everyday-practical",
+      "kaName": "Everyday Practical",
+      "question": "Someone is giving you directions and you need to follow along with the route they're describing. Which chunk fits best?",
+      "options": {
+        "A": "就在马路对面。 (Jiù zài mǎlù duìmiàn.)",
+        "B": "到那儿大概要多长时间？ (Dào nàr dàgài yào duō cháng shíjiān?)",
+        "C": "打扰一下，我迷路了。 (Dǎrǎo yíxià, wǒ mílù le.)",
+        "D": "大概多少钱？ (Dàgài duōshao qián?)"
+      },
+      "correct": "A",
+      "explanation": "✓ Correct — 就在马路对面。 (Jiù zài mǎlù duìmiàn.) — \"It's right across the street\". This is a chunk for Understanding Directions: used by someone giving directions to describe the route — going straight, turning, or landmarks to watch for.\nSimilar chunks:\n- 在第二个红绿灯右转。 (Zài dì-èr gè hónglǜdēng yòu zhuǎn.)\n- 一直往前走就到了。 (Yìzhí wǎng qián zǒu jiù dào le.)\n- 过了那座桥就是了。 (Guòle nà zuò qiáo jiù shì le.)\n\n✗ 到那儿大概要多长时间？ (Dào nàr dàgài yào duō cháng shíjiān?) — \"About how long will it take to get there?\". This belongs to Asking About Time and Distance — used to ask about travel time, distance, traffic conditions, or the fare before or during a trip, not this context.\nSimilar chunks:\n- 大概多少钱？ (Dàgài duōshao qián?)\n- 堵车吗？ (Dǔchē ma?)\n- 大概多远？ (Dàgài duō yuǎn?)\n\n✗ 打扰一下，我迷路了。 (Dǎrǎo yíxià, wǒ mílù le.) — \"Sorry to bother you, I'm lost\". This belongs to Asking for Directions — used to open a request for directions, ask whether a place is nearby or far, or admit you're lost, not this context.\nSimilar chunks:\n- 请问，去火车站怎么走？ (Qǐngwèn, qù huǒchēzhàn zěnme zǒu?)\n- 这附近有地铁站吗？ (Zhè fùjìn yǒu dìtiězhàn ma?)\n- 请问洗手间在哪儿？ (Qǐngwèn xǐshǒujiān zài nǎr?)\n\n✗ 大概多少钱？ (Dàgài duōshao qián?) — \"About how much will it cost?\". This belongs to Asking About Time and Distance — used to ask about travel time, distance, traffic conditions, or the fare before or during a trip, not this context.\nSimilar chunks:\n- 堵车吗？ (Dǔchē ma?)\n- 到那儿大概要多长时间？ (Dào nàr dàgài yào duō cháng shíjiān?)\n- 大概多远？ (Dàgài duō yuǎn?)"
+    },
+    {
+      "id": 4,
+      "ka": "everyday-practical",
+      "kaName": "Everyday Practical",
+      "question": "Someone is giving you directions and you need to follow along with the route they're describing. Which chunk fits best?",
+      "options": {
+        "A": "这趟车到不到市中心？ (Zhè tàng chē dào bu dào shìzhōngxīn?)",
+        "B": "我要在哪一站下车？ (Wǒ yào zài nǎ yí zhàn xiàchē?)",
+        "C": "就在前面停一下就行。 (Jiù zài qiánmiàn tíng yíxià jiù xíng.)",
+        "D": "到路口往左拐。 (Dào lùkǒu wǎng zuǒ guǎi.)"
+      },
+      "correct": "D",
+      "explanation": "✗ 这趟车到不到市中心？ (Zhè tàng chē dào bu dào shìzhōngxīn?) — \"Does this bus/train go downtown?\". This belongs to Taking the Subway or Bus — used when riding public transit to check a route, confirm your stop, ask about transfers, or top up a transit card, not this context.\nSimilar chunks:\n- 地铁卡在哪儿充值？ (Dìtiěkǎ zài nǎr chōngzhí?)\n- 我要在哪一站下车？ (Wǒ yào zài nǎ yí zhàn xiàchē?)\n- 末班车是几点？ (Mòbānchē shì jǐ diǎn?)\n\n✗ 我要在哪一站下车？ (Wǒ yào zài nǎ yí zhàn xiàchē?) — \"Which stop should I get off at?\". This belongs to Taking the Subway or Bus — used when riding public transit to check a route, confirm your stop, ask about transfers, or top up a transit card, not this context.\nSimilar chunks:\n- 需要换乘吗？ (Xūyào huànchéng ma?)\n- 这趟车到不到市中心？ (Zhè tàng chē dào bu dào shìzhōngxīn?)\n- 末班车是几点？ (Mòbānchē shì jǐ diǎn?)\n\n✗ 就在前面停一下就行。 (Jiù zài qiánmiàn tíng yíxià jiù xíng.) — \"Just pull over up ahead, that's fine\". This belongs to Telling the Driver Where to Go — used once inside the vehicle to give the destination, request a stop, or make requests of the driver such as slowing down, not this context.\nSimilar chunks:\n- 到了，谢谢师傅。 (Dào le, xièxie shīfu.)\n- 麻烦到机场，谢谢。 (Máfan dào jīchǎng, xièxie.)\n- 麻烦开慢一点。 (Máfan kāi màn yìdiǎn.)\n\n✓ Correct — 到路口往左拐。 (Dào lùkǒu wǎng zuǒ guǎi.) — \"Turn left at the intersection\". This is a chunk for Understanding Directions: used by someone giving directions to describe the route — going straight, turning, or landmarks to watch for.\nSimilar chunks:\n- 过了那座桥就是了。 (Guòle nà zuò qiáo jiù shì le.)\n- 就在马路对面。 (Jiù zài mǎlù duìmiàn.)\n- 一直往前走就到了。 (Yìzhí wǎng qián zǒu jiù dào le.)"
+    },
+    {
+      "id": 5,
+      "ka": "everyday-practical",
+      "kaName": "Everyday Practical",
+      "question": "You need to get somewhere quickly and want to catch a taxi or book a ride-hailing car. Which chunk fits best?",
+      "options": {
+        "A": "我用滴滴打车。 (Wǒ yòng Dīdī dǎchē.)",
+        "B": "请问洗手间在哪儿？ (Qǐngwèn xǐshǒujiān zài nǎr?)",
+        "C": "大概多少钱？ (Dàgài duōshao qián?)",
+        "D": "在第二个红绿灯右转。 (Zài dì-èr gè hónglǜdēng yòu zhuǎn.)"
+      },
+      "correct": "A",
+      "explanation": "✓ Correct — 我用滴滴打车。 (Wǒ yòng Dīdī dǎchē.) — \"I'll book a ride with Didi\". This is a chunk for Hailing a Taxi or Booking a Ride: used to request a taxi, book a ride through an app, or confirm you've found your driver and the car has arrived.\nSimilar chunks:\n- 帮我叫一辆出租车。 (Bāng wǒ jiào yí liàng chūzūchē.)\n- 您是来接我的吗？ (Nín shì lái jiē wǒ de ma?)\n- 车已经到了。 (Chē yǐjīng dào le.)\n\n✗ 请问洗手间在哪儿？ (Qǐngwèn xǐshǒujiān zài nǎr?) — \"Excuse me, where's the restroom?\". This belongs to Asking for Directions — used to open a request for directions, ask whether a place is nearby or far, or admit you're lost, not this context.\nSimilar chunks:\n- 打扰一下，我迷路了。 (Dǎrǎo yíxià, wǒ mílù le.)\n- 请问，去火车站怎么走？ (Qǐngwèn, qù huǒchēzhàn zěnme zǒu?)\n- 离这儿远不远？ (Lí zhèr yuǎn bu yuǎn?)\n\n✗ 大概多少钱？ (Dàgài duōshao qián?) — \"About how much will it cost?\". This belongs to Asking About Time and Distance — used to ask about travel time, distance, traffic conditions, or the fare before or during a trip, not this context.\nSimilar chunks:\n- 到那儿大概要多长时间？ (Dào nàr dàgài yào duō cháng shíjiān?)\n- 大概多远？ (Dàgài duō yuǎn?)\n- 堵车吗？ (Dǔchē ma?)\n\n✗ 在第二个红绿灯右转。 (Zài dì-èr gè hónglǜdēng yòu zhuǎn.) — \"Turn right at the second traffic light\". This belongs to Understanding Directions — used by someone giving directions to describe the route — going straight, turning, or landmarks to watch for, not this context.\nSimilar chunks:\n- 一直往前走就到了。 (Yìzhí wǎng qián zǒu jiù dào le.)\n- 到路口往左拐。 (Dào lùkǒu wǎng zuǒ guǎi.)\n- 过了那座桥就是了。 (Guòle nà zuò qiáo jiù shì le.)"
+    },
+    {
+      "id": 6,
+      "ka": "everyday-practical",
+      "kaName": "Everyday Practical",
+      "question": "You need to get somewhere quickly and want to catch a taxi or book a ride-hailing car. Which chunk fits best?",
+      "options": {
+        "A": "过了那座桥就是了。 (Guòle nà zuò qiáo jiù shì le.)",
+        "B": "车已经到了。 (Chē yǐjīng dào le.)",
+        "C": "一直往前走就到了。 (Yìzhí wǎng qián zǒu jiù dào le.)",
+        "D": "打扰一下，我迷路了。 (Dǎrǎo yíxià, wǒ mílù le.)"
+      },
+      "correct": "B",
+      "explanation": "✗ 过了那座桥就是了。 (Guòle nà zuò qiáo jiù shì le.) — \"Once you cross that bridge, you're there\". This belongs to Understanding Directions — used by someone giving directions to describe the route — going straight, turning, or landmarks to watch for, not this context.\nSimilar chunks:\n- 在第二个红绿灯右转。 (Zài dì-èr gè hónglǜdēng yòu zhuǎn.)\n- 到路口往左拐。 (Dào lùkǒu wǎng zuǒ guǎi.)\n- 一直往前走就到了。 (Yìzhí wǎng qián zǒu jiù dào le.)\n\n✓ Correct — 车已经到了。 (Chē yǐjīng dào le.) — \"The car has arrived\". This is a chunk for Hailing a Taxi or Booking a Ride: used to request a taxi, book a ride through an app, or confirm you've found your driver and the car has arrived.\nSimilar chunks:\n- 我用滴滴打车。 (Wǒ yòng Dīdī dǎchē.)\n- 师傅，这儿能打车吗？ (Shīfu, zhèr néng dǎchē ma?)\n- 帮我叫一辆出租车。 (Bāng wǒ jiào yí liàng chūzūchē.)\n\n✗ 一直往前走就到了。 (Yìzhí wǎng qián zǒu jiù dào le.) — \"Just keep going straight and you'll get there\". This belongs to Understanding Directions — used by someone giving directions to describe the route — going straight, turning, or landmarks to watch for, not this context.\nSimilar chunks:\n- 就在马路对面。 (Jiù zài mǎlù duìmiàn.)\n- 在第二个红绿灯右转。 (Zài dì-èr gè hónglǜdēng yòu zhuǎn.)\n- 过了那座桥就是了。 (Guòle nà zuò qiáo jiù shì le.)\n\n✗ 打扰一下，我迷路了。 (Dǎrǎo yíxià, wǒ mílù le.) — \"Sorry to bother you, I'm lost\". This belongs to Asking for Directions — used to open a request for directions, ask whether a place is nearby or far, or admit you're lost, not this context.\nSimilar chunks:\n- 请问，去火车站怎么走？ (Qǐngwèn, qù huǒchēzhàn zěnme zǒu?)\n- 离这儿远不远？ (Lí zhèr yuǎn bu yuǎn?)\n- 这附近有地铁站吗？ (Zhè fùjìn yǒu dìtiězhàn ma?)"
+    },
+    {
+      "id": 7,
+      "ka": "everyday-practical",
+      "kaName": "Everyday Practical",
+      "question": "You've just gotten into the car and need to tell the driver your destination and any instructions along the way. Which chunk fits best?",
+      "options": {
+        "A": "我用滴滴打车。 (Wǒ yòng Dīdī dǎchē.)",
+        "B": "打扰一下，我迷路了。 (Dǎrǎo yíxià, wǒ mílù le.)",
+        "C": "一直往前走就到了。 (Yìzhí wǎng qián zǒu jiù dào le.)",
+        "D": "麻烦开慢一点。 (Máfan kāi màn yìdiǎn.)"
+      },
+      "correct": "D",
+      "explanation": "✗ 我用滴滴打车。 (Wǒ yòng Dīdī dǎchē.) — \"I'll book a ride with Didi\". This belongs to Hailing a Taxi or Booking a Ride — used to request a taxi, book a ride through an app, or confirm you've found your driver and the car has arrived, not this context.\nSimilar chunks:\n- 师傅，这儿能打车吗？ (Shīfu, zhèr néng dǎchē ma?)\n- 您是来接我的吗？ (Nín shì lái jiē wǒ de ma?)\n- 车已经到了。 (Chē yǐjīng dào le.)\n\n✗ 打扰一下，我迷路了。 (Dǎrǎo yíxià, wǒ mílù le.) — \"Sorry to bother you, I'm lost\". This belongs to Asking for Directions — used to open a request for directions, ask whether a place is nearby or far, or admit you're lost, not this context.\nSimilar chunks:\n- 请问，去火车站怎么走？ (Qǐngwèn, qù huǒchēzhàn zěnme zǒu?)\n- 请问洗手间在哪儿？ (Qǐngwèn xǐshǒujiān zài nǎr?)\n- 这附近有地铁站吗？ (Zhè fùjìn yǒu dìtiězhàn ma?)\n\n✗ 一直往前走就到了。 (Yìzhí wǎng qián zǒu jiù dào le.) — \"Just keep going straight and you'll get there\". This belongs to Understanding Directions — used by someone giving directions to describe the route — going straight, turning, or landmarks to watch for, not this context.\nSimilar chunks:\n- 过了那座桥就是了。 (Guòle nà zuò qiáo jiù shì le.)\n- 到路口往左拐。 (Dào lùkǒu wǎng zuǒ guǎi.)\n- 就在马路对面。 (Jiù zài mǎlù duìmiàn.)\n\n✓ Correct — 麻烦开慢一点。 (Máfan kāi màn yìdiǎn.) — \"Could you drive a little slower, please\". This is a chunk for Telling the Driver Where to Go: used once inside the vehicle to give the destination, request a stop, or make requests of the driver such as slowing down.\nSimilar chunks:\n- 就在前面停一下就行。 (Jiù zài qiánmiàn tíng yíxià jiù xíng.)\n- 师傅，去这个地址。 (Shīfu, qù zhège dìzhǐ.)\n- 到了，谢谢师傅。 (Dào le, xièxie shīfu.)"
+    },
+    {
+      "id": 8,
+      "ka": "everyday-practical",
+      "kaName": "Everyday Practical",
+      "question": "You've just gotten into the car and need to tell the driver your destination and any instructions along the way. Which chunk fits best?",
+      "options": {
+        "A": "大概多远？ (Dàgài duō yuǎn?)",
+        "B": "请问洗手间在哪儿？ (Qǐngwèn xǐshǒujiān zài nǎr?)",
+        "C": "到了，谢谢师傅。 (Dào le, xièxie shīfu.)",
+        "D": "帮我叫一辆出租车。 (Bāng wǒ jiào yí liàng chūzūchē.)"
+      },
+      "correct": "C",
+      "explanation": "✗ 大概多远？ (Dàgài duō yuǎn?) — \"About how far is it?\". This belongs to Asking About Time and Distance — used to ask about travel time, distance, traffic conditions, or the fare before or during a trip, not this context.\nSimilar chunks:\n- 堵车吗？ (Dǔchē ma?)\n- 到那儿大概要多长时间？ (Dào nàr dàgài yào duō cháng shíjiān?)\n- 大概多少钱？ (Dàgài duōshao qián?)\n\n✗ 请问洗手间在哪儿？ (Qǐngwèn xǐshǒujiān zài nǎr?) — \"Excuse me, where's the restroom?\". This belongs to Asking for Directions — used to open a request for directions, ask whether a place is nearby or far, or admit you're lost, not this context.\nSimilar chunks:\n- 这附近有地铁站吗？ (Zhè fùjìn yǒu dìtiězhàn ma?)\n- 离这儿远不远？ (Lí zhèr yuǎn bu yuǎn?)\n- 请问，去火车站怎么走？ (Qǐngwèn, qù huǒchēzhàn zěnme zǒu?)\n\n✓ Correct — 到了，谢谢师傅。 (Dào le, xièxie shīfu.) — \"We're here, thank you\". This is a chunk for Telling the Driver Where to Go: used once inside the vehicle to give the destination, request a stop, or make requests of the driver such as slowing down.\nSimilar chunks:\n- 麻烦到机场，谢谢。 (Máfan dào jīchǎng, xièxie.)\n- 麻烦开慢一点。 (Máfan kāi màn yìdiǎn.)\n- 就在前面停一下就行。 (Jiù zài qiánmiàn tíng yíxià jiù xíng.)\n\n✗ 帮我叫一辆出租车。 (Bāng wǒ jiào yí liàng chūzūchē.) — \"Please call me a taxi\". This belongs to Hailing a Taxi or Booking a Ride — used to request a taxi, book a ride through an app, or confirm you've found your driver and the car has arrived, not this context.\nSimilar chunks:\n- 我用滴滴打车。 (Wǒ yòng Dīdī dǎchē.)\n- 师傅，这儿能打车吗？ (Shīfu, zhèr néng dǎchē ma?)\n- 您是来接我的吗？ (Nín shì lái jiē wǒ de ma?)"
+    },
+    {
+      "id": 9,
+      "ka": "everyday-practical",
+      "kaName": "Everyday Practical",
+      "question": "You want to get a sense of how long the trip will take or how much it will cost before you set off. Which chunk fits best?",
+      "options": {
+        "A": "师傅，去这个地址。 (Shīfu, qù zhège dìzhǐ.)",
+        "B": "离这儿远不远？ (Lí zhèr yuǎn bu yuǎn?)",
+        "C": "我用滴滴打车。 (Wǒ yòng Dīdī dǎchē.)",
+        "D": "堵车吗？ (Dǔchē ma?)"
+      },
+      "correct": "D",
+      "explanation": "✗ 师傅，去这个地址。 (Shīfu, qù zhège dìzhǐ.) — \"Sir, please take me to this address\". This belongs to Telling the Driver Where to Go — used once inside the vehicle to give the destination, request a stop, or make requests of the driver such as slowing down, not this context.\nSimilar chunks:\n- 到了，谢谢师傅。 (Dào le, xièxie shīfu.)\n- 就在前面停一下就行。 (Jiù zài qiánmiàn tíng yíxià jiù xíng.)\n- 麻烦到机场，谢谢。 (Máfan dào jīchǎng, xièxie.)\n\n✗ 离这儿远不远？ (Lí zhèr yuǎn bu yuǎn?) — \"Is it far from here?\". This belongs to Asking for Directions — used to open a request for directions, ask whether a place is nearby or far, or admit you're lost, not this context.\nSimilar chunks:\n- 这附近有地铁站吗？ (Zhè fùjìn yǒu dìtiězhàn ma?)\n- 请问，去火车站怎么走？ (Qǐngwèn, qù huǒchēzhàn zěnme zǒu?)\n- 打扰一下，我迷路了。 (Dǎrǎo yíxià, wǒ mílù le.)\n\n✗ 我用滴滴打车。 (Wǒ yòng Dīdī dǎchē.) — \"I'll book a ride with Didi\". This belongs to Hailing a Taxi or Booking a Ride — used to request a taxi, book a ride through an app, or confirm you've found your driver and the car has arrived, not this context.\nSimilar chunks:\n- 师傅，这儿能打车吗？ (Shīfu, zhèr néng dǎchē ma?)\n- 帮我叫一辆出租车。 (Bāng wǒ jiào yí liàng chūzūchē.)\n- 车已经到了。 (Chē yǐjīng dào le.)\n\n✓ Correct — 堵车吗？ (Dǔchē ma?) — \"Is there traffic?\". This is a chunk for Asking About Time and Distance: used to ask about travel time, distance, traffic conditions, or the fare before or during a trip.\nSimilar chunks:\n- 大概多少钱？ (Dàgài duōshao qián?)\n- 大概多远？ (Dàgài duō yuǎn?)\n- 到那儿大概要多长时间？ (Dào nàr dàgài yào duō cháng shíjiān?)"
+    },
+    {
+      "id": 10,
+      "ka": "everyday-practical",
+      "kaName": "Everyday Practical",
+      "question": "You want to get a sense of how long the trip will take or how much it will cost before you set off. Which chunk fits best?",
+      "options": {
+        "A": "末班车是几点？ (Mòbānchē shì jǐ diǎn?)",
+        "B": "到那儿大概要多长时间？ (Dào nàr dàgài yào duō cháng shíjiān?)",
+        "C": "车已经到了。 (Chē yǐjīng dào le.)",
+        "D": "到了，谢谢师傅。 (Dào le, xièxie shīfu.)"
+      },
+      "correct": "B",
+      "explanation": "✗ 末班车是几点？ (Mòbānchē shì jǐ diǎn?) — \"What time is the last train?\". This belongs to Taking the Subway or Bus — used when riding public transit to check a route, confirm your stop, ask about transfers, or top up a transit card, not this context.\nSimilar chunks:\n- 我要在哪一站下车？ (Wǒ yào zài nǎ yí zhàn xiàchē?)\n- 需要换乘吗？ (Xūyào huànchéng ma?)\n- 地铁卡在哪儿充值？ (Dìtiěkǎ zài nǎr chōngzhí?)\n\n✓ Correct — 到那儿大概要多长时间？ (Dào nàr dàgài yào duō cháng shíjiān?) — \"About how long will it take to get there?\". This is a chunk for Asking About Time and Distance: used to ask about travel time, distance, traffic conditions, or the fare before or during a trip.\nSimilar chunks:\n- 堵车吗？ (Dǔchē ma?)\n- 大概多远？ (Dàgài duō yuǎn?)\n- 大概多少钱？ (Dàgài duōshao qián?)\n\n✗ 车已经到了。 (Chē yǐjīng dào le.) — \"The car has arrived\". This belongs to Hailing a Taxi or Booking a Ride — used to request a taxi, book a ride through an app, or confirm you've found your driver and the car has arrived, not this context.\nSimilar chunks:\n- 我用滴滴打车。 (Wǒ yòng Dīdī dǎchē.)\n- 帮我叫一辆出租车。 (Bāng wǒ jiào yí liàng chūzūchē.)\n- 您是来接我的吗？ (Nín shì lái jiē wǒ de ma?)\n\n✗ 到了，谢谢师傅。 (Dào le, xièxie shīfu.) — \"We're here, thank you\". This belongs to Telling the Driver Where to Go — used once inside the vehicle to give the destination, request a stop, or make requests of the driver such as slowing down, not this context.\nSimilar chunks:\n- 麻烦到机场，谢谢。 (Máfan dào jīchǎng, xièxie.)\n- 就在前面停一下就行。 (Jiù zài qiánmiàn tíng yíxià jiù xíng.)\n- 师傅，去这个地址。 (Shīfu, qù zhège dìzhǐ.)"
+    },
+    {
+      "id": 11,
+      "ka": "everyday-practical",
+      "kaName": "Everyday Practical",
+      "question": "You're navigating the subway or bus system and need to figure out routes, transfers, and top-ups. Which chunk fits best?",
+      "options": {
+        "A": "到了，谢谢师傅。 (Dào le, xièxie shīfu.)",
+        "B": "师傅，去这个地址。 (Shīfu, qù zhège dìzhǐ.)",
+        "C": "需要换乘吗？ (Xūyào huànchéng ma?)",
+        "D": "就在马路对面。 (Jiù zài mǎlù duìmiàn.)"
+      },
+      "correct": "C",
+      "explanation": "✗ 到了，谢谢师傅。 (Dào le, xièxie shīfu.) — \"We're here, thank you\". This belongs to Telling the Driver Where to Go — used once inside the vehicle to give the destination, request a stop, or make requests of the driver such as slowing down, not this context.\nSimilar chunks:\n- 就在前面停一下就行。 (Jiù zài qiánmiàn tíng yíxià jiù xíng.)\n- 麻烦开慢一点。 (Máfan kāi màn yìdiǎn.)\n- 师傅，去这个地址。 (Shīfu, qù zhège dìzhǐ.)\n\n✗ 师傅，去这个地址。 (Shīfu, qù zhège dìzhǐ.) — \"Sir, please take me to this address\". This belongs to Telling the Driver Where to Go — used once inside the vehicle to give the destination, request a stop, or make requests of the driver such as slowing down, not this context.\nSimilar chunks:\n- 到了，谢谢师傅。 (Dào le, xièxie shīfu.)\n- 麻烦到机场，谢谢。 (Máfan dào jīchǎng, xièxie.)\n- 就在前面停一下就行。 (Jiù zài qiánmiàn tíng yíxià jiù xíng.)\n\n✓ Correct — 需要换乘吗？ (Xūyào huànchéng ma?) — \"Do I need to transfer?\". This is a chunk for Taking the Subway or Bus: used when riding public transit to check a route, confirm your stop, ask about transfers, or top up a transit card.\nSimilar chunks:\n- 末班车是几点？ (Mòbānchē shì jǐ diǎn?)\n- 地铁卡在哪儿充值？ (Dìtiěkǎ zài nǎr chōngzhí?)\n- 这趟车到不到市中心？ (Zhè tàng chē dào bu dào shìzhōngxīn?)\n\n✗ 就在马路对面。 (Jiù zài mǎlù duìmiàn.) — \"It's right across the street\". This belongs to Understanding Directions — used by someone giving directions to describe the route — going straight, turning, or landmarks to watch for, not this context.\nSimilar chunks:\n- 一直往前走就到了。 (Yìzhí wǎng qián zǒu jiù dào le.)\n- 在第二个红绿灯右转。 (Zài dì-èr gè hónglǜdēng yòu zhuǎn.)\n- 到路口往左拐。 (Dào lùkǒu wǎng zuǒ guǎi.)"
+    },
+    {
+      "id": 12,
+      "ka": "everyday-practical",
+      "kaName": "Everyday Practical",
+      "question": "You're navigating the subway or bus system and need to figure out routes, transfers, and top-ups. Which chunk fits best?",
+      "options": {
+        "A": "大概多少钱？ (Dàgài duōshao qián?)",
+        "B": "这趟车到不到市中心？ (Zhè tàng chē dào bu dào shìzhōngxīn?)",
+        "C": "堵车吗？ (Dǔchē ma?)",
+        "D": "麻烦开慢一点。 (Máfan kāi màn yìdiǎn.)"
+      },
+      "correct": "B",
+      "explanation": "✗ 大概多少钱？ (Dàgài duōshao qián?) — \"About how much will it cost?\". This belongs to Asking About Time and Distance — used to ask about travel time, distance, traffic conditions, or the fare before or during a trip, not this context.\nSimilar chunks:\n- 堵车吗？ (Dǔchē ma?)\n- 到那儿大概要多长时间？ (Dào nàr dàgài yào duō cháng shíjiān?)\n- 大概多远？ (Dàgài duō yuǎn?)\n\n✓ Correct — 这趟车到不到市中心？ (Zhè tàng chē dào bu dào shìzhōngxīn?) — \"Does this bus/train go downtown?\". This is a chunk for Taking the Subway or Bus: used when riding public transit to check a route, confirm your stop, ask about transfers, or top up a transit card.\nSimilar chunks:\n- 需要换乘吗？ (Xūyào huànchéng ma?)\n- 地铁卡在哪儿充值？ (Dìtiěkǎ zài nǎr chōngzhí?)\n- 我要在哪一站下车？ (Wǒ yào zài nǎ yí zhàn xiàchē?)\n\n✗ 堵车吗？ (Dǔchē ma?) — \"Is there traffic?\". This belongs to Asking About Time and Distance — used to ask about travel time, distance, traffic conditions, or the fare before or during a trip, not this context.\nSimilar chunks:\n- 到那儿大概要多长时间？ (Dào nàr dàgài yào duō cháng shíjiān?)\n- 大概多少钱？ (Dàgài duōshao qián?)\n- 大概多远？ (Dàgài duō yuǎn?)\n\n✗ 麻烦开慢一点。 (Máfan kāi màn yìdiǎn.) — \"Could you drive a little slower, please\". This belongs to Telling the Driver Where to Go — used once inside the vehicle to give the destination, request a stop, or make requests of the driver such as slowing down, not this context.\nSimilar chunks:\n- 到了，谢谢师傅。 (Dào le, xièxie shīfu.)\n- 麻烦到机场，谢谢。 (Máfan dào jīchǎng, xièxie.)\n- 就在前面停一下就行。 (Jiù zài qiánmiàn tíng yíxià jiù xíng.)"
+    }
+  ]
+}

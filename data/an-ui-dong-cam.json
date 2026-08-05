@@ -1,0 +1,174 @@
+{
+  "examId": "an-ui-dong-cam",
+  "title": "Comforting & Expressing Empathy",
+  "questions": [
+    {
+      "id": 1,
+      "ka": "social-culture",
+      "kaName": "Social & Culture",
+      "question": "A friend seems upset or stressed, and you want to comfort them and let them know it's okay to open up. Which chunk fits best?",
+      "options": {
+        "A": "别难过了，一切都会好起来的。 (Bié nánguò le, yíqiè dōu huì hǎo qǐlái de.)",
+        "B": "你已经做得很不错了。 (Nǐ yǐjīng zuò de hěn búcuò le.)",
+        "C": "听到这个消息，我很难过。 (Tīngdào zhège xiāoxi, wǒ hěn nánguò.)",
+        "D": "相信自己，你比想象中厉害。 (Xiāngxìn zìjǐ, nǐ bǐ xiǎngxiàng zhōng lìhai.)"
+      },
+      "correct": "A",
+      "explanation": "✓ Correct — 别难过了，一切都会好起来的。 (Bié nánguò le, yíqiè dōu huì hǎo qǐlái de.) — \"Don't be sad, everything will be okay\". This is a chunk for Comforting Someone Who's Down: used to comfort someone who is sad or stressed, offering reassurance and inviting them to share what's bothering them.\nSimilar chunks:\n- 别给自己太大压力。 (Bié gěi zìjǐ tài dà yālì.)\n- 有什么烦心事，跟我说说。 (Yǒu shénme fánxīn shì, gēn wǒ shuōshuo.)\n- 想哭就哭吧，别憋着。 (Xiǎng kū jiù kū ba, bié biēzhe.)\n\n✗ 你已经做得很不错了。 (Nǐ yǐjīng zuò de hěn búcuò le.) — \"You've already done really well\". This belongs to Encouraging Someone to Keep Trying — used to lift someone's spirits after a setback and encourage them to keep trying, not this context.\nSimilar chunks:\n- 别灰心，下次一定更好。 (Bié huīxīn, xiàcì yídìng gèng hǎo.)\n- 失败是成功之母嘛。 (Shībài shì chénggōng zhī mǔ ma.)\n- 再坚持一下，就快到了。 (Zài jiānchí yíxià, jiù kuài dào le.)\n\n✗ 听到这个消息，我很难过。 (Tīngdào zhège xiāoxi, wǒ hěn nánguò.) — \"I was so sorry to hear this news\". This belongs to Offering Condolences — used to express condolences or sympathy after someone has experienced a loss or hardship, not this context.\nSimilar chunks:\n- 这段时间辛苦你了。 (Zhè duàn shíjiān xīnkǔ nǐ le.)\n- 我能理解你的感受。 (Wǒ néng lǐjiě nǐ de gǎnshòu.)\n- 节哀顺变。 (Jié'āi shùnbiàn.)\n\n✗ 相信自己，你比想象中厉害。 (Xiāngxìn zìjǐ, nǐ bǐ xiǎngxiàng zhōng lìhai.) — \"Believe in yourself, you're more capable than you think\". This belongs to Encouraging Someone Facing a Challenge — used to encourage someone before they face a difficult task or challenge, offering reassurance and support, not this context.\nSimilar chunks:\n- 你一定可以的，加油。 (Nǐ yídìng kěyǐ de, jiāyóu.)\n- 别怕，有什么事我们一起面对。 (Bié pà, yǒu shénme shì wǒmen yìqǐ miànduì.)\n- 慢慢来，别着急。 (Mànmàn lái, bié zháojí.)"
+    },
+    {
+      "id": 2,
+      "ka": "social-culture",
+      "kaName": "Social & Culture",
+      "question": "A friend seems upset or stressed, and you want to comfort them and let them know it's okay to open up. Which chunk fits best?",
+      "options": {
+        "A": "有什么烦心事，跟我说说。 (Yǒu shénme fánxīn shì, gēn wǒ shuōshuo.)",
+        "B": "慢慢来，别着急。 (Mànmàn lái, bié zháojí.)",
+        "C": "这是你应得的。 (Zhè shì nǐ yīng dé de.)",
+        "D": "别灰心，下次一定更好。 (Bié huīxīn, xiàcì yídìng gèng hǎo.)"
+      },
+      "correct": "A",
+      "explanation": "✓ Correct — 有什么烦心事，跟我说说。 (Yǒu shénme fánxīn shì, gēn wǒ shuōshuo.) — \"If something's bothering you, tell me about it\". This is a chunk for Comforting Someone Who's Down: used to comfort someone who is sad or stressed, offering reassurance and inviting them to share what's bothering them.\nSimilar chunks:\n- 想哭就哭吧，别憋着。 (Xiǎng kū jiù kū ba, bié biēzhe.)\n- 别难过了，一切都会好起来的。 (Bié nánguò le, yíqiè dōu huì hǎo qǐlái de.)\n- 别给自己太大压力。 (Bié gěi zìjǐ tài dà yālì.)\n\n✗ 慢慢来，别着急。 (Mànmàn lái, bié zháojí.) — \"Take it slow, no need to rush\". This belongs to Encouraging Someone Facing a Challenge — used to encourage someone before they face a difficult task or challenge, offering reassurance and support, not this context.\nSimilar chunks:\n- 别怕，有什么事我们一起面对。 (Bié pà, yǒu shénme shì wǒmen yìqǐ miànduì.)\n- 你一定可以的，加油。 (Nǐ yídìng kěyǐ de, jiāyóu.)\n- 相信自己，你比想象中厉害。 (Xiāngxìn zìjǐ, nǐ bǐ xiǎngxiàng zhōng lìhai.)\n\n✗ 这是你应得的。 (Zhè shì nǐ yīng dé de.) — \"You deserve this\". This belongs to Celebrating Good News — used to react to good news with warm congratulations and shared happiness, not this context.\nSimilar chunks:\n- 真替你高兴。 (Zhēn tì nǐ gāoxìng.)\n- 太棒了，你付出的努力没有白费。 (Tài bàng le, nǐ fùchū de nǔlì méiyǒu báifèi.)\n- 恭喜恭喜，太好了！ (Gōngxǐ gōngxǐ, tài hǎo le!)\n\n✗ 别灰心，下次一定更好。 (Bié huīxīn, xiàcì yídìng gèng hǎo.) — \"Don't lose heart, next time will definitely be better\". This belongs to Encouraging Someone to Keep Trying — used to lift someone's spirits after a setback and encourage them to keep trying, not this context.\nSimilar chunks:\n- 再坚持一下，就快到了。 (Zài jiānchí yíxià, jiù kuài dào le.)\n- 失败是成功之母嘛。 (Shībài shì chénggōng zhī mǔ ma.)\n- 你已经做得很不错了。 (Nǐ yǐjīng zuò de hěn búcuò le.)"
+    },
+    {
+      "id": 3,
+      "ka": "social-culture",
+      "kaName": "Social & Culture",
+      "question": "A friend is about to face something difficult, and you want to encourage them and offer your support. Which chunk fits best?",
+      "options": {
+        "A": "别怕，有什么事我们一起面对。 (Bié pà, yǒu shénme shì wǒmen yìqǐ miànduì.)",
+        "B": "我能理解你的感受。 (Wǒ néng lǐjiě nǐ de gǎnshòu.)",
+        "C": "这是你应得的。 (Zhè shì nǐ yīng dé de.)",
+        "D": "啊，怎么会这样。 (À, zěnme huì zhèyàng.)"
+      },
+      "correct": "A",
+      "explanation": "✓ Correct — 别怕，有什么事我们一起面对。 (Bié pà, yǒu shénme shì wǒmen yìqǐ miànduì.) — \"Don't be afraid, whatever happens we'll face it together\". This is a chunk for Encouraging Someone Facing a Challenge: used to encourage someone before they face a difficult task or challenge, offering reassurance and support.\nSimilar chunks:\n- 相信自己，你比想象中厉害。 (Xiāngxìn zìjǐ, nǐ bǐ xiǎngxiàng zhōng lìhai.)\n- 你一定可以的，加油。 (Nǐ yídìng kěyǐ de, jiāyóu.)\n- 慢慢来，别着急。 (Mànmàn lái, bié zháojí.)\n\n✗ 我能理解你的感受。 (Wǒ néng lǐjiě nǐ de gǎnshòu.) — \"I can understand how you feel\". This belongs to Offering Condolences — used to express condolences or sympathy after someone has experienced a loss or hardship, not this context.\nSimilar chunks:\n- 节哀顺变。 (Jié'āi shùnbiàn.)\n- 听到这个消息，我很难过。 (Tīngdào zhège xiāoxi, wǒ hěn nánguò.)\n- 这段时间辛苦你了。 (Zhè duàn shíjiān xīnkǔ nǐ le.)\n\n✗ 这是你应得的。 (Zhè shì nǐ yīng dé de.) — \"You deserve this\". This belongs to Celebrating Good News — used to react to good news with warm congratulations and shared happiness, not this context.\nSimilar chunks:\n- 真替你高兴。 (Zhēn tì nǐ gāoxìng.)\n- 太棒了，你付出的努力没有白费。 (Tài bàng le, nǐ fùchū de nǔlì méiyǒu báifèi.)\n- 恭喜恭喜，太好了！ (Gōngxǐ gōngxǐ, tài hǎo le!)\n\n✗ 啊，怎么会这样。 (À, zěnme huì zhèyàng.) — \"Oh no, how could this happen\". This belongs to Reacting to Bad News — used as a natural reaction to unexpected or upsetting news, often followed by an offer to help, not this context.\nSimilar chunks:\n- 需要帮忙的话随时找我。 (Xūyào bāngmáng dehuà suíshí zhǎo wǒ.)\n- 真的假的，这也太突然了。 (Zhēn de jiǎ de, zhè yě tài tūrán le.)"
+    },
+    {
+      "id": 4,
+      "ka": "social-culture",
+      "kaName": "Social & Culture",
+      "question": "A friend is about to face something difficult, and you want to encourage them and offer your support. Which chunk fits best?",
+      "options": {
+        "A": "慢慢来，别着急。 (Mànmàn lái, bié zháojí.)",
+        "B": "别难过了，一切都会好起来的。 (Bié nánguò le, yíqiè dōu huì hǎo qǐlái de.)",
+        "C": "太棒了，你付出的努力没有白费。 (Tài bàng le, nǐ fùchū de nǔlì méiyǒu báifèi.)",
+        "D": "需要帮忙的话随时找我。 (Xūyào bāngmáng dehuà suíshí zhǎo wǒ.)"
+      },
+      "correct": "A",
+      "explanation": "✓ Correct — 慢慢来，别着急。 (Mànmàn lái, bié zháojí.) — \"Take it slow, no need to rush\". This is a chunk for Encouraging Someone Facing a Challenge: used to encourage someone before they face a difficult task or challenge, offering reassurance and support.\nSimilar chunks:\n- 相信自己，你比想象中厉害。 (Xiāngxìn zìjǐ, nǐ bǐ xiǎngxiàng zhōng lìhai.)\n- 你一定可以的，加油。 (Nǐ yídìng kěyǐ de, jiāyóu.)\n- 别怕，有什么事我们一起面对。 (Bié pà, yǒu shénme shì wǒmen yìqǐ miànduì.)\n\n✗ 别难过了，一切都会好起来的。 (Bié nánguò le, yíqiè dōu huì hǎo qǐlái de.) — \"Don't be sad, everything will be okay\". This belongs to Comforting Someone Who's Down — used to comfort someone who is sad or stressed, offering reassurance and inviting them to share what's bothering them, not this context.\nSimilar chunks:\n- 别给自己太大压力。 (Bié gěi zìjǐ tài dà yālì.)\n- 有什么烦心事，跟我说说。 (Yǒu shénme fánxīn shì, gēn wǒ shuōshuo.)\n- 想哭就哭吧，别憋着。 (Xiǎng kū jiù kū ba, bié biēzhe.)\n\n✗ 太棒了，你付出的努力没有白费。 (Tài bàng le, nǐ fùchū de nǔlì méiyǒu báifèi.) — \"That's fantastic, your hard work really paid off\". This belongs to Celebrating Good News — used to react to good news with warm congratulations and shared happiness, not this context.\nSimilar chunks:\n- 真替你高兴。 (Zhēn tì nǐ gāoxìng.)\n- 这是你应得的。 (Zhè shì nǐ yīng dé de.)\n- 恭喜恭喜，太好了！ (Gōngxǐ gōngxǐ, tài hǎo le!)\n\n✗ 需要帮忙的话随时找我。 (Xūyào bāngmáng dehuà suíshí zhǎo wǒ.) — \"If you need any help, just come find me anytime\". This belongs to Reacting to Bad News — used as a natural reaction to unexpected or upsetting news, often followed by an offer to help, not this context.\nSimilar chunks:\n- 真的假的，这也太突然了。 (Zhēn de jiǎ de, zhè yě tài tūrán le.)\n- 啊，怎么会这样。 (À, zěnme huì zhèyàng.)"
+    },
+    {
+      "id": 5,
+      "ka": "social-culture",
+      "kaName": "Social & Culture",
+      "question": "A friend has just lost a loved one or gone through a hard loss, and you want to express your condolences. Which chunk fits best?",
+      "options": {
+        "A": "再坚持一下，就快到了。 (Zài jiānchí yíxià, jiù kuài dào le.)",
+        "B": "别给自己太大压力。 (Bié gěi zìjǐ tài dà yālì.)",
+        "C": "听到这个消息，我很难过。 (Tīngdào zhège xiāoxi, wǒ hěn nánguò.)",
+        "D": "真的假的，这也太突然了。 (Zhēn de jiǎ de, zhè yě tài tūrán le.)"
+      },
+      "correct": "C",
+      "explanation": "✗ 再坚持一下，就快到了。 (Zài jiānchí yíxià, jiù kuài dào le.) — \"Hang in there a little longer, you're almost there\". This belongs to Encouraging Someone to Keep Trying — used to lift someone's spirits after a setback and encourage them to keep trying, not this context.\nSimilar chunks:\n- 你已经做得很不错了。 (Nǐ yǐjīng zuò de hěn búcuò le.)\n- 失败是成功之母嘛。 (Shībài shì chénggōng zhī mǔ ma.)\n- 别灰心，下次一定更好。 (Bié huīxīn, xiàcì yídìng gèng hǎo.)\n\n✗ 别给自己太大压力。 (Bié gěi zìjǐ tài dà yālì.) — \"Don't put too much pressure on yourself\". This belongs to Comforting Someone Who's Down — used to comfort someone who is sad or stressed, offering reassurance and inviting them to share what's bothering them, not this context.\nSimilar chunks:\n- 想哭就哭吧，别憋着。 (Xiǎng kū jiù kū ba, bié biēzhe.)\n- 别难过了，一切都会好起来的。 (Bié nánguò le, yíqiè dōu huì hǎo qǐlái de.)\n- 有什么烦心事，跟我说说。 (Yǒu shénme fánxīn shì, gēn wǒ shuōshuo.)\n\n✓ Correct — 听到这个消息，我很难过。 (Tīngdào zhège xiāoxi, wǒ hěn nánguò.) — \"I was so sorry to hear this news\". This is a chunk for Offering Condolences: used to express condolences or sympathy after someone has experienced a loss or hardship.\nSimilar chunks:\n- 这段时间辛苦你了。 (Zhè duàn shíjiān xīnkǔ nǐ le.)\n- 节哀顺变。 (Jié'āi shùnbiàn.)\n- 我能理解你的感受。 (Wǒ néng lǐjiě nǐ de gǎnshòu.)\n\n✗ 真的假的，这也太突然了。 (Zhēn de jiǎ de, zhè yě tài tūrán le.) — \"Are you serious? This is so sudden\". This belongs to Reacting to Bad News — used as a natural reaction to unexpected or upsetting news, often followed by an offer to help, not this context.\nSimilar chunks:\n- 啊，怎么会这样。 (À, zěnme huì zhèyàng.)\n- 需要帮忙的话随时找我。 (Xūyào bāngmáng dehuà suíshí zhǎo wǒ.)"
+    },
+    {
+      "id": 6,
+      "ka": "social-culture",
+      "kaName": "Social & Culture",
+      "question": "A friend has just lost a loved one or gone through a hard loss, and you want to express your condolences. Which chunk fits best?",
+      "options": {
+        "A": "再坚持一下，就快到了。 (Zài jiānchí yíxià, jiù kuài dào le.)",
+        "B": "我能理解你的感受。 (Wǒ néng lǐjiě nǐ de gǎnshòu.)",
+        "C": "别给自己太大压力。 (Bié gěi zìjǐ tài dà yālì.)",
+        "D": "想哭就哭吧，别憋着。 (Xiǎng kū jiù kū ba, bié biēzhe.)"
+      },
+      "correct": "B",
+      "explanation": "✗ 再坚持一下，就快到了。 (Zài jiānchí yíxià, jiù kuài dào le.) — \"Hang in there a little longer, you're almost there\". This belongs to Encouraging Someone to Keep Trying — used to lift someone's spirits after a setback and encourage them to keep trying, not this context.\nSimilar chunks:\n- 你已经做得很不错了。 (Nǐ yǐjīng zuò de hěn búcuò le.)\n- 失败是成功之母嘛。 (Shībài shì chénggōng zhī mǔ ma.)\n- 别灰心，下次一定更好。 (Bié huīxīn, xiàcì yídìng gèng hǎo.)\n\n✓ Correct — 我能理解你的感受。 (Wǒ néng lǐjiě nǐ de gǎnshòu.) — \"I can understand how you feel\". This is a chunk for Offering Condolences: used to express condolences or sympathy after someone has experienced a loss or hardship.\nSimilar chunks:\n- 听到这个消息，我很难过。 (Tīngdào zhège xiāoxi, wǒ hěn nánguò.)\n- 这段时间辛苦你了。 (Zhè duàn shíjiān xīnkǔ nǐ le.)\n- 节哀顺变。 (Jié'āi shùnbiàn.)\n\n✗ 别给自己太大压力。 (Bié gěi zìjǐ tài dà yālì.) — \"Don't put too much pressure on yourself\". This belongs to Comforting Someone Who's Down — used to comfort someone who is sad or stressed, offering reassurance and inviting them to share what's bothering them, not this context.\nSimilar chunks:\n- 有什么烦心事，跟我说说。 (Yǒu shénme fánxīn shì, gēn wǒ shuōshuo.)\n- 想哭就哭吧，别憋着。 (Xiǎng kū jiù kū ba, bié biēzhe.)\n- 别难过了，一切都会好起来的。 (Bié nánguò le, yíqiè dōu huì hǎo qǐlái de.)\n\n✗ 想哭就哭吧，别憋着。 (Xiǎng kū jiù kū ba, bié biēzhe.) — \"If you feel like crying, go ahead — don't hold it in\". This belongs to Comforting Someone Who's Down — used to comfort someone who is sad or stressed, offering reassurance and inviting them to share what's bothering them, not this context.\nSimilar chunks:\n- 有什么烦心事，跟我说说。 (Yǒu shénme fánxīn shì, gēn wǒ shuōshuo.)\n- 别难过了，一切都会好起来的。 (Bié nánguò le, yíqiè dōu huì hǎo qǐlái de.)\n- 别给自己太大压力。 (Bié gěi zìjǐ tài dà yālì.)"
+    },
+    {
+      "id": 7,
+      "ka": "social-culture",
+      "kaName": "Social & Culture",
+      "question": "A friend has just told you some great news, and you want to react with genuine enthusiasm. Which chunk fits best?",
+      "options": {
+        "A": "真的假的，这也太突然了。 (Zhēn de jiǎ de, zhè yě tài tūrán le.)",
+        "B": "太棒了，你付出的努力没有白费。 (Tài bàng le, nǐ fùchū de nǔlì méiyǒu báifèi.)",
+        "C": "别给自己太大压力。 (Bié gěi zìjǐ tài dà yālì.)",
+        "D": "有什么烦心事，跟我说说。 (Yǒu shénme fánxīn shì, gēn wǒ shuōshuo.)"
+      },
+      "correct": "B",
+      "explanation": "✗ 真的假的，这也太突然了。 (Zhēn de jiǎ de, zhè yě tài tūrán le.) — \"Are you serious? This is so sudden\". This belongs to Reacting to Bad News — used as a natural reaction to unexpected or upsetting news, often followed by an offer to help, not this context.\nSimilar chunks:\n- 需要帮忙的话随时找我。 (Xūyào bāngmáng dehuà suíshí zhǎo wǒ.)\n- 啊，怎么会这样。 (À, zěnme huì zhèyàng.)\n\n✓ Correct — 太棒了，你付出的努力没有白费。 (Tài bàng le, nǐ fùchū de nǔlì méiyǒu báifèi.) — \"That's fantastic, your hard work really paid off\". This is a chunk for Celebrating Good News: used to react to good news with warm congratulations and shared happiness.\nSimilar chunks:\n- 真替你高兴。 (Zhēn tì nǐ gāoxìng.)\n- 这是你应得的。 (Zhè shì nǐ yīng dé de.)\n- 恭喜恭喜，太好了！ (Gōngxǐ gōngxǐ, tài hǎo le!)\n\n✗ 别给自己太大压力。 (Bié gěi zìjǐ tài dà yālì.) — \"Don't put too much pressure on yourself\". This belongs to Comforting Someone Who's Down — used to comfort someone who is sad or stressed, offering reassurance and inviting them to share what's bothering them, not this context.\nSimilar chunks:\n- 想哭就哭吧，别憋着。 (Xiǎng kū jiù kū ba, bié biēzhe.)\n- 有什么烦心事，跟我说说。 (Yǒu shénme fánxīn shì, gēn wǒ shuōshuo.)\n- 别难过了，一切都会好起来的。 (Bié nánguò le, yíqiè dōu huì hǎo qǐlái de.)\n\n✗ 有什么烦心事，跟我说说。 (Yǒu shénme fánxīn shì, gēn wǒ shuōshuo.) — \"If something's bothering you, tell me about it\". This belongs to Comforting Someone Who's Down — used to comfort someone who is sad or stressed, offering reassurance and inviting them to share what's bothering them, not this context.\nSimilar chunks:\n- 别给自己太大压力。 (Bié gěi zìjǐ tài dà yālì.)\n- 想哭就哭吧，别憋着。 (Xiǎng kū jiù kū ba, bié biēzhe.)\n- 别难过了，一切都会好起来的。 (Bié nánguò le, yíqiè dōu huì hǎo qǐlái de.)"
+    },
+    {
+      "id": 8,
+      "ka": "social-culture",
+      "kaName": "Social & Culture",
+      "question": "A friend has just told you some great news, and you want to react with genuine enthusiasm. Which chunk fits best?",
+      "options": {
+        "A": "恭喜恭喜，太好了！ (Gōngxǐ gōngxǐ, tài hǎo le!)",
+        "B": "别灰心，下次一定更好。 (Bié huīxīn, xiàcì yídìng gèng hǎo.)",
+        "C": "你一定可以的，加油。 (Nǐ yídìng kěyǐ de, jiāyóu.)",
+        "D": "别难过了，一切都会好起来的。 (Bié nánguò le, yíqiè dōu huì hǎo qǐlái de.)"
+      },
+      "correct": "A",
+      "explanation": "✓ Correct — 恭喜恭喜，太好了！ (Gōngxǐ gōngxǐ, tài hǎo le!) — \"Congratulations, that's wonderful!\". This is a chunk for Celebrating Good News: used to react to good news with warm congratulations and shared happiness.\nSimilar chunks:\n- 真替你高兴。 (Zhēn tì nǐ gāoxìng.)\n- 这是你应得的。 (Zhè shì nǐ yīng dé de.)\n- 太棒了，你付出的努力没有白费。 (Tài bàng le, nǐ fùchū de nǔlì méiyǒu báifèi.)\n\n✗ 别灰心，下次一定更好。 (Bié huīxīn, xiàcì yídìng gèng hǎo.) — \"Don't lose heart, next time will definitely be better\". This belongs to Encouraging Someone to Keep Trying — used to lift someone's spirits after a setback and encourage them to keep trying, not this context.\nSimilar chunks:\n- 你已经做得很不错了。 (Nǐ yǐjīng zuò de hěn búcuò le.)\n- 失败是成功之母嘛。 (Shībài shì chénggōng zhī mǔ ma.)\n- 再坚持一下，就快到了。 (Zài jiānchí yíxià, jiù kuài dào le.)\n\n✗ 你一定可以的，加油。 (Nǐ yídìng kěyǐ de, jiāyóu.) — \"You've got this, go for it\". This belongs to Encouraging Someone Facing a Challenge — used to encourage someone before they face a difficult task or challenge, offering reassurance and support, not this context.\nSimilar chunks:\n- 慢慢来，别着急。 (Mànmàn lái, bié zháojí.)\n- 别怕，有什么事我们一起面对。 (Bié pà, yǒu shénme shì wǒmen yìqǐ miànduì.)\n- 相信自己，你比想象中厉害。 (Xiāngxìn zìjǐ, nǐ bǐ xiǎngxiàng zhōng lìhai.)\n\n✗ 别难过了，一切都会好起来的。 (Bié nánguò le, yíqiè dōu huì hǎo qǐlái de.) — \"Don't be sad, everything will be okay\". This belongs to Comforting Someone Who's Down — used to comfort someone who is sad or stressed, offering reassurance and inviting them to share what's bothering them, not this context.\nSimilar chunks:\n- 别给自己太大压力。 (Bié gěi zìjǐ tài dà yālì.)\n- 有什么烦心事，跟我说说。 (Yǒu shénme fánxīn shì, gēn wǒ shuōshuo.)\n- 想哭就哭吧，别憋着。 (Xiǎng kū jiù kū ba, bié biēzhe.)"
+    },
+    {
+      "id": 9,
+      "ka": "social-culture",
+      "kaName": "Social & Culture",
+      "question": "A friend just fell short of a goal and feels discouraged, and you want to lift their spirits and push them to keep going. Which chunk fits best?",
+      "options": {
+        "A": "想哭就哭吧，别憋着。 (Xiǎng kū jiù kū ba, bié biēzhe.)",
+        "B": "这段时间辛苦你了。 (Zhè duàn shíjiān xīnkǔ nǐ le.)",
+        "C": "听到这个消息，我很难过。 (Tīngdào zhège xiāoxi, wǒ hěn nánguò.)",
+        "D": "你已经做得很不错了。 (Nǐ yǐjīng zuò de hěn búcuò le.)"
+      },
+      "correct": "D",
+      "explanation": "✗ 想哭就哭吧，别憋着。 (Xiǎng kū jiù kū ba, bié biēzhe.) — \"If you feel like crying, go ahead — don't hold it in\". This belongs to Comforting Someone Who's Down — used to comfort someone who is sad or stressed, offering reassurance and inviting them to share what's bothering them, not this context.\nSimilar chunks:\n- 别难过了，一切都会好起来的。 (Bié nánguò le, yíqiè dōu huì hǎo qǐlái de.)\n- 别给自己太大压力。 (Bié gěi zìjǐ tài dà yālì.)\n- 有什么烦心事，跟我说说。 (Yǒu shénme fánxīn shì, gēn wǒ shuōshuo.)\n\n✗ 这段时间辛苦你了。 (Zhè duàn shíjiān xīnkǔ nǐ le.) — \"You've been through a lot lately\". This belongs to Offering Condolences — used to express condolences or sympathy after someone has experienced a loss or hardship, not this context.\nSimilar chunks:\n- 我能理解你的感受。 (Wǒ néng lǐjiě nǐ de gǎnshòu.)\n- 节哀顺变。 (Jié'āi shùnbiàn.)\n- 听到这个消息，我很难过。 (Tīngdào zhège xiāoxi, wǒ hěn nánguò.)\n\n✗ 听到这个消息，我很难过。 (Tīngdào zhège xiāoxi, wǒ hěn nánguò.) — \"I was so sorry to hear this news\". This belongs to Offering Condolences — used to express condolences or sympathy after someone has experienced a loss or hardship, not this context.\nSimilar chunks:\n- 我能理解你的感受。 (Wǒ néng lǐjiě nǐ de gǎnshòu.)\n- 节哀顺变。 (Jié'āi shùnbiàn.)\n- 这段时间辛苦你了。 (Zhè duàn shíjiān xīnkǔ nǐ le.)\n\n✓ Correct — 你已经做得很不错了。 (Nǐ yǐjīng zuò de hěn búcuò le.) — \"You've already done really well\". This is a chunk for Encouraging Someone to Keep Trying: used to lift someone's spirits after a setback and encourage them to keep trying.\nSimilar chunks:\n- 再坚持一下，就快到了。 (Zài jiānchí yíxià, jiù kuài dào le.)\n- 失败是成功之母嘛。 (Shībài shì chénggōng zhī mǔ ma.)\n- 别灰心，下次一定更好。 (Bié huīxīn, xiàcì yídìng gèng hǎo.)"
+    },
+    {
+      "id": 10,
+      "ka": "social-culture",
+      "kaName": "Social & Culture",
+      "question": "A friend just fell short of a goal and feels discouraged, and you want to lift their spirits and push them to keep going. Which chunk fits best?",
+      "options": {
+        "A": "别怕，有什么事我们一起面对。 (Bié pà, yǒu shénme shì wǒmen yìqǐ miànduì.)",
+        "B": "这是你应得的。 (Zhè shì nǐ yīng dé de.)",
+        "C": "啊，怎么会这样。 (À, zěnme huì zhèyàng.)",
+        "D": "别灰心，下次一定更好。 (Bié huīxīn, xiàcì yídìng gèng hǎo.)"
+      },
+      "correct": "D",
+      "explanation": "✗ 别怕，有什么事我们一起面对。 (Bié pà, yǒu shénme shì wǒmen yìqǐ miànduì.) — \"Don't be afraid, whatever happens we'll face it together\". This belongs to Encouraging Someone Facing a Challenge — used to encourage someone before they face a difficult task or challenge, offering reassurance and support, not this context.\nSimilar chunks:\n- 慢慢来，别着急。 (Mànmàn lái, bié zháojí.)\n- 你一定可以的，加油。 (Nǐ yídìng kěyǐ de, jiāyóu.)\n- 相信自己，你比想象中厉害。 (Xiāngxìn zìjǐ, nǐ bǐ xiǎngxiàng zhōng lìhai.)\n\n✗ 这是你应得的。 (Zhè shì nǐ yīng dé de.) — \"You deserve this\". This belongs to Celebrating Good News — used to react to good news with warm congratulations and shared happiness, not this context.\nSimilar chunks:\n- 真替你高兴。 (Zhēn tì nǐ gāoxìng.)\n- 太棒了，你付出的努力没有白费。 (Tài bàng le, nǐ fùchū de nǔlì méiyǒu báifèi.)\n- 恭喜恭喜，太好了！ (Gōngxǐ gōngxǐ, tài hǎo le!)\n\n✗ 啊，怎么会这样。 (À, zěnme huì zhèyàng.) — \"Oh no, how could this happen\". This belongs to Reacting to Bad News — used as a natural reaction to unexpected or upsetting news, often followed by an offer to help, not this context.\nSimilar chunks:\n- 需要帮忙的话随时找我。 (Xūyào bāngmáng dehuà suíshí zhǎo wǒ.)\n- 真的假的，这也太突然了。 (Zhēn de jiǎ de, zhè yě tài tūrán le.)\n\n✓ Correct — 别灰心，下次一定更好。 (Bié huīxīn, xiàcì yídìng gèng hǎo.) — \"Don't lose heart, next time will definitely be better\". This is a chunk for Encouraging Someone to Keep Trying: used to lift someone's spirits after a setback and encourage them to keep trying.\nSimilar chunks:\n- 你已经做得很不错了。 (Nǐ yǐjīng zuò de hěn búcuò le.)\n- 再坚持一下，就快到了。 (Zài jiānchí yíxià, jiù kuài dào le.)\n- 失败是成功之母嘛。 (Shībài shì chénggōng zhī mǔ ma.)"
+    },
+    {
+      "id": 11,
+      "ka": "social-culture",
+      "kaName": "Social & Culture",
+      "question": "A friend has just told you some shocking or upsetting news, and you want to react naturally and offer help. Which chunk fits best?",
+      "options": {
+        "A": "需要帮忙的话随时找我。 (Xūyào bāngmáng dehuà suíshí zhǎo wǒ.)",
+        "B": "失败是成功之母嘛。 (Shībài shì chénggōng zhī mǔ ma.)",
+        "C": "你一定可以的，加油。 (Nǐ yídìng kěyǐ de, jiāyóu.)",
+        "D": "别难过了，一切都会好起来的。 (Bié nánguò le, yíqiè dōu huì hǎo qǐlái de.)"
+      },
+      "correct": "A",
+      "explanation": "✓ Correct — 需要帮忙的话随时找我。 (Xūyào bāngmáng dehuà suíshí zhǎo wǒ.) — \"If you need any help, just come find me anytime\". This is a chunk for Reacting to Bad News: used as a natural reaction to unexpected or upsetting news, often followed by an offer to help.\nSimilar chunks:\n- 啊，怎么会这样。 (À, zěnme huì zhèyàng.)\n- 真的假的，这也太突然了。 (Zhēn de jiǎ de, zhè yě tài tūrán le.)\n\n✗ 失败是成功之母嘛。 (Shībài shì chénggōng zhī mǔ ma.) — \"Failure is the mother of success, after all\". This belongs to Encouraging Someone to Keep Trying — used to lift someone's spirits after a setback and encourage them to keep trying, not this context.\nSimilar chunks:\n- 再坚持一下，就快到了。 (Zài jiānchí yíxià, jiù kuài dào le.)\n- 别灰心，下次一定更好。 (Bié huīxīn, xiàcì yídìng gèng hǎo.)\n- 你已经做得很不错了。 (Nǐ yǐjīng zuò de hěn búcuò le.)\n\n✗ 你一定可以的，加油。 (Nǐ yídìng kěyǐ de, jiāyóu.) — \"You've got this, go for it\". This belongs to Encouraging Someone Facing a Challenge — used to encourage someone before they face a difficult task or challenge, offering reassurance and support, not this context.\nSimilar chunks:\n- 相信自己，你比想象中厉害。 (Xiāngxìn zìjǐ, nǐ bǐ xiǎngxiàng zhōng lìhai.)\n- 慢慢来，别着急。 (Mànmàn lái, bié zháojí.)\n- 别怕，有什么事我们一起面对。 (Bié pà, yǒu shénme shì wǒmen yìqǐ miànduì.)\n\n✗ 别难过了，一切都会好起来的。 (Bié nánguò le, yíqiè dōu huì hǎo qǐlái de.) — \"Don't be sad, everything will be okay\". This belongs to Comforting Someone Who's Down — used to comfort someone who is sad or stressed, offering reassurance and inviting them to share what's bothering them, not this context.\nSimilar chunks:\n- 有什么烦心事，跟我说说。 (Yǒu shénme fánxīn shì, gēn wǒ shuōshuo.)\n- 想哭就哭吧，别憋着。 (Xiǎng kū jiù kū ba, bié biēzhe.)\n- 别给自己太大压力。 (Bié gěi zìjǐ tài dà yālì.)"
+    },
+    {
+      "id": 12,
+      "ka": "social-culture",
+      "kaName": "Social & Culture",
+      "question": "A friend has just told you some shocking or upsetting news, and you want to react naturally and offer help. Which chunk fits best?",
+      "options": {
+        "A": "恭喜恭喜，太好了！ (Gōngxǐ gōngxǐ, tài hǎo le!)",
+        "B": "我能理解你的感受。 (Wǒ néng lǐjiě nǐ de gǎnshòu.)",
+        "C": "这段时间辛苦你了。 (Zhè duàn shíjiān xīnkǔ nǐ le.)",
+        "D": "啊，怎么会这样。 (À, zěnme huì zhèyàng.)"
+      },
+      "correct": "D",
+      "explanation": "✗ 恭喜恭喜，太好了！ (Gōngxǐ gōngxǐ, tài hǎo le!) — \"Congratulations, that's wonderful!\". This belongs to Celebrating Good News — used to react to good news with warm congratulations and shared happiness, not this context.\nSimilar chunks:\n- 太棒了，你付出的努力没有白费。 (Tài bàng le, nǐ fùchū de nǔlì méiyǒu báifèi.)\n- 这是你应得的。 (Zhè shì nǐ yīng dé de.)\n- 真替你高兴。 (Zhēn tì nǐ gāoxìng.)\n\n✗ 我能理解你的感受。 (Wǒ néng lǐjiě nǐ de gǎnshòu.) — \"I can understand how you feel\". This belongs to Offering Condolences — used to express condolences or sympathy after someone has experienced a loss or hardship, not this context.\nSimilar chunks:\n- 听到这个消息，我很难过。 (Tīngdào zhège xiāoxi, wǒ hěn nánguò.)\n- 节哀顺变。 (Jié'āi shùnbiàn.)\n- 这段时间辛苦你了。 (Zhè duàn shíjiān xīnkǔ nǐ le.)\n\n✗ 这段时间辛苦你了。 (Zhè duàn shíjiān xīnkǔ nǐ le.) — \"You've been through a lot lately\". This belongs to Offering Condolences — used to express condolences or sympathy after someone has experienced a loss or hardship, not this context.\nSimilar chunks:\n- 节哀顺变。 (Jié'āi shùnbiàn.)\n- 我能理解你的感受。 (Wǒ néng lǐjiě nǐ de gǎnshòu.)\n- 听到这个消息，我很难过。 (Tīngdào zhège xiāoxi, wǒ hěn nánguò.)\n\n✓ Correct — 啊，怎么会这样。 (À, zěnme huì zhèyàng.) — \"Oh no, how could this happen\". This is a chunk for Reacting to Bad News: used as a natural reaction to unexpected or upsetting news, often followed by an offer to help.\nSimilar chunks:\n- 需要帮忙的话随时找我。 (Xūyào bāngmáng dehuà suíshí zhǎo wǒ.)\n- 真的假的，这也太突然了。 (Zhēn de jiǎ de, zhè yě tài tūrán le.)"
+    }
+  ]
+}

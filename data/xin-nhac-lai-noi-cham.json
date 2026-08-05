@@ -1,0 +1,202 @@
+{
+  "examId": "xin-nhac-lai-noi-cham",
+  "title": "Asking Someone to Repeat or Slow Down",
+  "questions": [
+    {
+      "id": 1,
+      "ka": "improvising",
+      "kaName": "Improvising When Stuck",
+      "question": "You're chatting casually with a friend and simply didn't catch what they said, so you ask them to say it again in a relaxed, informal way. Which chunk fits best?",
+      "options": {
+        "A": "不好意思，我没听懂。 (Bù hǎoyìsi, wǒ méi tīngdǒng.)",
+        "B": "能不能打字给我看？ (Néng bu néng dǎzì gěi wǒ kàn?)",
+        "C": "啊？你说什么？ (À? Nǐ shuō shénme?)",
+        "D": "你的意思是……，对吗？ (Nǐ de yìsi shì..., duì ma?)"
+      },
+      "correct": "C",
+      "explanation": "✗ 不好意思，我没听懂。 (Bù hǎoyìsi, wǒ méi tīngdǒng.) — \"Sorry, I didn't understand\". This belongs to Admitting You Didn't Understand — used to openly admit that something wasn't understood, rather than pretending to follow along, not this context.\nSimilar chunks:\n- 这句话我没听明白。 (Zhè jù huà wǒ méi tīng míngbai.)\n- 我中文不太好，没完全听懂。 (Wǒ Zhōngwén bú tài hǎo, méi wánquán tīngdǒng.)\n- 你说得有点快，我跟不上。 (Nǐ shuō de yǒudiǎn kuài, wǒ gēn bu shàng.)\n\n✗ 能不能打字给我看？ (Néng bu néng dǎzì gěi wǒ kàn?) — \"Could you type it out so I can see it?\". This belongs to Requesting Written Form — used to ask for a word in written, typed, or pinyin form instead of relying on hearing it, not this context.\nSimilar chunks:\n- 可以帮我写下来吗？ (Kěyǐ bāng wǒ xiěxiàlái ma?)\n- 能告诉我拼音吗？ (Néng gàosu wǒ pīnyīn ma?)\n- 这个字怎么写？可以写给我看看吗？ (Zhège zì zěnme xiě? Kěyǐ xiě gěi wǒ kànkan ma?)\n\n✓ Correct — 啊？你说什么？ (À? Nǐ shuō shénme?) — \"Huh? What did you say?\". This is a chunk for Casual Repeat Request: used in casual settings to informally ask someone to repeat what they said.\nSimilar chunks:\n- 你刚才说什么？我没听清。 (Nǐ gāngcái shuō shénme? Wǒ méi tīng qīng.)\n- 啥？再说一次。 (Shá? Zài shuō yí cì.)\n- 再说一遍？ (Zài shuō yí biàn?)\n\n✗ 你的意思是……，对吗？ (Nǐ de yìsi shì..., duì ma?) — \"You mean..., right?\". This belongs to Confirming What You Heard — used to repeat back what was just heard and confirm the interpretation is correct, not this context.\nSimilar chunks:\n- 我确认一下，你刚才说的是……？ (Wǒ quèrèn yíxià, nǐ gāngcái shuō de shì...?)\n- 我理解得对不对，你是说……？ (Wǒ lǐjiě de duì bu duì, nǐ shì shuō...?)\n- 所以你的意思是……，是这样吗？ (Suǒyǐ nǐ de yìsi shì..., shì zhèyàng ma?)"
+    },
+    {
+      "id": 2,
+      "ka": "improvising",
+      "kaName": "Improvising When Stuck",
+      "question": "You're chatting casually with a friend and simply didn't catch what they said, so you ask them to say it again in a relaxed, informal way. Which chunk fits best?",
+      "options": {
+        "A": "这个字怎么写？可以写给我看看吗？ (Zhège zì zěnme xiě? Kěyǐ xiě gěi wǒ kànkan ma?)",
+        "B": "请您说得慢一些，谢谢。 (Qǐng nín shuō de màn yìxiē, xièxie.)",
+        "C": "再说一遍？ (Zài shuō yí biàn?)",
+        "D": "可以麻烦您重复一下吗？ (Kěyǐ máfan nín chóngfù yíxià ma?)"
+      },
+      "correct": "C",
+      "explanation": "✗ 这个字怎么写？可以写给我看看吗？ (Zhège zì zěnme xiě? Kěyǐ xiě gěi wǒ kànkan ma?) — \"How do you write this character? Could you write it out for me?\". This belongs to Requesting Written Form — used to ask for a word in written, typed, or pinyin form instead of relying on hearing it, not this context.\nSimilar chunks:\n- 可以帮我写下来吗？ (Kěyǐ bāng wǒ xiěxiàlái ma?)\n- 能告诉我拼音吗？ (Néng gàosu wǒ pīnyīn ma?)\n- 能不能打字给我看？ (Néng bu néng dǎzì gěi wǒ kàn?)\n\n✗ 请您说得慢一些，谢谢。 (Qǐng nín shuō de màn yìxiē, xièxie.) — \"Please speak a little more slowly, thank you\". This belongs to Asking Someone to Slow Down — used to ask someone to slow down their speech so you can follow along, not this context.\nSimilar chunks:\n- 你能说慢一点吗？ (Nǐ néng shuō màn yìdiǎn ma?)\n- 麻烦说慢一点，我听力不太好。 (Máfan shuō màn yìdiǎn, wǒ tīnglì bú tài hǎo.)\n- 可以再慢一点吗？我在学中文。 (Kěyǐ zài màn yìdiǎn ma? Wǒ zài xué Zhōngwén.)\n\n✓ Correct — 再说一遍？ (Zài shuō yí biàn?) — \"Say that again?\". This is a chunk for Casual Repeat Request: used in casual settings to informally ask someone to repeat what they said.\nSimilar chunks:\n- 啥？再说一次。 (Shá? Zài shuō yí cì.)\n- 你刚才说什么？我没听清。 (Nǐ gāngcái shuō shénme? Wǒ méi tīng qīng.)\n- 啊？你说什么？ (À? Nǐ shuō shénme?)\n\n✗ 可以麻烦您重复一下吗？ (Kěyǐ máfan nín chóngfù yíxià ma?) — \"Would you mind repeating that, please?\". This belongs to Polite Repeat Request — used in formal or polite contexts to respectfully ask someone to repeat what they said, not this context.\nSimilar chunks:\n- 不好意思，您刚才说的是……？ (Bù hǎoyìsi, nín gāngcái shuō de shì...?)\n- 不好意思，您能再说一遍吗？ (Bù hǎoyìsi, nín néng zài shuō yí biàn ma?)\n- 抱歉，我没听清楚，麻烦您再讲一次。 (Bàoqiàn, wǒ méi tīng qīngchu, máfan nín zài jiǎng yí cì.)"
+    },
+    {
+      "id": 3,
+      "ka": "improvising",
+      "kaName": "Improvising When Stuck",
+      "question": "You're speaking with someone in a formal or professional setting and missed part of what they said, so you need a respectful way to ask them to repeat it. Which chunk fits best?",
+      "options": {
+        "A": "可以麻烦您重复一下吗？ (Kěyǐ máfan nín chóngfù yíxià ma?)",
+        "B": "我理解得对不对，你是说……？ (Wǒ lǐjiě de duì bu duì, nǐ shì shuō...?)",
+        "C": "能告诉我拼音吗？ (Néng gàosu wǒ pīnyīn ma?)",
+        "D": "你的意思是……，对吗？ (Nǐ de yìsi shì..., duì ma?)"
+      },
+      "correct": "A",
+      "explanation": "✓ Correct — 可以麻烦您重复一下吗？ (Kěyǐ máfan nín chóngfù yíxià ma?) — \"Would you mind repeating that, please?\". This is a chunk for Polite Repeat Request: used in formal or polite contexts to respectfully ask someone to repeat what they said.\nSimilar chunks:\n- 不好意思，您刚才说的是……？ (Bù hǎoyìsi, nín gāngcái shuō de shì...?)\n- 抱歉，我没听清楚，麻烦您再讲一次。 (Bàoqiàn, wǒ méi tīng qīngchu, máfan nín zài jiǎng yí cì.)\n- 不好意思，您能再说一遍吗？ (Bù hǎoyìsi, nín néng zài shuō yí biàn ma?)\n\n✗ 我理解得对不对，你是说……？ (Wǒ lǐjiě de duì bu duì, nǐ shì shuō...?) — \"Did I understand correctly — you're saying...?\". This belongs to Confirming What You Heard — used to repeat back what was just heard and confirm the interpretation is correct, not this context.\nSimilar chunks:\n- 你的意思是……，对吗？ (Nǐ de yìsi shì..., duì ma?)\n- 我确认一下，你刚才说的是……？ (Wǒ quèrèn yíxià, nǐ gāngcái shuō de shì...?)\n- 所以你的意思是……，是这样吗？ (Suǒyǐ nǐ de yìsi shì..., shì zhèyàng ma?)\n\n✗ 能告诉我拼音吗？ (Néng gàosu wǒ pīnyīn ma?) — \"Could you tell me the pinyin?\". This belongs to Requesting Written Form — used to ask for a word in written, typed, or pinyin form instead of relying on hearing it, not this context.\nSimilar chunks:\n- 这个字怎么写？可以写给我看看吗？ (Zhège zì zěnme xiě? Kěyǐ xiě gěi wǒ kànkan ma?)\n- 能不能打字给我看？ (Néng bu néng dǎzì gěi wǒ kàn?)\n- 可以帮我写下来吗？ (Kěyǐ bāng wǒ xiěxiàlái ma?)\n\n✗ 你的意思是……，对吗？ (Nǐ de yìsi shì..., duì ma?) — \"You mean..., right?\". This belongs to Confirming What You Heard — used to repeat back what was just heard and confirm the interpretation is correct, not this context.\nSimilar chunks:\n- 所以你的意思是……，是这样吗？ (Suǒyǐ nǐ de yìsi shì..., shì zhèyàng ma?)\n- 我确认一下，你刚才说的是……？ (Wǒ quèrèn yíxià, nǐ gāngcái shuō de shì...?)\n- 我理解得对不对，你是说……？ (Wǒ lǐjiě de duì bu duì, nǐ shì shuō...?)"
+    },
+    {
+      "id": 4,
+      "ka": "improvising",
+      "kaName": "Improvising When Stuck",
+      "question": "You're speaking with someone in a formal or professional setting and missed part of what they said, so you need a respectful way to ask them to repeat it. Which chunk fits best?",
+      "options": {
+        "A": "不好意思，您刚才说的是……？ (Bù hǎoyìsi, nín gāngcái shuō de shì...?)",
+        "B": "你能说慢一点吗？ (Nǐ néng shuō màn yìdiǎn ma?)",
+        "C": "能举个例子吗？ (Néng jǔ ge lìzi ma?)",
+        "D": "能不能打字给我看？ (Néng bu néng dǎzì gěi wǒ kàn?)"
+      },
+      "correct": "A",
+      "explanation": "✓ Correct — 不好意思，您刚才说的是……？ (Bù hǎoyìsi, nín gāngcái shuō de shì...?) — \"Excuse me, what you just said was...?\". This is a chunk for Polite Repeat Request: used in formal or polite contexts to respectfully ask someone to repeat what they said.\nSimilar chunks:\n- 抱歉，我没听清楚，麻烦您再讲一次。 (Bàoqiàn, wǒ méi tīng qīngchu, máfan nín zài jiǎng yí cì.)\n- 不好意思，您能再说一遍吗？ (Bù hǎoyìsi, nín néng zài shuō yí biàn ma?)\n- 可以麻烦您重复一下吗？ (Kěyǐ máfan nín chóngfù yíxià ma?)\n\n✗ 你能说慢一点吗？ (Nǐ néng shuō màn yìdiǎn ma?) — \"Could you speak a bit slower?\". This belongs to Asking Someone to Slow Down — used to ask someone to slow down their speech so you can follow along, not this context.\nSimilar chunks:\n- 可以再慢一点吗？我在学中文。 (Kěyǐ zài màn yìdiǎn ma? Wǒ zài xué Zhōngwén.)\n- 麻烦说慢一点，我听力不太好。 (Máfan shuō màn yìdiǎn, wǒ tīnglì bú tài hǎo.)\n- 请您说得慢一些，谢谢。 (Qǐng nín shuō de màn yìxiē, xièxie.)\n\n✗ 能举个例子吗？ (Néng jǔ ge lìzi ma?) — \"Could you give me an example?\". This belongs to Requesting a Different Explanation — used to ask for the same idea to be explained again in a simpler or different way, not this context.\nSimilar chunks:\n- 能不能换一种说法解释一下？ (Néng bu néng huàn yì zhǒng shuōfǎ jiěshì yíxià?)\n- 用简单一点的词跟我说可以吗？ (Yòng jiǎndān yìdiǎn de cí gēn wǒ shuō kěyǐ ma?)\n- 可以用英文再解释一遍吗？ (Kěyǐ yòng Yīngwén zài jiěshì yí biàn ma?)\n\n✗ 能不能打字给我看？ (Néng bu néng dǎzì gěi wǒ kàn?) — \"Could you type it out so I can see it?\". This belongs to Requesting Written Form — used to ask for a word in written, typed, or pinyin form instead of relying on hearing it, not this context.\nSimilar chunks:\n- 可以帮我写下来吗？ (Kěyǐ bāng wǒ xiěxiàlái ma?)\n- 这个字怎么写？可以写给我看看吗？ (Zhège zì zěnme xiě? Kěyǐ xiě gěi wǒ kànkan ma?)\n- 能告诉我拼音吗？ (Néng gàosu wǒ pīnyīn ma?)"
+    },
+    {
+      "id": 5,
+      "ka": "improvising",
+      "kaName": "Improvising When Stuck",
+      "question": "The other person is speaking too fast for you to follow, so you ask them directly to slow down. Which chunk fits best?",
+      "options": {
+        "A": "能告诉我拼音吗？ (Néng gàosu wǒ pīnyīn ma?)",
+        "B": "这句话我没听明白。 (Zhè jù huà wǒ méi tīng míngbai.)",
+        "C": "你能说慢一点吗？ (Nǐ néng shuō màn yìdiǎn ma?)",
+        "D": "可以麻烦您重复一下吗？ (Kěyǐ máfan nín chóngfù yíxià ma?)"
+      },
+      "correct": "C",
+      "explanation": "✗ 能告诉我拼音吗？ (Néng gàosu wǒ pīnyīn ma?) — \"Could you tell me the pinyin?\". This belongs to Requesting Written Form — used to ask for a word in written, typed, or pinyin form instead of relying on hearing it, not this context.\nSimilar chunks:\n- 可以帮我写下来吗？ (Kěyǐ bāng wǒ xiěxiàlái ma?)\n- 这个字怎么写？可以写给我看看吗？ (Zhège zì zěnme xiě? Kěyǐ xiě gěi wǒ kànkan ma?)\n- 能不能打字给我看？ (Néng bu néng dǎzì gěi wǒ kàn?)\n\n✗ 这句话我没听明白。 (Zhè jù huà wǒ méi tīng míngbai.) — \"I didn't understand that sentence\". This belongs to Admitting You Didn't Understand — used to openly admit that something wasn't understood, rather than pretending to follow along, not this context.\nSimilar chunks:\n- 我中文不太好，没完全听懂。 (Wǒ Zhōngwén bú tài hǎo, méi wánquán tīngdǒng.)\n- 你说得有点快，我跟不上。 (Nǐ shuō de yǒudiǎn kuài, wǒ gēn bu shàng.)\n- 不好意思，我没听懂。 (Bù hǎoyìsi, wǒ méi tīngdǒng.)\n\n✓ Correct — 你能说慢一点吗？ (Nǐ néng shuō màn yìdiǎn ma?) — \"Could you speak a bit slower?\". This is a chunk for Asking Someone to Slow Down: used to ask someone to slow down their speech so you can follow along.\nSimilar chunks:\n- 可以再慢一点吗？我在学中文。 (Kěyǐ zài màn yìdiǎn ma? Wǒ zài xué Zhōngwén.)\n- 请您说得慢一些，谢谢。 (Qǐng nín shuō de màn yìxiē, xièxie.)\n- 麻烦说慢一点，我听力不太好。 (Máfan shuō màn yìdiǎn, wǒ tīnglì bú tài hǎo.)\n\n✗ 可以麻烦您重复一下吗？ (Kěyǐ máfan nín chóngfù yíxià ma?) — \"Would you mind repeating that, please?\". This belongs to Polite Repeat Request — used in formal or polite contexts to respectfully ask someone to repeat what they said, not this context.\nSimilar chunks:\n- 不好意思，您刚才说的是……？ (Bù hǎoyìsi, nín gāngcái shuō de shì...?)\n- 抱歉，我没听清楚，麻烦您再讲一次。 (Bàoqiàn, wǒ méi tīng qīngchu, máfan nín zài jiǎng yí cì.)\n- 不好意思，您能再说一遍吗？ (Bù hǎoyìsi, nín néng zài shuō yí biàn ma?)"
+    },
+    {
+      "id": 6,
+      "ka": "improvising",
+      "kaName": "Improvising When Stuck",
+      "question": "The other person is speaking too fast for you to follow, so you ask them directly to slow down. Which chunk fits best?",
+      "options": {
+        "A": "你刚才说什么？我没听清。 (Nǐ gāngcái shuō shénme? Wǒ méi tīng qīng.)",
+        "B": "不好意思，您刚才说的是……？ (Bù hǎoyìsi, nín gāngcái shuō de shì...?)",
+        "C": "再说一遍？ (Zài shuō yí biàn?)",
+        "D": "麻烦说慢一点，我听力不太好。 (Máfan shuō màn yìdiǎn, wǒ tīnglì bú tài hǎo.)"
+      },
+      "correct": "D",
+      "explanation": "✗ 你刚才说什么？我没听清。 (Nǐ gāngcái shuō shénme? Wǒ méi tīng qīng.) — \"What did you just say? I didn't catch it\". This belongs to Casual Repeat Request — used in casual settings to informally ask someone to repeat what they said, not this context.\nSimilar chunks:\n- 再说一遍？ (Zài shuō yí biàn?)\n- 啊？你说什么？ (À? Nǐ shuō shénme?)\n- 啥？再说一次。 (Shá? Zài shuō yí cì.)\n\n✗ 不好意思，您刚才说的是……？ (Bù hǎoyìsi, nín gāngcái shuō de shì...?) — \"Excuse me, what you just said was...?\". This belongs to Polite Repeat Request — used in formal or polite contexts to respectfully ask someone to repeat what they said, not this context.\nSimilar chunks:\n- 抱歉，我没听清楚，麻烦您再讲一次。 (Bàoqiàn, wǒ méi tīng qīngchu, máfan nín zài jiǎng yí cì.)\n- 不好意思，您能再说一遍吗？ (Bù hǎoyìsi, nín néng zài shuō yí biàn ma?)\n- 可以麻烦您重复一下吗？ (Kěyǐ máfan nín chóngfù yíxià ma?)\n\n✗ 再说一遍？ (Zài shuō yí biàn?) — \"Say that again?\". This belongs to Casual Repeat Request — used in casual settings to informally ask someone to repeat what they said, not this context.\nSimilar chunks:\n- 你刚才说什么？我没听清。 (Nǐ gāngcái shuō shénme? Wǒ méi tīng qīng.)\n- 啥？再说一次。 (Shá? Zài shuō yí cì.)\n- 啊？你说什么？ (À? Nǐ shuō shénme?)\n\n✓ Correct — 麻烦说慢一点，我听力不太好。 (Máfan shuō màn yìdiǎn, wǒ tīnglì bú tài hǎo.) — \"Please speak a bit slower, my listening isn't very good\". This is a chunk for Asking Someone to Slow Down: used to ask someone to slow down their speech so you can follow along.\nSimilar chunks:\n- 可以再慢一点吗？我在学中文。 (Kěyǐ zài màn yìdiǎn ma? Wǒ zài xué Zhōngwén.)\n- 你能说慢一点吗？ (Nǐ néng shuō màn yìdiǎn ma?)\n- 请您说得慢一些，谢谢。 (Qǐng nín shuō de màn yìxiē, xièxie.)"
+    },
+    {
+      "id": 7,
+      "ka": "improvising",
+      "kaName": "Improvising When Stuck",
+      "question": "Hearing the word clearly isn't enough, so you ask the other person to write it down, type it out, or give you the pinyin instead. Which chunk fits best?",
+      "options": {
+        "A": "能不能打字给我看？ (Néng bu néng dǎzì gěi wǒ kàn?)",
+        "B": "抱歉，我没听清楚，麻烦您再讲一次。 (Bàoqiàn, wǒ méi tīng qīngchu, máfan nín zài jiǎng yí cì.)",
+        "C": "我理解得对不对，你是说……？ (Wǒ lǐjiě de duì bu duì, nǐ shì shuō...?)",
+        "D": "不好意思，您能再说一遍吗？ (Bù hǎoyìsi, nín néng zài shuō yí biàn ma?)"
+      },
+      "correct": "A",
+      "explanation": "✓ Correct — 能不能打字给我看？ (Néng bu néng dǎzì gěi wǒ kàn?) — \"Could you type it out so I can see it?\". This is a chunk for Requesting Written Form: used to ask for a word in written, typed, or pinyin form instead of relying on hearing it.\nSimilar chunks:\n- 能告诉我拼音吗？ (Néng gàosu wǒ pīnyīn ma?)\n- 可以帮我写下来吗？ (Kěyǐ bāng wǒ xiěxiàlái ma?)\n- 这个字怎么写？可以写给我看看吗？ (Zhège zì zěnme xiě? Kěyǐ xiě gěi wǒ kànkan ma?)\n\n✗ 抱歉，我没听清楚，麻烦您再讲一次。 (Bàoqiàn, wǒ méi tīng qīngchu, máfan nín zài jiǎng yí cì.) — \"Sorry, I didn't quite catch that — would you mind saying it once more?\". This belongs to Polite Repeat Request — used in formal or polite contexts to respectfully ask someone to repeat what they said, not this context.\nSimilar chunks:\n- 可以麻烦您重复一下吗？ (Kěyǐ máfan nín chóngfù yíxià ma?)\n- 不好意思，您能再说一遍吗？ (Bù hǎoyìsi, nín néng zài shuō yí biàn ma?)\n- 不好意思，您刚才说的是……？ (Bù hǎoyìsi, nín gāngcái shuō de shì...?)\n\n✗ 我理解得对不对，你是说……？ (Wǒ lǐjiě de duì bu duì, nǐ shì shuō...?) — \"Did I understand correctly — you're saying...?\". This belongs to Confirming What You Heard — used to repeat back what was just heard and confirm the interpretation is correct, not this context.\nSimilar chunks:\n- 我确认一下，你刚才说的是……？ (Wǒ quèrèn yíxià, nǐ gāngcái shuō de shì...?)\n- 所以你的意思是……，是这样吗？ (Suǒyǐ nǐ de yìsi shì..., shì zhèyàng ma?)\n- 你的意思是……，对吗？ (Nǐ de yìsi shì..., duì ma?)\n\n✗ 不好意思，您能再说一遍吗？ (Bù hǎoyìsi, nín néng zài shuō yí biàn ma?) — \"Excuse me, could you say that again?\". This belongs to Polite Repeat Request — used in formal or polite contexts to respectfully ask someone to repeat what they said, not this context.\nSimilar chunks:\n- 抱歉，我没听清楚，麻烦您再讲一次。 (Bàoqiàn, wǒ méi tīng qīngchu, máfan nín zài jiǎng yí cì.)\n- 可以麻烦您重复一下吗？ (Kěyǐ máfan nín chóngfù yíxià ma?)\n- 不好意思，您刚才说的是……？ (Bù hǎoyìsi, nín gāngcái shuō de shì...?)"
+    },
+    {
+      "id": 8,
+      "ka": "improvising",
+      "kaName": "Improvising When Stuck",
+      "question": "Hearing the word clearly isn't enough, so you ask the other person to write it down, type it out, or give you the pinyin instead. Which chunk fits best?",
+      "options": {
+        "A": "你刚才说什么？我没听清。 (Nǐ gāngcái shuō shénme? Wǒ méi tīng qīng.)",
+        "B": "可以帮我写下来吗？ (Kěyǐ bāng wǒ xiěxiàlái ma?)",
+        "C": "我中文不太好，没完全听懂。 (Wǒ Zhōngwén bú tài hǎo, méi wánquán tīngdǒng.)",
+        "D": "用简单一点的词跟我说可以吗？ (Yòng jiǎndān yìdiǎn de cí gēn wǒ shuō kěyǐ ma?)"
+      },
+      "correct": "B",
+      "explanation": "✗ 你刚才说什么？我没听清。 (Nǐ gāngcái shuō shénme? Wǒ méi tīng qīng.) — \"What did you just say? I didn't catch it\". This belongs to Casual Repeat Request — used in casual settings to informally ask someone to repeat what they said, not this context.\nSimilar chunks:\n- 啥？再说一次。 (Shá? Zài shuō yí cì.)\n- 再说一遍？ (Zài shuō yí biàn?)\n- 啊？你说什么？ (À? Nǐ shuō shénme?)\n\n✓ Correct — 可以帮我写下来吗？ (Kěyǐ bāng wǒ xiěxiàlái ma?) — \"Could you write that down for me?\". This is a chunk for Requesting Written Form: used to ask for a word in written, typed, or pinyin form instead of relying on hearing it.\nSimilar chunks:\n- 能告诉我拼音吗？ (Néng gàosu wǒ pīnyīn ma?)\n- 这个字怎么写？可以写给我看看吗？ (Zhège zì zěnme xiě? Kěyǐ xiě gěi wǒ kànkan ma?)\n- 能不能打字给我看？ (Néng bu néng dǎzì gěi wǒ kàn?)\n\n✗ 我中文不太好，没完全听懂。 (Wǒ Zhōngwén bú tài hǎo, méi wánquán tīngdǒng.) — \"My Chinese isn't very good, so I didn't fully catch that\". This belongs to Admitting You Didn't Understand — used to openly admit that something wasn't understood, rather than pretending to follow along, not this context.\nSimilar chunks:\n- 不好意思，我没听懂。 (Bù hǎoyìsi, wǒ méi tīngdǒng.)\n- 你说得有点快，我跟不上。 (Nǐ shuō de yǒudiǎn kuài, wǒ gēn bu shàng.)\n- 这句话我没听明白。 (Zhè jù huà wǒ méi tīng míngbai.)\n\n✗ 用简单一点的词跟我说可以吗？ (Yòng jiǎndān yìdiǎn de cí gēn wǒ shuō kěyǐ ma?) — \"Could you use simpler words to explain it to me?\". This belongs to Requesting a Different Explanation — used to ask for the same idea to be explained again in a simpler or different way, not this context.\nSimilar chunks:\n- 能不能换一种说法解释一下？ (Néng bu néng huàn yì zhǒng shuōfǎ jiěshì yíxià?)\n- 可以用英文再解释一遍吗？ (Kěyǐ yòng Yīngwén zài jiěshì yí biàn ma?)\n- 能举个例子吗？ (Néng jǔ ge lìzi ma?)"
+    },
+    {
+      "id": 9,
+      "ka": "improvising",
+      "kaName": "Improvising When Stuck",
+      "question": "You think you caught what the other person said but want to double-check before moving on, so you repeat it back to them for confirmation. Which chunk fits best?",
+      "options": {
+        "A": "啥？再说一次。 (Shá? Zài shuō yí cì.)",
+        "B": "我确认一下，你刚才说的是……？ (Wǒ quèrèn yíxià, nǐ gāngcái shuō de shì...?)",
+        "C": "可以帮我写下来吗？ (Kěyǐ bāng wǒ xiěxiàlái ma?)",
+        "D": "能不能换一种说法解释一下？ (Néng bu néng huàn yì zhǒng shuōfǎ jiěshì yíxià?)"
+      },
+      "correct": "B",
+      "explanation": "✗ 啥？再说一次。 (Shá? Zài shuō yí cì.) — \"Huh? Say it again\". This belongs to Casual Repeat Request — used in casual settings to informally ask someone to repeat what they said, not this context.\nSimilar chunks:\n- 再说一遍？ (Zài shuō yí biàn?)\n- 啊？你说什么？ (À? Nǐ shuō shénme?)\n- 你刚才说什么？我没听清。 (Nǐ gāngcái shuō shénme? Wǒ méi tīng qīng.)\n\n✓ Correct — 我确认一下，你刚才说的是……？ (Wǒ quèrèn yíxià, nǐ gāngcái shuō de shì...?) — \"Let me just confirm — what you just said was...?\". This is a chunk for Confirming What You Heard: used to repeat back what was just heard and confirm the interpretation is correct.\nSimilar chunks:\n- 我理解得对不对，你是说……？ (Wǒ lǐjiě de duì bu duì, nǐ shì shuō...?)\n- 你的意思是……，对吗？ (Nǐ de yìsi shì..., duì ma?)\n- 所以你的意思是……，是这样吗？ (Suǒyǐ nǐ de yìsi shì..., shì zhèyàng ma?)\n\n✗ 可以帮我写下来吗？ (Kěyǐ bāng wǒ xiěxiàlái ma?) — \"Could you write that down for me?\". This belongs to Requesting Written Form — used to ask for a word in written, typed, or pinyin form instead of relying on hearing it, not this context.\nSimilar chunks:\n- 这个字怎么写？可以写给我看看吗？ (Zhège zì zěnme xiě? Kěyǐ xiě gěi wǒ kànkan ma?)\n- 能不能打字给我看？ (Néng bu néng dǎzì gěi wǒ kàn?)\n- 能告诉我拼音吗？ (Néng gàosu wǒ pīnyīn ma?)\n\n✗ 能不能换一种说法解释一下？ (Néng bu néng huàn yì zhǒng shuōfǎ jiěshì yíxià?) — \"Could you explain that a different way?\". This belongs to Requesting a Different Explanation — used to ask for the same idea to be explained again in a simpler or different way, not this context.\nSimilar chunks:\n- 用简单一点的词跟我说可以吗？ (Yòng jiǎndān yìdiǎn de cí gēn wǒ shuō kěyǐ ma?)\n- 可以用英文再解释一遍吗？ (Kěyǐ yòng Yīngwén zài jiěshì yí biàn ma?)\n- 能举个例子吗？ (Néng jǔ ge lìzi ma?)"
+    },
+    {
+      "id": 10,
+      "ka": "improvising",
+      "kaName": "Improvising When Stuck",
+      "question": "You think you caught what the other person said but want to double-check before moving on, so you repeat it back to them for confirmation. Which chunk fits best?",
+      "options": {
+        "A": "能告诉我拼音吗？ (Néng gàosu wǒ pīnyīn ma?)",
+        "B": "啥？再说一次。 (Shá? Zài shuō yí cì.)",
+        "C": "请您说得慢一些，谢谢。 (Qǐng nín shuō de màn yìxiē, xièxie.)",
+        "D": "我理解得对不对，你是说……？ (Wǒ lǐjiě de duì bu duì, nǐ shì shuō...?)"
+      },
+      "correct": "D",
+      "explanation": "✗ 能告诉我拼音吗？ (Néng gàosu wǒ pīnyīn ma?) — \"Could you tell me the pinyin?\". This belongs to Requesting Written Form — used to ask for a word in written, typed, or pinyin form instead of relying on hearing it, not this context.\nSimilar chunks:\n- 这个字怎么写？可以写给我看看吗？ (Zhège zì zěnme xiě? Kěyǐ xiě gěi wǒ kànkan ma?)\n- 可以帮我写下来吗？ (Kěyǐ bāng wǒ xiěxiàlái ma?)\n- 能不能打字给我看？ (Néng bu néng dǎzì gěi wǒ kàn?)\n\n✗ 啥？再说一次。 (Shá? Zài shuō yí cì.) — \"Huh? Say it again\". This belongs to Casual Repeat Request — used in casual settings to informally ask someone to repeat what they said, not this context.\nSimilar chunks:\n- 啊？你说什么？ (À? Nǐ shuō shénme?)\n- 你刚才说什么？我没听清。 (Nǐ gāngcái shuō shénme? Wǒ méi tīng qīng.)\n- 再说一遍？ (Zài shuō yí biàn?)\n\n✗ 请您说得慢一些，谢谢。 (Qǐng nín shuō de màn yìxiē, xièxie.) — \"Please speak a little more slowly, thank you\". This belongs to Asking Someone to Slow Down — used to ask someone to slow down their speech so you can follow along, not this context.\nSimilar chunks:\n- 麻烦说慢一点，我听力不太好。 (Máfan shuō màn yìdiǎn, wǒ tīnglì bú tài hǎo.)\n- 你能说慢一点吗？ (Nǐ néng shuō màn yìdiǎn ma?)\n- 可以再慢一点吗？我在学中文。 (Kěyǐ zài màn yìdiǎn ma? Wǒ zài xué Zhōngwén.)\n\n✓ Correct — 我理解得对不对，你是说……？ (Wǒ lǐjiě de duì bu duì, nǐ shì shuō...?) — \"Did I understand correctly — you're saying...?\". This is a chunk for Confirming What You Heard: used to repeat back what was just heard and confirm the interpretation is correct.\nSimilar chunks:\n- 你的意思是……，对吗？ (Nǐ de yìsi shì..., duì ma?)\n- 所以你的意思是……，是这样吗？ (Suǒyǐ nǐ de yìsi shì..., shì zhèyàng ma?)\n- 我确认一下，你刚才说的是……？ (Wǒ quèrèn yíxià, nǐ gāngcái shuō de shì...?)"
+    },
+    {
+      "id": 11,
+      "ka": "improvising",
+      "kaName": "Improvising When Stuck",
+      "question": "You genuinely lost track of what was just said and want to be upfront about it rather than nod along and pretend to follow. Which chunk fits best?",
+      "options": {
+        "A": "你的意思是……，对吗？ (Nǐ de yìsi shì..., duì ma?)",
+        "B": "再说一遍？ (Zài shuō yí biàn?)",
+        "C": "能告诉我拼音吗？ (Néng gàosu wǒ pīnyīn ma?)",
+        "D": "不好意思，我没听懂。 (Bù hǎoyìsi, wǒ méi tīngdǒng.)"
+      },
+      "correct": "D",
+      "explanation": "✗ 你的意思是……，对吗？ (Nǐ de yìsi shì..., duì ma?) — \"You mean..., right?\". This belongs to Confirming What You Heard — used to repeat back what was just heard and confirm the interpretation is correct, not this context.\nSimilar chunks:\n- 我理解得对不对，你是说……？ (Wǒ lǐjiě de duì bu duì, nǐ shì shuō...?)\n- 所以你的意思是……，是这样吗？ (Suǒyǐ nǐ de yìsi shì..., shì zhèyàng ma?)\n- 我确认一下，你刚才说的是……？ (Wǒ quèrèn yíxià, nǐ gāngcái shuō de shì...?)\n\n✗ 再说一遍？ (Zài shuō yí biàn?) — \"Say that again?\". This belongs to Casual Repeat Request — used in casual settings to informally ask someone to repeat what they said, not this context.\nSimilar chunks:\n- 啥？再说一次。 (Shá? Zài shuō yí cì.)\n- 你刚才说什么？我没听清。 (Nǐ gāngcái shuō shénme? Wǒ méi tīng qīng.)\n- 啊？你说什么？ (À? Nǐ shuō shénme?)\n\n✗ 能告诉我拼音吗？ (Néng gàosu wǒ pīnyīn ma?) — \"Could you tell me the pinyin?\". This belongs to Requesting Written Form — used to ask for a word in written, typed, or pinyin form instead of relying on hearing it, not this context.\nSimilar chunks:\n- 可以帮我写下来吗？ (Kěyǐ bāng wǒ xiěxiàlái ma?)\n- 能不能打字给我看？ (Néng bu néng dǎzì gěi wǒ kàn?)\n- 这个字怎么写？可以写给我看看吗？ (Zhège zì zěnme xiě? Kěyǐ xiě gěi wǒ kànkan ma?)\n\n✓ Correct — 不好意思，我没听懂。 (Bù hǎoyìsi, wǒ méi tīngdǒng.) — \"Sorry, I didn't understand\". This is a chunk for Admitting You Didn't Understand: used to openly admit that something wasn't understood, rather than pretending to follow along.\nSimilar chunks:\n- 我中文不太好，没完全听懂。 (Wǒ Zhōngwén bú tài hǎo, méi wánquán tīngdǒng.)\n- 这句话我没听明白。 (Zhè jù huà wǒ méi tīng míngbai.)\n- 你说得有点快，我跟不上。 (Nǐ shuō de yǒudiǎn kuài, wǒ gēn bu shàng.)"
+    },
+    {
+      "id": 12,
+      "ka": "improvising",
+      "kaName": "Improvising When Stuck",
+      "question": "You genuinely lost track of what was just said and want to be upfront about it rather than nod along and pretend to follow. Which chunk fits best?",
+      "options": {
+        "A": "可以帮我写下来吗？ (Kěyǐ bāng wǒ xiěxiàlái ma?)",
+        "B": "可以麻烦您重复一下吗？ (Kěyǐ máfan nín chóngfù yíxià ma?)",
+        "C": "这句话我没听明白。 (Zhè jù huà wǒ méi tīng míngbai.)",
+        "D": "我确认一下，你刚才说的是……？ (Wǒ quèrèn yíxià, nǐ gāngcái shuō de shì...?)"
+      },
+      "correct": "C",
+      "explanation": "✗ 可以帮我写下来吗？ (Kěyǐ bāng wǒ xiěxiàlái ma?) — \"Could you write that down for me?\". This belongs to Requesting Written Form — used to ask for a word in written, typed, or pinyin form instead of relying on hearing it, not this context.\nSimilar chunks:\n- 能告诉我拼音吗？ (Néng gàosu wǒ pīnyīn ma?)\n- 能不能打字给我看？ (Néng bu néng dǎzì gěi wǒ kàn?)\n- 这个字怎么写？可以写给我看看吗？ (Zhège zì zěnme xiě? Kěyǐ xiě gěi wǒ kànkan ma?)\n\n✗ 可以麻烦您重复一下吗？ (Kěyǐ máfan nín chóngfù yíxià ma?) — \"Would you mind repeating that, please?\". This belongs to Polite Repeat Request — used in formal or polite contexts to respectfully ask someone to repeat what they said, not this context.\nSimilar chunks:\n- 不好意思，您刚才说的是……？ (Bù hǎoyìsi, nín gāngcái shuō de shì...?)\n- 抱歉，我没听清楚，麻烦您再讲一次。 (Bàoqiàn, wǒ méi tīng qīngchu, máfan nín zài jiǎng yí cì.)\n- 不好意思，您能再说一遍吗？ (Bù hǎoyìsi, nín néng zài shuō yí biàn ma?)\n\n✓ Correct — 这句话我没听明白。 (Zhè jù huà wǒ méi tīng míngbai.) — \"I didn't understand that sentence\". This is a chunk for Admitting You Didn't Understand: used to openly admit that something wasn't understood, rather than pretending to follow along.\nSimilar chunks:\n- 你说得有点快，我跟不上。 (Nǐ shuō de yǒudiǎn kuài, wǒ gēn bu shàng.)\n- 不好意思，我没听懂。 (Bù hǎoyìsi, wǒ méi tīngdǒng.)\n- 我中文不太好，没完全听懂。 (Wǒ Zhōngwén bú tài hǎo, méi wánquán tīngdǒng.)\n\n✗ 我确认一下，你刚才说的是……？ (Wǒ quèrèn yíxià, nǐ gāngcái shuō de shì...?) — \"Let me just confirm — what you just said was...?\". This belongs to Confirming What You Heard — used to repeat back what was just heard and confirm the interpretation is correct, not this context.\nSimilar chunks:\n- 所以你的意思是……，是这样吗？ (Suǒyǐ nǐ de yìsi shì..., shì zhèyàng ma?)\n- 你的意思是……，对吗？ (Nǐ de yìsi shì..., duì ma?)\n- 我理解得对不对，你是说……？ (Wǒ lǐjiě de duì bu duì, nǐ shì shuō...?)"
+    },
+    {
+      "id": 13,
+      "ka": "improvising",
+      "kaName": "Improvising When Stuck",
+      "question": "The explanation you were just given still isn't clicking, so you ask the person to try explaining it in a different, simpler way. Which chunk fits best?",
+      "options": {
+        "A": "这句话我没听明白。 (Zhè jù huà wǒ méi tīng míngbai.)",
+        "B": "能不能打字给我看？ (Néng bu néng dǎzì gěi wǒ kàn?)",
+        "C": "你能说慢一点吗？ (Nǐ néng shuō màn yìdiǎn ma?)",
+        "D": "能不能换一种说法解释一下？ (Néng bu néng huàn yì zhǒng shuōfǎ jiěshì yíxià?)"
+      },
+      "correct": "D",
+      "explanation": "✗ 这句话我没听明白。 (Zhè jù huà wǒ méi tīng míngbai.) — \"I didn't understand that sentence\". This belongs to Admitting You Didn't Understand — used to openly admit that something wasn't understood, rather than pretending to follow along, not this context.\nSimilar chunks:\n- 你说得有点快，我跟不上。 (Nǐ shuō de yǒudiǎn kuài, wǒ gēn bu shàng.)\n- 我中文不太好，没完全听懂。 (Wǒ Zhōngwén bú tài hǎo, méi wánquán tīngdǒng.)\n- 不好意思，我没听懂。 (Bù hǎoyìsi, wǒ méi tīngdǒng.)\n\n✗ 能不能打字给我看？ (Néng bu néng dǎzì gěi wǒ kàn?) — \"Could you type it out so I can see it?\". This belongs to Requesting Written Form — used to ask for a word in written, typed, or pinyin form instead of relying on hearing it, not this context.\nSimilar chunks:\n- 这个字怎么写？可以写给我看看吗？ (Zhège zì zěnme xiě? Kěyǐ xiě gěi wǒ kànkan ma?)\n- 能告诉我拼音吗？ (Néng gàosu wǒ pīnyīn ma?)\n- 可以帮我写下来吗？ (Kěyǐ bāng wǒ xiěxiàlái ma?)\n\n✗ 你能说慢一点吗？ (Nǐ néng shuō màn yìdiǎn ma?) — \"Could you speak a bit slower?\". This belongs to Asking Someone to Slow Down — used to ask someone to slow down their speech so you can follow along, not this context.\nSimilar chunks:\n- 麻烦说慢一点，我听力不太好。 (Máfan shuō màn yìdiǎn, wǒ tīnglì bú tài hǎo.)\n- 可以再慢一点吗？我在学中文。 (Kěyǐ zài màn yìdiǎn ma? Wǒ zài xué Zhōngwén.)\n- 请您说得慢一些，谢谢。 (Qǐng nín shuō de màn yìxiē, xièxie.)\n\n✓ Correct — 能不能换一种说法解释一下？ (Néng bu néng huàn yì zhǒng shuōfǎ jiěshì yíxià?) — \"Could you explain that a different way?\". This is a chunk for Requesting a Different Explanation: used to ask for the same idea to be explained again in a simpler or different way.\nSimilar chunks:\n- 用简单一点的词跟我说可以吗？ (Yòng jiǎndān yìdiǎn de cí gēn wǒ shuō kěyǐ ma?)\n- 可以用英文再解释一遍吗？ (Kěyǐ yòng Yīngwén zài jiěshì yí biàn ma?)\n- 能举个例子吗？ (Néng jǔ ge lìzi ma?)"
+    },
+    {
+      "id": 14,
+      "ka": "improvising",
+      "kaName": "Improvising When Stuck",
+      "question": "The explanation you were just given still isn't clicking, so you ask the person to try explaining it in a different, simpler way. Which chunk fits best?",
+      "options": {
+        "A": "能举个例子吗？ (Néng jǔ ge lìzi ma?)",
+        "B": "我中文不太好，没完全听懂。 (Wǒ Zhōngwén bú tài hǎo, méi wánquán tīngdǒng.)",
+        "C": "麻烦说慢一点，我听力不太好。 (Máfan shuō màn yìdiǎn, wǒ tīnglì bú tài hǎo.)",
+        "D": "不好意思，您刚才说的是……？ (Bù hǎoyìsi, nín gāngcái shuō de shì...?)"
+      },
+      "correct": "A",
+      "explanation": "✓ Correct — 能举个例子吗？ (Néng jǔ ge lìzi ma?) — \"Could you give me an example?\". This is a chunk for Requesting a Different Explanation: used to ask for the same idea to be explained again in a simpler or different way.\nSimilar chunks:\n- 能不能换一种说法解释一下？ (Néng bu néng huàn yì zhǒng shuōfǎ jiěshì yíxià?)\n- 用简单一点的词跟我说可以吗？ (Yòng jiǎndān yìdiǎn de cí gēn wǒ shuō kěyǐ ma?)\n- 可以用英文再解释一遍吗？ (Kěyǐ yòng Yīngwén zài jiěshì yí biàn ma?)\n\n✗ 我中文不太好，没完全听懂。 (Wǒ Zhōngwén bú tài hǎo, méi wánquán tīngdǒng.) — \"My Chinese isn't very good, so I didn't fully catch that\". This belongs to Admitting You Didn't Understand — used to openly admit that something wasn't understood, rather than pretending to follow along, not this context.\nSimilar chunks:\n- 不好意思，我没听懂。 (Bù hǎoyìsi, wǒ méi tīngdǒng.)\n- 你说得有点快，我跟不上。 (Nǐ shuō de yǒudiǎn kuài, wǒ gēn bu shàng.)\n- 这句话我没听明白。 (Zhè jù huà wǒ méi tīng míngbai.)\n\n✗ 麻烦说慢一点，我听力不太好。 (Máfan shuō màn yìdiǎn, wǒ tīnglì bú tài hǎo.) — \"Please speak a bit slower, my listening isn't very good\". This belongs to Asking Someone to Slow Down — used to ask someone to slow down their speech so you can follow along, not this context.\nSimilar chunks:\n- 你能说慢一点吗？ (Nǐ néng shuō màn yìdiǎn ma?)\n- 可以再慢一点吗？我在学中文。 (Kěyǐ zài màn yìdiǎn ma? Wǒ zài xué Zhōngwén.)\n- 请您说得慢一些，谢谢。 (Qǐng nín shuō de màn yìxiē, xièxie.)\n\n✗ 不好意思，您刚才说的是……？ (Bù hǎoyìsi, nín gāngcái shuō de shì...?) — \"Excuse me, what you just said was...?\". This belongs to Polite Repeat Request — used in formal or polite contexts to respectfully ask someone to repeat what they said, not this context.\nSimilar chunks:\n- 抱歉，我没听清楚，麻烦您再讲一次。 (Bàoqiàn, wǒ méi tīng qīngchu, máfan nín zài jiǎng yí cì.)\n- 不好意思，您能再说一遍吗？ (Bù hǎoyìsi, nín néng zài shuō yí biàn ma?)\n- 可以麻烦您重复一下吗？ (Kěyǐ máfan nín chóngfù yíxià ma?)"
+    }
+  ]
+}

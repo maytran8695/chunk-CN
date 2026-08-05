@@ -1,0 +1,174 @@
+{
+  "examId": "moi-moc-tu-choi-the-dien",
+  "title": "Invitations, Polite Refusals & Face-Saving",
+  "questions": [
+    {
+      "id": 1,
+      "ka": "social-culture",
+      "kaName": "Social & Culture",
+      "question": "You're chatting with a friend and want to casually suggest getting together for a meal sometime, in the customary polite way. Which chunk fits best?",
+      "options": {
+        "A": "有空一起吃个饭吧。 (Yǒu kòng yìqǐ chī gè fàn ba.)",
+        "B": "谢谢你的好意，不过今天真不行。 (Xièxie nǐ de hǎoyì, búguò jīntiān zhēn bùxíng.)",
+        "C": "那这次先这样，下次一定补上。 (Nà zhè cì xiān zhèyàng, xiàcì yídìng bǔ shàng.)",
+        "D": "改天我再请你吃饭，好好聚一聚。 (Gǎitiān wǒ zài qǐng nǐ chīfàn, hǎohǎo jù yi jù.)"
+      },
+      "correct": "A",
+      "explanation": "✓ Correct — 有空一起吃个饭吧。 (Yǒu kòng yìqǐ chī gè fàn ba.) — \"Let's grab a meal together sometime when you're free\". This is a chunk for Extending a Polite Invitation: used to issue a friendly, semi-ritual invitation, especially to a meal or gathering, that follows social convention rather than demanding an immediate firm commitment.\nSimilar chunks:\n- 别客气，就跟自己家一样。 (Bié kèqi, jiù gēn zìjǐ jiā yíyàng.)\n- 你一定要来啊，不来我可不高兴了。 (Nǐ yídìng yào lái a, bù lái wǒ kě bù gāoxìng le.)\n- 改天请你吃饭，一定要赏个脸。 (Gǎitiān qǐng nǐ chīfàn, yídìng yào shǎng gè liǎn.)\n\n✗ 谢谢你的好意，不过今天真不行。 (Xièxie nǐ de hǎoyì, búguò jīntiān zhēn bùxíng.) — \"Thanks for the kind offer, but today really doesn't work for me\". This belongs to Politely Declining — used to turn down an invitation gently, softening the refusal so the other person doesn't lose face or feel rejected, not this context.\nSimilar chunks:\n- 心领了，改天再约吧。 (Xīnlǐng le, gǎitiān zài yuē ba.)\n- 下次一定，这次真的有点不方便。 (Xiàcì yídìng, zhè cì zhēnde yǒudiǎn bù fāngbiàn.)\n- 你的心意我领了，饭就不用了。 (Nǐ de xīnyì wǒ lǐng le, fàn jiù búyòng le.)\n\n✗ 那这次先这样，下次一定补上。 (Nà zhè cì xiān zhèyàng, xiàcì yídìng bǔ shàng.) — \"Let's leave it at that for now — I'll definitely make it up to you next time\". This belongs to Promising a Future Invitation — used to promise a future invitation or treat, often to make up for a rushed visit or to keep the relationship warm after declining once, not this context.\nSimilar chunks:\n- 改天我再请你吃饭，好好聚一聚。 (Gǎitiān wǒ zài qǐng nǐ chīfàn, hǎohǎo jù yi jù.)\n- 下次换我请你。 (Xiàcì huàn wǒ qǐng nǐ.)\n\n✗ 改天我再请你吃饭，好好聚一聚。 (Gǎitiān wǒ zài qǐng nǐ chīfàn, hǎohǎo jù yi jù.) — \"I'll treat you to a meal another day so we can properly catch up\". This belongs to Promising a Future Invitation — used to promise a future invitation or treat, often to make up for a rushed visit or to keep the relationship warm after declining once, not this context.\nSimilar chunks:\n- 那这次先这样，下次一定补上。 (Nà zhè cì xiān zhèyàng, xiàcì yídìng bǔ shàng.)\n- 下次换我请你。 (Xiàcì huàn wǒ qǐng nǐ.)"
+    },
+    {
+      "id": 2,
+      "ka": "social-culture",
+      "kaName": "Social & Culture",
+      "question": "You're chatting with a friend and want to casually suggest getting together for a meal sometime, in the customary polite way. Which chunk fits best?",
+      "options": {
+        "A": "你的心意我领了，饭就不用了。 (Nǐ de xīnyì wǒ lǐng le, fàn jiù búyòng le.)",
+        "B": "那我就不客气了。 (Nà wǒ jiù bú kèqi le.)",
+        "C": "我理解，你先忙你的。 (Wǒ lǐjiě, nǐ xiān máng nǐ de.)",
+        "D": "别客气，就跟自己家一样。 (Bié kèqi, jiù gēn zìjǐ jiā yíyàng.)"
+      },
+      "correct": "D",
+      "explanation": "✗ 你的心意我领了，饭就不用了。 (Nǐ de xīnyì wǒ lǐng le, fàn jiù búyòng le.) — \"I appreciate the gesture, but let's skip the meal\". This belongs to Politely Declining — used to turn down an invitation gently, softening the refusal so the other person doesn't lose face or feel rejected, not this context.\nSimilar chunks:\n- 谢谢你的好意，不过今天真不行。 (Xièxie nǐ de hǎoyì, búguò jīntiān zhēn bùxíng.)\n- 心领了，改天再约吧。 (Xīnlǐng le, gǎitiān zài yuē ba.)\n- 下次一定，这次真的有点不方便。 (Xiàcì yídìng, zhè cì zhēnde yǒudiǎn bù fāngbiàn.)\n\n✗ 那我就不客气了。 (Nà wǒ jiù bú kèqi le.) — \"Well then, I won't stand on ceremony\". This belongs to Accepting an Invitation — used to accept an invitation warmly, often with a set phrase acknowledging the host's generosity instead of a plain \"yes\", not this context.\nSimilar chunks:\n- 好啊，恭敬不如从命。 (Hǎo a, gōngjìng bùrú cóngmìng.)\n- 那我就却之不恭了。 (Nà wǒ jiù què zhī bù gōng le.)\n- 谢谢，那我就叨扰了。 (Xièxie, nà wǒ jiù tāorǎo le.)\n\n✗ 我理解，你先忙你的。 (Wǒ lǐjiě, nǐ xiān máng nǐ de.) — \"I understand — go ahead and take care of your own business\". This belongs to Saving Face for the Other Person — used to spare someone embarrassment by downplaying an awkward situation or moving a sensitive matter to a private conversation, not this context.\nSimilar chunks:\n- 没事没事，谁都有不方便的时候。 (Méishì méishì, shéi dōu yǒu bù fāngbiàn de shíhou.)\n- 这个我们私下再谈吧。 (Zhège wǒmen sīxià zài tán ba.)\n\n✓ Correct — 别客气，就跟自己家一样。 (Bié kèqi, jiù gēn zìjǐ jiā yíyàng.) — \"Don't stand on ceremony, just make yourself at home\". This is a chunk for Extending a Polite Invitation: used to issue a friendly, semi-ritual invitation, especially to a meal or gathering, that follows social convention rather than demanding an immediate firm commitment.\nSimilar chunks:\n- 改天请你吃饭，一定要赏个脸。 (Gǎitiān qǐng nǐ chīfàn, yídìng yào shǎng gè liǎn.)\n- 有空一起吃个饭吧。 (Yǒu kòng yìqǐ chī gè fàn ba.)\n- 你一定要来啊，不来我可不高兴了。 (Nǐ yídìng yào lái a, bù lái wǒ kě bù gāoxìng le.)"
+    },
+    {
+      "id": 3,
+      "ka": "social-culture",
+      "kaName": "Social & Culture",
+      "question": "A friend has just insisted you join them for dinner, and it's time to graciously say yes. Which chunk fits best?",
+      "options": {
+        "A": "改天我再请你吃饭，好好聚一聚。 (Gǎitiān wǒ zài qǐng nǐ chīfàn, hǎohǎo jù yi jù.)",
+        "B": "那我就不客气了。 (Nà wǒ jiù bú kèqi le.)",
+        "C": "有空一起吃个饭吧。 (Yǒu kòng yìqǐ chī gè fàn ba.)",
+        "D": "那真是麻烦你了。 (Nà zhēnshi máfan nǐ le.)"
+      },
+      "correct": "B",
+      "explanation": "✗ 改天我再请你吃饭，好好聚一聚。 (Gǎitiān wǒ zài qǐng nǐ chīfàn, hǎohǎo jù yi jù.) — \"I'll treat you to a meal another day so we can properly catch up\". This belongs to Promising a Future Invitation — used to promise a future invitation or treat, often to make up for a rushed visit or to keep the relationship warm after declining once, not this context.\nSimilar chunks:\n- 那这次先这样，下次一定补上。 (Nà zhè cì xiān zhèyàng, xiàcì yídìng bǔ shàng.)\n- 下次换我请你。 (Xiàcì huàn wǒ qǐng nǐ.)\n\n✓ Correct — 那我就不客气了。 (Nà wǒ jiù bú kèqi le.) — \"Well then, I won't stand on ceremony\". This is a chunk for Accepting an Invitation: used to accept an invitation warmly, often with a set phrase acknowledging the host's generosity instead of a plain \"yes\".\nSimilar chunks:\n- 好啊，恭敬不如从命。 (Hǎo a, gōngjìng bùrú cóngmìng.)\n- 谢谢，那我就叨扰了。 (Xièxie, nà wǒ jiù tāorǎo le.)\n- 那我就却之不恭了。 (Nà wǒ jiù què zhī bù gōng le.)\n\n✗ 有空一起吃个饭吧。 (Yǒu kòng yìqǐ chī gè fàn ba.) — \"Let's grab a meal together sometime when you're free\". This belongs to Extending a Polite Invitation — used to issue a friendly, semi-ritual invitation, especially to a meal or gathering, that follows social convention rather than demanding an immediate firm commitment, not this context.\nSimilar chunks:\n- 别客气，就跟自己家一样。 (Bié kèqi, jiù gēn zìjǐ jiā yíyàng.)\n- 改天请你吃饭，一定要赏个脸。 (Gǎitiān qǐng nǐ chīfàn, yídìng yào shǎng gè liǎn.)\n- 你一定要来啊，不来我可不高兴了。 (Nǐ yídìng yào lái a, bù lái wǒ kě bù gāoxìng le.)\n\n✗ 那真是麻烦你了。 (Nà zhēnshi máfan nǐ le.) — \"Well then, I'm really putting you to trouble\". This belongs to Giving In to Insistence — used when someone keeps insisting after an initial refusal, and the speaker finally relents and accepts to avoid seeming ungrateful, not this context.\nSimilar chunks:\n- 你都这么说了，那我就不好意思再推辞了。 (Nǐ dōu zhème shuō le, nà wǒ jiù bù hǎoyìsi zài tuīcí le.)\n- 好吧好吧，盛情难却。 (Hǎo ba hǎo ba, shèngqíng nánquè.)\n- 既然你这么说，我就不推辞了。 (Jìrán nǐ zhème shuō, wǒ jiù bù tuīcí le.)"
+    },
+    {
+      "id": 4,
+      "ka": "social-culture",
+      "kaName": "Social & Culture",
+      "question": "A friend has just insisted you join them for dinner, and it's time to graciously say yes. Which chunk fits best?",
+      "options": {
+        "A": "好啊，恭敬不如从命。 (Hǎo a, gōngjìng bùrú cóngmìng.)",
+        "B": "那这次先这样，下次一定补上。 (Nà zhè cì xiān zhèyàng, xiàcì yídìng bǔ shàng.)",
+        "C": "有空一起吃个饭吧。 (Yǒu kòng yìqǐ chī gè fàn ba.)",
+        "D": "你一定要来啊，不来我可不高兴了。 (Nǐ yídìng yào lái a, bù lái wǒ kě bù gāoxìng le.)"
+      },
+      "correct": "A",
+      "explanation": "✓ Correct — 好啊，恭敬不如从命。 (Hǎo a, gōngjìng bùrú cóngmìng.) — \"Sure — better to go along with it than to keep being overly polite\". This is a chunk for Accepting an Invitation: used to accept an invitation warmly, often with a set phrase acknowledging the host's generosity instead of a plain \"yes\".\nSimilar chunks:\n- 那我就不客气了。 (Nà wǒ jiù bú kèqi le.)\n- 那我就却之不恭了。 (Nà wǒ jiù què zhī bù gōng le.)\n- 谢谢，那我就叨扰了。 (Xièxie, nà wǒ jiù tāorǎo le.)\n\n✗ 那这次先这样，下次一定补上。 (Nà zhè cì xiān zhèyàng, xiàcì yídìng bǔ shàng.) — \"Let's leave it at that for now — I'll definitely make it up to you next time\". This belongs to Promising a Future Invitation — used to promise a future invitation or treat, often to make up for a rushed visit or to keep the relationship warm after declining once, not this context.\nSimilar chunks:\n- 下次换我请你。 (Xiàcì huàn wǒ qǐng nǐ.)\n- 改天我再请你吃饭，好好聚一聚。 (Gǎitiān wǒ zài qǐng nǐ chīfàn, hǎohǎo jù yi jù.)\n\n✗ 有空一起吃个饭吧。 (Yǒu kòng yìqǐ chī gè fàn ba.) — \"Let's grab a meal together sometime when you're free\". This belongs to Extending a Polite Invitation — used to issue a friendly, semi-ritual invitation, especially to a meal or gathering, that follows social convention rather than demanding an immediate firm commitment, not this context.\nSimilar chunks:\n- 别客气，就跟自己家一样。 (Bié kèqi, jiù gēn zìjǐ jiā yíyàng.)\n- 改天请你吃饭，一定要赏个脸。 (Gǎitiān qǐng nǐ chīfàn, yídìng yào shǎng gè liǎn.)\n- 你一定要来啊，不来我可不高兴了。 (Nǐ yídìng yào lái a, bù lái wǒ kě bù gāoxìng le.)\n\n✗ 你一定要来啊，不来我可不高兴了。 (Nǐ yídìng yào lái a, bù lái wǒ kě bù gāoxìng le.) — \"You really have to come — I'll be upset if you don't\". This belongs to Extending a Polite Invitation — used to issue a friendly, semi-ritual invitation, especially to a meal or gathering, that follows social convention rather than demanding an immediate firm commitment, not this context.\nSimilar chunks:\n- 别客气，就跟自己家一样。 (Bié kèqi, jiù gēn zìjǐ jiā yíyàng.)\n- 改天请你吃饭，一定要赏个脸。 (Gǎitiān qǐng nǐ chīfàn, yídìng yào shǎng gè liǎn.)\n- 有空一起吃个饭吧。 (Yǒu kòng yìqǐ chī gè fàn ba.)"
+    },
+    {
+      "id": 5,
+      "ka": "social-culture",
+      "kaName": "Social & Culture",
+      "question": "You'd genuinely like to accept, but you have a real conflict tonight and need to turn the invitation down without making things awkward. Which chunk fits best?",
+      "options": {
+        "A": "好啊，恭敬不如从命。 (Hǎo a, gōngjìng bùrú cóngmìng.)",
+        "B": "你都这么说了，那我就不好意思再推辞了。 (Nǐ dōu zhème shuō le, nà wǒ jiù bù hǎoyìsi zài tuīcí le.)",
+        "C": "有空一起吃个饭吧。 (Yǒu kòng yìqǐ chī gè fàn ba.)",
+        "D": "谢谢你的好意，不过今天真不行。 (Xièxie nǐ de hǎoyì, búguò jīntiān zhēn bùxíng.)"
+      },
+      "correct": "D",
+      "explanation": "✗ 好啊，恭敬不如从命。 (Hǎo a, gōngjìng bùrú cóngmìng.) — \"Sure — better to go along with it than to keep being overly polite\". This belongs to Accepting an Invitation — used to accept an invitation warmly, often with a set phrase acknowledging the host's generosity instead of a plain \"yes\", not this context.\nSimilar chunks:\n- 那我就不客气了。 (Nà wǒ jiù bú kèqi le.)\n- 那我就却之不恭了。 (Nà wǒ jiù què zhī bù gōng le.)\n- 谢谢，那我就叨扰了。 (Xièxie, nà wǒ jiù tāorǎo le.)\n\n✗ 你都这么说了，那我就不好意思再推辞了。 (Nǐ dōu zhème shuō le, nà wǒ jiù bù hǎoyìsi zài tuīcí le.) — \"Since you put it that way, I'd feel bad refusing any further\". This belongs to Giving In to Insistence — used when someone keeps insisting after an initial refusal, and the speaker finally relents and accepts to avoid seeming ungrateful, not this context.\nSimilar chunks:\n- 既然你这么说，我就不推辞了。 (Jìrán nǐ zhème shuō, wǒ jiù bù tuīcí le.)\n- 那真是麻烦你了。 (Nà zhēnshi máfan nǐ le.)\n- 好吧好吧，盛情难却。 (Hǎo ba hǎo ba, shèngqíng nánquè.)\n\n✗ 有空一起吃个饭吧。 (Yǒu kòng yìqǐ chī gè fàn ba.) — \"Let's grab a meal together sometime when you're free\". This belongs to Extending a Polite Invitation — used to issue a friendly, semi-ritual invitation, especially to a meal or gathering, that follows social convention rather than demanding an immediate firm commitment, not this context.\nSimilar chunks:\n- 别客气，就跟自己家一样。 (Bié kèqi, jiù gēn zìjǐ jiā yíyàng.)\n- 改天请你吃饭，一定要赏个脸。 (Gǎitiān qǐng nǐ chīfàn, yídìng yào shǎng gè liǎn.)\n- 你一定要来啊，不来我可不高兴了。 (Nǐ yídìng yào lái a, bù lái wǒ kě bù gāoxìng le.)\n\n✓ Correct — 谢谢你的好意，不过今天真不行。 (Xièxie nǐ de hǎoyì, búguò jīntiān zhēn bùxíng.) — \"Thanks for the kind offer, but today really doesn't work for me\". This is a chunk for Politely Declining: used to turn down an invitation gently, softening the refusal so the other person doesn't lose face or feel rejected.\nSimilar chunks:\n- 你的心意我领了，饭就不用了。 (Nǐ de xīnyì wǒ lǐng le, fàn jiù búyòng le.)\n- 心领了，改天再约吧。 (Xīnlǐng le, gǎitiān zài yuē ba.)\n- 下次一定，这次真的有点不方便。 (Xiàcì yídìng, zhè cì zhēnde yǒudiǎn bù fāngbiàn.)"
+    },
+    {
+      "id": 6,
+      "ka": "social-culture",
+      "kaName": "Social & Culture",
+      "question": "You'd genuinely like to accept, but you have a real conflict tonight and need to turn the invitation down without making things awkward. Which chunk fits best?",
+      "options": {
+        "A": "好吧好吧，盛情难却。 (Hǎo ba hǎo ba, shèngqíng nánquè.)",
+        "B": "这个我们私下再谈吧。 (Zhège wǒmen sīxià zài tán ba.)",
+        "C": "你的心意我领了，饭就不用了。 (Nǐ de xīnyì wǒ lǐng le, fàn jiù búyòng le.)",
+        "D": "那我就却之不恭了。 (Nà wǒ jiù què zhī bù gōng le.)"
+      },
+      "correct": "C",
+      "explanation": "✗ 好吧好吧，盛情难却。 (Hǎo ba hǎo ba, shèngqíng nánquè.) — \"All right, all right — it's hard to turn down such warm hospitality\". This belongs to Giving In to Insistence — used when someone keeps insisting after an initial refusal, and the speaker finally relents and accepts to avoid seeming ungrateful, not this context.\nSimilar chunks:\n- 你都这么说了，那我就不好意思再推辞了。 (Nǐ dōu zhème shuō le, nà wǒ jiù bù hǎoyìsi zài tuīcí le.)\n- 既然你这么说，我就不推辞了。 (Jìrán nǐ zhème shuō, wǒ jiù bù tuīcí le.)\n- 那真是麻烦你了。 (Nà zhēnshi máfan nǐ le.)\n\n✗ 这个我们私下再谈吧。 (Zhège wǒmen sīxià zài tán ba.) — \"Let's talk about this privately later\". This belongs to Saving Face for the Other Person — used to spare someone embarrassment by downplaying an awkward situation or moving a sensitive matter to a private conversation, not this context.\nSimilar chunks:\n- 我理解，你先忙你的。 (Wǒ lǐjiě, nǐ xiān máng nǐ de.)\n- 没事没事，谁都有不方便的时候。 (Méishì méishì, shéi dōu yǒu bù fāngbiàn de shíhou.)\n\n✓ Correct — 你的心意我领了，饭就不用了。 (Nǐ de xīnyì wǒ lǐng le, fàn jiù búyòng le.) — \"I appreciate the gesture, but let's skip the meal\". This is a chunk for Politely Declining: used to turn down an invitation gently, softening the refusal so the other person doesn't lose face or feel rejected.\nSimilar chunks:\n- 心领了，改天再约吧。 (Xīnlǐng le, gǎitiān zài yuē ba.)\n- 下次一定，这次真的有点不方便。 (Xiàcì yídìng, zhè cì zhēnde yǒudiǎn bù fāngbiàn.)\n- 谢谢你的好意，不过今天真不行。 (Xièxie nǐ de hǎoyì, búguò jīntiān zhēn bùxíng.)\n\n✗ 那我就却之不恭了。 (Nà wǒ jiù què zhī bù gōng le.) — \"In that case, refusing would be rude of me, so I'll accept\". This belongs to Accepting an Invitation — used to accept an invitation warmly, often with a set phrase acknowledging the host's generosity instead of a plain \"yes\", not this context.\nSimilar chunks:\n- 好啊，恭敬不如从命。 (Hǎo a, gōngjìng bùrú cóngmìng.)\n- 那我就不客气了。 (Nà wǒ jiù bú kèqi le.)\n- 谢谢，那我就叨扰了。 (Xièxie, nà wǒ jiù tāorǎo le.)"
+    },
+    {
+      "id": 7,
+      "ka": "social-culture",
+      "kaName": "Social & Culture",
+      "question": "Your friend has pushed back on your refusal and kept insisting, and you're finally ready to give in and accept. Which chunk fits best?",
+      "options": {
+        "A": "你都这么说了，那我就不好意思再推辞了。 (Nǐ dōu zhème shuō le, nà wǒ jiù bù hǎoyìsi zài tuīcí le.)",
+        "B": "有空一起吃个饭吧。 (Yǒu kòng yìqǐ chī gè fàn ba.)",
+        "C": "别客气，就跟自己家一样。 (Bié kèqi, jiù gēn zìjǐ jiā yíyàng.)",
+        "D": "好啊，恭敬不如从命。 (Hǎo a, gōngjìng bùrú cóngmìng.)"
+      },
+      "correct": "A",
+      "explanation": "✓ Correct — 你都这么说了，那我就不好意思再推辞了。 (Nǐ dōu zhème shuō le, nà wǒ jiù bù hǎoyìsi zài tuīcí le.) — \"Since you put it that way, I'd feel bad refusing any further\". This is a chunk for Giving In to Insistence: used when someone keeps insisting after an initial refusal, and the speaker finally relents and accepts to avoid seeming ungrateful.\nSimilar chunks:\n- 那真是麻烦你了。 (Nà zhēnshi máfan nǐ le.)\n- 既然你这么说，我就不推辞了。 (Jìrán nǐ zhème shuō, wǒ jiù bù tuīcí le.)\n- 好吧好吧，盛情难却。 (Hǎo ba hǎo ba, shèngqíng nánquè.)\n\n✗ 有空一起吃个饭吧。 (Yǒu kòng yìqǐ chī gè fàn ba.) — \"Let's grab a meal together sometime when you're free\". This belongs to Extending a Polite Invitation — used to issue a friendly, semi-ritual invitation, especially to a meal or gathering, that follows social convention rather than demanding an immediate firm commitment, not this context.\nSimilar chunks:\n- 你一定要来啊，不来我可不高兴了。 (Nǐ yídìng yào lái a, bù lái wǒ kě bù gāoxìng le.)\n- 别客气，就跟自己家一样。 (Bié kèqi, jiù gēn zìjǐ jiā yíyàng.)\n- 改天请你吃饭，一定要赏个脸。 (Gǎitiān qǐng nǐ chīfàn, yídìng yào shǎng gè liǎn.)\n\n✗ 别客气，就跟自己家一样。 (Bié kèqi, jiù gēn zìjǐ jiā yíyàng.) — \"Don't stand on ceremony, just make yourself at home\". This belongs to Extending a Polite Invitation — used to issue a friendly, semi-ritual invitation, especially to a meal or gathering, that follows social convention rather than demanding an immediate firm commitment, not this context.\nSimilar chunks:\n- 你一定要来啊，不来我可不高兴了。 (Nǐ yídìng yào lái a, bù lái wǒ kě bù gāoxìng le.)\n- 有空一起吃个饭吧。 (Yǒu kòng yìqǐ chī gè fàn ba.)\n- 改天请你吃饭，一定要赏个脸。 (Gǎitiān qǐng nǐ chīfàn, yídìng yào shǎng gè liǎn.)\n\n✗ 好啊，恭敬不如从命。 (Hǎo a, gōngjìng bùrú cóngmìng.) — \"Sure — better to go along with it than to keep being overly polite\". This belongs to Accepting an Invitation — used to accept an invitation warmly, often with a set phrase acknowledging the host's generosity instead of a plain \"yes\", not this context.\nSimilar chunks:\n- 那我就却之不恭了。 (Nà wǒ jiù què zhī bù gōng le.)\n- 那我就不客气了。 (Nà wǒ jiù bú kèqi le.)\n- 谢谢，那我就叨扰了。 (Xièxie, nà wǒ jiù tāorǎo le.)"
+    },
+    {
+      "id": 8,
+      "ka": "social-culture",
+      "kaName": "Social & Culture",
+      "question": "Your friend has pushed back on your refusal and kept insisting, and you're finally ready to give in and accept. Which chunk fits best?",
+      "options": {
+        "A": "那我就却之不恭了。 (Nà wǒ jiù què zhī bù gōng le.)",
+        "B": "谢谢你的好意，不过今天真不行。 (Xièxie nǐ de hǎoyì, búguò jīntiān zhēn bùxíng.)",
+        "C": "既然你这么说，我就不推辞了。 (Jìrán nǐ zhème shuō, wǒ jiù bù tuīcí le.)",
+        "D": "心领了，改天再约吧。 (Xīnlǐng le, gǎitiān zài yuē ba.)"
+      },
+      "correct": "C",
+      "explanation": "✗ 那我就却之不恭了。 (Nà wǒ jiù què zhī bù gōng le.) — \"In that case, refusing would be rude of me, so I'll accept\". This belongs to Accepting an Invitation — used to accept an invitation warmly, often with a set phrase acknowledging the host's generosity instead of a plain \"yes\", not this context.\nSimilar chunks:\n- 谢谢，那我就叨扰了。 (Xièxie, nà wǒ jiù tāorǎo le.)\n- 那我就不客气了。 (Nà wǒ jiù bú kèqi le.)\n- 好啊，恭敬不如从命。 (Hǎo a, gōngjìng bùrú cóngmìng.)\n\n✗ 谢谢你的好意，不过今天真不行。 (Xièxie nǐ de hǎoyì, búguò jīntiān zhēn bùxíng.) — \"Thanks for the kind offer, but today really doesn't work for me\". This belongs to Politely Declining — used to turn down an invitation gently, softening the refusal so the other person doesn't lose face or feel rejected, not this context.\nSimilar chunks:\n- 下次一定，这次真的有点不方便。 (Xiàcì yídìng, zhè cì zhēnde yǒudiǎn bù fāngbiàn.)\n- 你的心意我领了，饭就不用了。 (Nǐ de xīnyì wǒ lǐng le, fàn jiù búyòng le.)\n- 心领了，改天再约吧。 (Xīnlǐng le, gǎitiān zài yuē ba.)\n\n✓ Correct — 既然你这么说，我就不推辞了。 (Jìrán nǐ zhème shuō, wǒ jiù bù tuīcí le.) — \"Since you insist, I won't refuse anymore\". This is a chunk for Giving In to Insistence: used when someone keeps insisting after an initial refusal, and the speaker finally relents and accepts to avoid seeming ungrateful.\nSimilar chunks:\n- 你都这么说了，那我就不好意思再推辞了。 (Nǐ dōu zhème shuō le, nà wǒ jiù bù hǎoyìsi zài tuīcí le.)\n- 好吧好吧，盛情难却。 (Hǎo ba hǎo ba, shèngqíng nánquè.)\n- 那真是麻烦你了。 (Nà zhēnshi máfan nǐ le.)\n\n✗ 心领了，改天再约吧。 (Xīnlǐng le, gǎitiān zài yuē ba.) — \"I appreciate the thought — let's plan for another day\". This belongs to Politely Declining — used to turn down an invitation gently, softening the refusal so the other person doesn't lose face or feel rejected, not this context.\nSimilar chunks:\n- 谢谢你的好意，不过今天真不行。 (Xièxie nǐ de hǎoyì, búguò jīntiān zhēn bùxíng.)\n- 你的心意我领了，饭就不用了。 (Nǐ de xīnyì wǒ lǐng le, fàn jiù búyòng le.)\n- 下次一定，这次真的有点不方便。 (Xiàcì yídìng, zhè cì zhēnde yǒudiǎn bù fāngbiàn.)"
+    },
+    {
+      "id": 9,
+      "ka": "social-culture",
+      "kaName": "Social & Culture",
+      "question": "You've just wrapped up time with a friend on short notice and want to smooth things over by promising to treat them properly next time. Which chunk fits best?",
+      "options": {
+        "A": "有空一起吃个饭吧。 (Yǒu kòng yìqǐ chī gè fàn ba.)",
+        "B": "那我就不客气了。 (Nà wǒ jiù bú kèqi le.)",
+        "C": "你都这么说了，那我就不好意思再推辞了。 (Nǐ dōu zhème shuō le, nà wǒ jiù bù hǎoyìsi zài tuīcí le.)",
+        "D": "那这次先这样，下次一定补上。 (Nà zhè cì xiān zhèyàng, xiàcì yídìng bǔ shàng.)"
+      },
+      "correct": "D",
+      "explanation": "✗ 有空一起吃个饭吧。 (Yǒu kòng yìqǐ chī gè fàn ba.) — \"Let's grab a meal together sometime when you're free\". This belongs to Extending a Polite Invitation — used to issue a friendly, semi-ritual invitation, especially to a meal or gathering, that follows social convention rather than demanding an immediate firm commitment, not this context.\nSimilar chunks:\n- 你一定要来啊，不来我可不高兴了。 (Nǐ yídìng yào lái a, bù lái wǒ kě bù gāoxìng le.)\n- 别客气，就跟自己家一样。 (Bié kèqi, jiù gēn zìjǐ jiā yíyàng.)\n- 改天请你吃饭，一定要赏个脸。 (Gǎitiān qǐng nǐ chīfàn, yídìng yào shǎng gè liǎn.)\n\n✗ 那我就不客气了。 (Nà wǒ jiù bú kèqi le.) — \"Well then, I won't stand on ceremony\". This belongs to Accepting an Invitation — used to accept an invitation warmly, often with a set phrase acknowledging the host's generosity instead of a plain \"yes\", not this context.\nSimilar chunks:\n- 那我就却之不恭了。 (Nà wǒ jiù què zhī bù gōng le.)\n- 谢谢，那我就叨扰了。 (Xièxie, nà wǒ jiù tāorǎo le.)\n- 好啊，恭敬不如从命。 (Hǎo a, gōngjìng bùrú cóngmìng.)\n\n✗ 你都这么说了，那我就不好意思再推辞了。 (Nǐ dōu zhème shuō le, nà wǒ jiù bù hǎoyìsi zài tuīcí le.) — \"Since you put it that way, I'd feel bad refusing any further\". This belongs to Giving In to Insistence — used when someone keeps insisting after an initial refusal, and the speaker finally relents and accepts to avoid seeming ungrateful, not this context.\nSimilar chunks:\n- 既然你这么说，我就不推辞了。 (Jìrán nǐ zhème shuō, wǒ jiù bù tuīcí le.)\n- 那真是麻烦你了。 (Nà zhēnshi máfan nǐ le.)\n- 好吧好吧，盛情难却。 (Hǎo ba hǎo ba, shèngqíng nánquè.)\n\n✓ Correct — 那这次先这样，下次一定补上。 (Nà zhè cì xiān zhèyàng, xiàcì yídìng bǔ shàng.) — \"Let's leave it at that for now — I'll definitely make it up to you next time\". This is a chunk for Promising a Future Invitation: used to promise a future invitation or treat, often to make up for a rushed visit or to keep the relationship warm after declining once.\nSimilar chunks:\n- 下次换我请你。 (Xiàcì huàn wǒ qǐng nǐ.)\n- 改天我再请你吃饭，好好聚一聚。 (Gǎitiān wǒ zài qǐng nǐ chīfàn, hǎohǎo jù yi jù.)"
+    },
+    {
+      "id": 10,
+      "ka": "social-culture",
+      "kaName": "Social & Culture",
+      "question": "You've just wrapped up time with a friend on short notice and want to smooth things over by promising to treat them properly next time. Which chunk fits best?",
+      "options": {
+        "A": "别客气，就跟自己家一样。 (Bié kèqi, jiù gēn zìjǐ jiā yíyàng.)",
+        "B": "好吧好吧，盛情难却。 (Hǎo ba hǎo ba, shèngqíng nánquè.)",
+        "C": "改天我再请你吃饭，好好聚一聚。 (Gǎitiān wǒ zài qǐng nǐ chīfàn, hǎohǎo jù yi jù.)",
+        "D": "心领了，改天再约吧。 (Xīnlǐng le, gǎitiān zài yuē ba.)"
+      },
+      "correct": "C",
+      "explanation": "✗ 别客气，就跟自己家一样。 (Bié kèqi, jiù gēn zìjǐ jiā yíyàng.) — \"Don't stand on ceremony, just make yourself at home\". This belongs to Extending a Polite Invitation — used to issue a friendly, semi-ritual invitation, especially to a meal or gathering, that follows social convention rather than demanding an immediate firm commitment, not this context.\nSimilar chunks:\n- 有空一起吃个饭吧。 (Yǒu kòng yìqǐ chī gè fàn ba.)\n- 改天请你吃饭，一定要赏个脸。 (Gǎitiān qǐng nǐ chīfàn, yídìng yào shǎng gè liǎn.)\n- 你一定要来啊，不来我可不高兴了。 (Nǐ yídìng yào lái a, bù lái wǒ kě bù gāoxìng le.)\n\n✗ 好吧好吧，盛情难却。 (Hǎo ba hǎo ba, shèngqíng nánquè.) — \"All right, all right — it's hard to turn down such warm hospitality\". This belongs to Giving In to Insistence — used when someone keeps insisting after an initial refusal, and the speaker finally relents and accepts to avoid seeming ungrateful, not this context.\nSimilar chunks:\n- 那真是麻烦你了。 (Nà zhēnshi máfan nǐ le.)\n- 你都这么说了，那我就不好意思再推辞了。 (Nǐ dōu zhème shuō le, nà wǒ jiù bù hǎoyìsi zài tuīcí le.)\n- 既然你这么说，我就不推辞了。 (Jìrán nǐ zhème shuō, wǒ jiù bù tuīcí le.)\n\n✓ Correct — 改天我再请你吃饭，好好聚一聚。 (Gǎitiān wǒ zài qǐng nǐ chīfàn, hǎohǎo jù yi jù.) — \"I'll treat you to a meal another day so we can properly catch up\". This is a chunk for Promising a Future Invitation: used to promise a future invitation or treat, often to make up for a rushed visit or to keep the relationship warm after declining once.\nSimilar chunks:\n- 那这次先这样，下次一定补上。 (Nà zhè cì xiān zhèyàng, xiàcì yídìng bǔ shàng.)\n- 下次换我请你。 (Xiàcì huàn wǒ qǐng nǐ.)\n\n✗ 心领了，改天再约吧。 (Xīnlǐng le, gǎitiān zài yuē ba.) — \"I appreciate the thought — let's plan for another day\". This belongs to Politely Declining — used to turn down an invitation gently, softening the refusal so the other person doesn't lose face or feel rejected, not this context.\nSimilar chunks:\n- 下次一定，这次真的有点不方便。 (Xiàcì yídìng, zhè cì zhēnde yǒudiǎn bù fāngbiàn.)\n- 谢谢你的好意，不过今天真不行。 (Xièxie nǐ de hǎoyì, búguò jīntiān zhēn bùxíng.)\n- 你的心意我领了，饭就不用了。 (Nǐ de xīnyì wǒ lǐng le, fàn jiù búyòng le.)"
+    },
+    {
+      "id": 11,
+      "ka": "social-culture",
+      "kaName": "Social & Culture",
+      "question": "A colleague has just been caught in an awkward moment in front of others, and you want to smooth it over without drawing more attention to it. Which chunk fits best?",
+      "options": {
+        "A": "谢谢你的好意，不过今天真不行。 (Xièxie nǐ de hǎoyì, búguò jīntiān zhēn bùxíng.)",
+        "B": "既然你这么说，我就不推辞了。 (Jìrán nǐ zhème shuō, wǒ jiù bù tuīcí le.)",
+        "C": "这个我们私下再谈吧。 (Zhège wǒmen sīxià zài tán ba.)",
+        "D": "下次一定，这次真的有点不方便。 (Xiàcì yídìng, zhè cì zhēnde yǒudiǎn bù fāngbiàn.)"
+      },
+      "correct": "C",
+      "explanation": "✗ 谢谢你的好意，不过今天真不行。 (Xièxie nǐ de hǎoyì, búguò jīntiān zhēn bùxíng.) — \"Thanks for the kind offer, but today really doesn't work for me\". This belongs to Politely Declining — used to turn down an invitation gently, softening the refusal so the other person doesn't lose face or feel rejected, not this context.\nSimilar chunks:\n- 你的心意我领了，饭就不用了。 (Nǐ de xīnyì wǒ lǐng le, fàn jiù búyòng le.)\n- 心领了，改天再约吧。 (Xīnlǐng le, gǎitiān zài yuē ba.)\n- 下次一定，这次真的有点不方便。 (Xiàcì yídìng, zhè cì zhēnde yǒudiǎn bù fāngbiàn.)\n\n✗ 既然你这么说，我就不推辞了。 (Jìrán nǐ zhème shuō, wǒ jiù bù tuīcí le.) — \"Since you insist, I won't refuse anymore\". This belongs to Giving In to Insistence — used when someone keeps insisting after an initial refusal, and the speaker finally relents and accepts to avoid seeming ungrateful, not this context.\nSimilar chunks:\n- 你都这么说了，那我就不好意思再推辞了。 (Nǐ dōu zhème shuō le, nà wǒ jiù bù hǎoyìsi zài tuīcí le.)\n- 好吧好吧，盛情难却。 (Hǎo ba hǎo ba, shèngqíng nánquè.)\n- 那真是麻烦你了。 (Nà zhēnshi máfan nǐ le.)\n\n✓ Correct — 这个我们私下再谈吧。 (Zhège wǒmen sīxià zài tán ba.) — \"Let's talk about this privately later\". This is a chunk for Saving Face for the Other Person: used to spare someone embarrassment by downplaying an awkward situation or moving a sensitive matter to a private conversation.\nSimilar chunks:\n- 没事没事，谁都有不方便的时候。 (Méishì méishì, shéi dōu yǒu bù fāngbiàn de shíhou.)\n- 我理解，你先忙你的。 (Wǒ lǐjiě, nǐ xiān máng nǐ de.)\n\n✗ 下次一定，这次真的有点不方便。 (Xiàcì yídìng, zhè cì zhēnde yǒudiǎn bù fāngbiàn.) — \"Definitely next time — it's just a bit inconvenient this time\". This belongs to Politely Declining — used to turn down an invitation gently, softening the refusal so the other person doesn't lose face or feel rejected, not this context.\nSimilar chunks:\n- 你的心意我领了，饭就不用了。 (Nǐ de xīnyì wǒ lǐng le, fàn jiù búyòng le.)\n- 谢谢你的好意，不过今天真不行。 (Xièxie nǐ de hǎoyì, búguò jīntiān zhēn bùxíng.)\n- 心领了，改天再约吧。 (Xīnlǐng le, gǎitiān zài yuē ba.)"
+    },
+    {
+      "id": 12,
+      "ka": "social-culture",
+      "kaName": "Social & Culture",
+      "question": "A colleague has just been caught in an awkward moment in front of others, and you want to smooth it over without drawing more attention to it. Which chunk fits best?",
+      "options": {
+        "A": "既然你这么说，我就不推辞了。 (Jìrán nǐ zhème shuō, wǒ jiù bù tuīcí le.)",
+        "B": "没事没事，谁都有不方便的时候。 (Méishì méishì, shéi dōu yǒu bù fāngbiàn de shíhou.)",
+        "C": "改天我再请你吃饭，好好聚一聚。 (Gǎitiān wǒ zài qǐng nǐ chīfàn, hǎohǎo jù yi jù.)",
+        "D": "有空一起吃个饭吧。 (Yǒu kòng yìqǐ chī gè fàn ba.)"
+      },
+      "correct": "B",
+      "explanation": "✗ 既然你这么说，我就不推辞了。 (Jìrán nǐ zhème shuō, wǒ jiù bù tuīcí le.) — \"Since you insist, I won't refuse anymore\". This belongs to Giving In to Insistence — used when someone keeps insisting after an initial refusal, and the speaker finally relents and accepts to avoid seeming ungrateful, not this context.\nSimilar chunks:\n- 那真是麻烦你了。 (Nà zhēnshi máfan nǐ le.)\n- 好吧好吧，盛情难却。 (Hǎo ba hǎo ba, shèngqíng nánquè.)\n- 你都这么说了，那我就不好意思再推辞了。 (Nǐ dōu zhème shuō le, nà wǒ jiù bù hǎoyìsi zài tuīcí le.)\n\n✓ Correct — 没事没事，谁都有不方便的时候。 (Méishì méishì, shéi dōu yǒu bù fāngbiàn de shíhou.) — \"It's fine, it's fine — everyone has moments like this\". This is a chunk for Saving Face for the Other Person: used to spare someone embarrassment by downplaying an awkward situation or moving a sensitive matter to a private conversation.\nSimilar chunks:\n- 我理解，你先忙你的。 (Wǒ lǐjiě, nǐ xiān máng nǐ de.)\n- 这个我们私下再谈吧。 (Zhège wǒmen sīxià zài tán ba.)\n\n✗ 改天我再请你吃饭，好好聚一聚。 (Gǎitiān wǒ zài qǐng nǐ chīfàn, hǎohǎo jù yi jù.) — \"I'll treat you to a meal another day so we can properly catch up\". This belongs to Promising a Future Invitation — used to promise a future invitation or treat, often to make up for a rushed visit or to keep the relationship warm after declining once, not this context.\nSimilar chunks:\n- 那这次先这样，下次一定补上。 (Nà zhè cì xiān zhèyàng, xiàcì yídìng bǔ shàng.)\n- 下次换我请你。 (Xiàcì huàn wǒ qǐng nǐ.)\n\n✗ 有空一起吃个饭吧。 (Yǒu kòng yìqǐ chī gè fàn ba.) — \"Let's grab a meal together sometime when you're free\". This belongs to Extending a Polite Invitation — used to issue a friendly, semi-ritual invitation, especially to a meal or gathering, that follows social convention rather than demanding an immediate firm commitment, not this context.\nSimilar chunks:\n- 你一定要来啊，不来我可不高兴了。 (Nǐ yídìng yào lái a, bù lái wǒ kě bù gāoxìng le.)\n- 改天请你吃饭，一定要赏个脸。 (Gǎitiān qǐng nǐ chīfàn, yídìng yào shǎng gè liǎn.)\n- 别客气，就跟自己家一样。 (Bié kèqi, jiù gēn zìjǐ jiā yíyàng.)"
+    }
+  ]
+}

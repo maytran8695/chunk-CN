@@ -1,0 +1,146 @@
+{
+  "examId": "hoi-tham-xa-giao",
+  "title": "Everyday Small Talk (寒暄)",
+  "questions": [
+    {
+      "id": 1,
+      "ka": "social-culture",
+      "kaName": "Social & Culture",
+      "question": "You're catching up with someone and want to ask the usual polite questions about how they've been, without expecting a detailed answer. Which chunk fits best?",
+      "options": {
+        "A": "最近身体怎么样？ (Zuìjìn shēntǐ zěnmeyàng?)",
+        "B": "吃了吗？ (Chī le ma?)",
+        "C": "你家布置得真温馨。 (Nǐ jiā bùzhì de zhēn wēnxīn.)",
+        "D": "还行，凑合过呗。 (Hái xíng, còuhe guò bei.)"
+      },
+      "correct": "A",
+      "explanation": "✓ Correct — 最近身体怎么样？ (Zuìjìn shēntǐ zěnmeyàng?) — \"How's your health been lately?\". This is a chunk for Polite Health & Work Check-ins: used for routine, ritual check-in questions about someone's health, work, or family that function as small talk rather than genuine requests for detailed information.\nSimilar chunks:\n- 工作忙不忙？ (Gōngzuò máng bu máng?)\n- 最近在忙什么呢？ (Zuìjìn zài máng shénme ne?)\n- 一切都还顺利吧？ (Yíqiè dōu hái shùnlì ba?)\n\n✗ 吃了吗？ (Chī le ma?) — \"Have you eaten?\". This belongs to \"Have You Eaten?\" Style Openers — used as a formulaic conversational opener (like asking if someone has eaten, or where they're headed) that functions purely as a greeting, not a real request for information, not this context.\nSimilar chunks:\n- 去买菜啊？ (Qù mǎi cài a?)\n- 上哪儿去啊？ (Shàng nǎr qù a?)\n- 忙着呢吧？ (Mángzhe ne ba?)\n\n✗ 你家布置得真温馨。 (Nǐ jiā bùzhì de zhēn wēnxīn.) — \"Your place is decorated so cozily\". This belongs to Casual Compliments as Small Talk — used to pay a light, socially-expected compliment on someone's appearance or belongings as a way of being friendly, not necessarily a deeply sincere remark, not this context.\nSimilar chunks:\n- 你今天气色不错啊。 (Nǐ jīntiān qìsè búcuò a.)\n- 你怎么一点都没变啊。 (Nǐ zěnme yìdiǎn dōu méi biàn a.)\n- 这件衣服真好看，在哪儿买的？ (Zhè jiàn yīfu zhēn hǎokàn, zài nǎr mǎi de?)\n\n✗ 还行，凑合过呗。 (Hái xíng, còuhe guò bei.) — \"It's alright, just getting by\". This belongs to Responding to Small Talk — used to give a brief, casual reply to a ritual check-in question, keeping the tone modest and understated rather than going into detail, not this context.\nSimilar chunks:\n- 挺好的，谢谢关心。 (Tǐng hǎo de, xièxie guānxīn.)\n- 还不是老样子嘛。 (Hái búshì lǎo yàngzi ma.)\n- 老样子，没什么变化。 (Lǎo yàngzi, méi shénme biànhuà.)"
+    },
+    {
+      "id": 2,
+      "ka": "social-culture",
+      "kaName": "Social & Culture",
+      "question": "You're catching up with someone and want to ask the usual polite questions about how they've been, without expecting a detailed answer. Which chunk fits best?",
+      "options": {
+        "A": "老样子，没什么变化。 (Lǎo yàngzi, méi shénme biànhuà.)",
+        "B": "最近在忙什么呢？ (Zuìjìn zài máng shénme ne?)",
+        "C": "挺好的，谢谢关心。 (Tǐng hǎo de, xièxie guānxīn.)",
+        "D": "还行，凑合过呗。 (Hái xíng, còuhe guò bei.)"
+      },
+      "correct": "B",
+      "explanation": "✗ 老样子，没什么变化。 (Lǎo yàngzi, méi shénme biànhuà.) — \"Same as always, nothing new\". This belongs to Responding to Small Talk — used to give a brief, casual reply to a ritual check-in question, keeping the tone modest and understated rather than going into detail, not this context.\nSimilar chunks:\n- 挺好的，谢谢关心。 (Tǐng hǎo de, xièxie guānxīn.)\n- 还行，凑合过呗。 (Hái xíng, còuhe guò bei.)\n- 还不是老样子嘛。 (Hái búshì lǎo yàngzi ma.)\n\n✓ Correct — 最近在忙什么呢？ (Zuìjìn zài máng shénme ne?) — \"What have you been up to lately?\". This is a chunk for Polite Health & Work Check-ins: used for routine, ritual check-in questions about someone's health, work, or family that function as small talk rather than genuine requests for detailed information.\nSimilar chunks:\n- 工作忙不忙？ (Gōngzuò máng bu máng?)\n- 一切都还顺利吧？ (Yíqiè dōu hái shùnlì ba?)\n- 家里人都好吧？ (Jiālǐ rén dōu hǎo ba?)\n\n✗ 挺好的，谢谢关心。 (Tǐng hǎo de, xièxie guānxīn.) — \"Pretty good, thanks for asking\". This belongs to Responding to Small Talk — used to give a brief, casual reply to a ritual check-in question, keeping the tone modest and understated rather than going into detail, not this context.\nSimilar chunks:\n- 还不是老样子嘛。 (Hái búshì lǎo yàngzi ma.)\n- 还行，凑合过呗。 (Hái xíng, còuhe guò bei.)\n- 老样子，没什么变化。 (Lǎo yàngzi, méi shénme biànhuà.)\n\n✗ 还行，凑合过呗。 (Hái xíng, còuhe guò bei.) — \"It's alright, just getting by\". This belongs to Responding to Small Talk — used to give a brief, casual reply to a ritual check-in question, keeping the tone modest and understated rather than going into detail, not this context.\nSimilar chunks:\n- 挺好的，谢谢关心。 (Tǐng hǎo de, xièxie guānxīn.)\n- 还不是老样子嘛。 (Hái búshì lǎo yàngzi ma.)\n- 老样子，没什么变化。 (Lǎo yàngzi, méi shénme biànhuà.)"
+    },
+    {
+      "id": 3,
+      "ka": "social-culture",
+      "kaName": "Social & Culture",
+      "question": "There's a lull in the conversation and you fall back on commenting about the weather to keep things friendly. Which chunk fits best?",
+      "options": {
+        "A": "最近身体怎么样？ (Zuìjìn shēntǐ zěnmeyàng?)",
+        "B": "这几天热得受不了。 (Zhè jǐ tiān rè de shòubuliǎo.)",
+        "C": "老样子，没什么变化。 (Lǎo yàngzi, méi shénme biànhuà.)",
+        "D": "上哪儿去啊？ (Shàng nǎr qù a?)"
+      },
+      "correct": "B",
+      "explanation": "✗ 最近身体怎么样？ (Zuìjìn shēntǐ zěnmeyàng?) — \"How's your health been lately?\". This belongs to Polite Health & Work Check-ins — used for routine, ritual check-in questions about someone's health, work, or family that function as small talk rather than genuine requests for detailed information, not this context.\nSimilar chunks:\n- 家里人都好吧？ (Jiālǐ rén dōu hǎo ba?)\n- 一切都还顺利吧？ (Yíqiè dōu hái shùnlì ba?)\n- 工作忙不忙？ (Gōngzuò máng bu máng?)\n\n✓ Correct — 这几天热得受不了。 (Zhè jǐ tiān rè de shòubuliǎo.) — \"It's been unbearably hot these past few days\". This is a chunk for Chatting About the Weather: used for casual small talk about the weather, a safe, low-stakes topic for filling conversational gaps.\nSimilar chunks:\n- 外面挺冷的，多穿点儿。 (Wàimiàn tǐng lěng de, duō chuān diǎnr.)\n- 最近老下雨，真麻烦。 (Zuìjìn lǎo xiàyǔ, zhēn máfan.)\n- 今天天气真好。 (Jīntiān tiānqì zhēn hǎo.)\n\n✗ 老样子，没什么变化。 (Lǎo yàngzi, méi shénme biànhuà.) — \"Same as always, nothing new\". This belongs to Responding to Small Talk — used to give a brief, casual reply to a ritual check-in question, keeping the tone modest and understated rather than going into detail, not this context.\nSimilar chunks:\n- 还行，凑合过呗。 (Hái xíng, còuhe guò bei.)\n- 还不是老样子嘛。 (Hái búshì lǎo yàngzi ma.)\n- 挺好的，谢谢关心。 (Tǐng hǎo de, xièxie guānxīn.)\n\n✗ 上哪儿去啊？ (Shàng nǎr qù a?) — \"Where are you headed?\". This belongs to \"Have You Eaten?\" Style Openers — used as a formulaic conversational opener (like asking if someone has eaten, or where they're headed) that functions purely as a greeting, not a real request for information, not this context.\nSimilar chunks:\n- 去买菜啊？ (Qù mǎi cài a?)\n- 吃了，你呢？ (Chī le, nǐ ne?)\n- 忙着呢吧？ (Mángzhe ne ba?)"
+    },
+    {
+      "id": 4,
+      "ka": "social-culture",
+      "kaName": "Social & Culture",
+      "question": "There's a lull in the conversation and you fall back on commenting about the weather to keep things friendly. Which chunk fits best?",
+      "options": {
+        "A": "上哪儿去啊？ (Shàng nǎr qù a?)",
+        "B": "吃了吗？ (Chī le ma?)",
+        "C": "最近身体怎么样？ (Zuìjìn shēntǐ zěnmeyàng?)",
+        "D": "今天天气真好。 (Jīntiān tiānqì zhēn hǎo.)"
+      },
+      "correct": "D",
+      "explanation": "✗ 上哪儿去啊？ (Shàng nǎr qù a?) — \"Where are you headed?\". This belongs to \"Have You Eaten?\" Style Openers — used as a formulaic conversational opener (like asking if someone has eaten, or where they're headed) that functions purely as a greeting, not a real request for information, not this context.\nSimilar chunks:\n- 忙着呢吧？ (Mángzhe ne ba?)\n- 吃了吗？ (Chī le ma?)\n- 去买菜啊？ (Qù mǎi cài a?)\n\n✗ 吃了吗？ (Chī le ma?) — \"Have you eaten?\". This belongs to \"Have You Eaten?\" Style Openers — used as a formulaic conversational opener (like asking if someone has eaten, or where they're headed) that functions purely as a greeting, not a real request for information, not this context.\nSimilar chunks:\n- 上哪儿去啊？ (Shàng nǎr qù a?)\n- 吃了，你呢？ (Chī le, nǐ ne?)\n- 去买菜啊？ (Qù mǎi cài a?)\n\n✗ 最近身体怎么样？ (Zuìjìn shēntǐ zěnmeyàng?) — \"How's your health been lately?\". This belongs to Polite Health & Work Check-ins — used for routine, ritual check-in questions about someone's health, work, or family that function as small talk rather than genuine requests for detailed information, not this context.\nSimilar chunks:\n- 工作忙不忙？ (Gōngzuò máng bu máng?)\n- 最近在忙什么呢？ (Zuìjìn zài máng shénme ne?)\n- 家里人都好吧？ (Jiālǐ rén dōu hǎo ba?)\n\n✓ Correct — 今天天气真好。 (Jīntiān tiānqì zhēn hǎo.) — \"The weather's really nice today\". This is a chunk for Chatting About the Weather: used for casual small talk about the weather, a safe, low-stakes topic for filling conversational gaps.\nSimilar chunks:\n- 最近老下雨，真麻烦。 (Zuìjìn lǎo xiàyǔ, zhēn máfan.)\n- 外面挺冷的，多穿点儿。 (Wàimiàn tǐng lěng de, duō chuān diǎnr.)\n- 这几天热得受不了。 (Zhè jǐ tiān rè de shòubuliǎo.)"
+    },
+    {
+      "id": 5,
+      "ka": "social-culture",
+      "kaName": "Social & Culture",
+      "question": "You run into an acquaintance on the street and greet them with one of those ritual openers that isn't really a question at all. Which chunk fits best?",
+      "options": {
+        "A": "家里人都好吧？ (Jiālǐ rén dōu hǎo ba?)",
+        "B": "忙着呢吧？ (Mángzhe ne ba?)",
+        "C": "你今天气色不错啊。 (Nǐ jīntiān qìsè búcuò a.)",
+        "D": "外面挺冷的，多穿点儿。 (Wàimiàn tǐng lěng de, duō chuān diǎnr.)"
+      },
+      "correct": "B",
+      "explanation": "✗ 家里人都好吧？ (Jiālǐ rén dōu hǎo ba?) — \"Everyone at home doing well?\". This belongs to Polite Health & Work Check-ins — used for routine, ritual check-in questions about someone's health, work, or family that function as small talk rather than genuine requests for detailed information, not this context.\nSimilar chunks:\n- 工作忙不忙？ (Gōngzuò máng bu máng?)\n- 最近身体怎么样？ (Zuìjìn shēntǐ zěnmeyàng?)\n- 一切都还顺利吧？ (Yíqiè dōu hái shùnlì ba?)\n\n✓ Correct — 忙着呢吧？ (Mángzhe ne ba?) — \"Keeping busy, huh?\". This is a chunk for \"Have You Eaten?\" Style Openers: used as a formulaic conversational opener (like asking if someone has eaten, or where they're headed) that functions purely as a greeting, not a real request for information.\nSimilar chunks:\n- 上哪儿去啊？ (Shàng nǎr qù a?)\n- 吃了吗？ (Chī le ma?)\n- 去买菜啊？ (Qù mǎi cài a?)\n\n✗ 你今天气色不错啊。 (Nǐ jīntiān qìsè búcuò a.) — \"You look great today\". This belongs to Casual Compliments as Small Talk — used to pay a light, socially-expected compliment on someone's appearance or belongings as a way of being friendly, not necessarily a deeply sincere remark, not this context.\nSimilar chunks:\n- 你怎么一点都没变啊。 (Nǐ zěnme yìdiǎn dōu méi biàn a.)\n- 这件衣服真好看，在哪儿买的？ (Zhè jiàn yīfu zhēn hǎokàn, zài nǎr mǎi de?)\n- 你家布置得真温馨。 (Nǐ jiā bùzhì de zhēn wēnxīn.)\n\n✗ 外面挺冷的，多穿点儿。 (Wàimiàn tǐng lěng de, duō chuān diǎnr.) — \"It's pretty cold out, dress warmly\". This belongs to Chatting About the Weather — used for casual small talk about the weather, a safe, low-stakes topic for filling conversational gaps, not this context.\nSimilar chunks:\n- 今天天气真好。 (Jīntiān tiānqì zhēn hǎo.)\n- 最近老下雨，真麻烦。 (Zuìjìn lǎo xiàyǔ, zhēn máfan.)\n- 这几天热得受不了。 (Zhè jǐ tiān rè de shòubuliǎo.)"
+    },
+    {
+      "id": 6,
+      "ka": "social-culture",
+      "kaName": "Social & Culture",
+      "question": "You run into an acquaintance on the street and greet them with one of those ritual openers that isn't really a question at all. Which chunk fits best?",
+      "options": {
+        "A": "去买菜啊？ (Qù mǎi cài a?)",
+        "B": "家里人都好吧？ (Jiālǐ rén dōu hǎo ba?)",
+        "C": "你怎么一点都没变啊。 (Nǐ zěnme yìdiǎn dōu méi biàn a.)",
+        "D": "外面挺冷的，多穿点儿。 (Wàimiàn tǐng lěng de, duō chuān diǎnr.)"
+      },
+      "correct": "A",
+      "explanation": "✓ Correct — 去买菜啊？ (Qù mǎi cài a?) — \"Off to buy groceries?\". This is a chunk for \"Have You Eaten?\" Style Openers: used as a formulaic conversational opener (like asking if someone has eaten, or where they're headed) that functions purely as a greeting, not a real request for information.\nSimilar chunks:\n- 吃了吗？ (Chī le ma?)\n- 上哪儿去啊？ (Shàng nǎr qù a?)\n- 忙着呢吧？ (Mángzhe ne ba?)\n\n✗ 家里人都好吧？ (Jiālǐ rén dōu hǎo ba?) — \"Everyone at home doing well?\". This belongs to Polite Health & Work Check-ins — used for routine, ritual check-in questions about someone's health, work, or family that function as small talk rather than genuine requests for detailed information, not this context.\nSimilar chunks:\n- 一切都还顺利吧？ (Yíqiè dōu hái shùnlì ba?)\n- 最近身体怎么样？ (Zuìjìn shēntǐ zěnmeyàng?)\n- 最近在忙什么呢？ (Zuìjìn zài máng shénme ne?)\n\n✗ 你怎么一点都没变啊。 (Nǐ zěnme yìdiǎn dōu méi biàn a.) — \"You haven't changed a bit!\". This belongs to Casual Compliments as Small Talk — used to pay a light, socially-expected compliment on someone's appearance or belongings as a way of being friendly, not necessarily a deeply sincere remark, not this context.\nSimilar chunks:\n- 你今天气色不错啊。 (Nǐ jīntiān qìsè búcuò a.)\n- 这件衣服真好看，在哪儿买的？ (Zhè jiàn yīfu zhēn hǎokàn, zài nǎr mǎi de?)\n- 你家布置得真温馨。 (Nǐ jiā bùzhì de zhēn wēnxīn.)\n\n✗ 外面挺冷的，多穿点儿。 (Wàimiàn tǐng lěng de, duō chuān diǎnr.) — \"It's pretty cold out, dress warmly\". This belongs to Chatting About the Weather — used for casual small talk about the weather, a safe, low-stakes topic for filling conversational gaps, not this context.\nSimilar chunks:\n- 今天天气真好。 (Jīntiān tiānqì zhēn hǎo.)\n- 这几天热得受不了。 (Zhè jǐ tiān rè de shòubuliǎo.)\n- 最近老下雨，真麻烦。 (Zuìjìn lǎo xiàyǔ, zhēn máfan.)"
+    },
+    {
+      "id": 7,
+      "ka": "social-culture",
+      "kaName": "Social & Culture",
+      "question": "You want to break the ice with a lighthearted, friendly compliment about how someone looks or something they own. Which chunk fits best?",
+      "options": {
+        "A": "家里人都好吧？ (Jiālǐ rén dōu hǎo ba?)",
+        "B": "外面挺冷的，多穿点儿。 (Wàimiàn tǐng lěng de, duō chuān diǎnr.)",
+        "C": "你家布置得真温馨。 (Nǐ jiā bùzhì de zhēn wēnxīn.)",
+        "D": "上哪儿去啊？ (Shàng nǎr qù a?)"
+      },
+      "correct": "C",
+      "explanation": "✗ 家里人都好吧？ (Jiālǐ rén dōu hǎo ba?) — \"Everyone at home doing well?\". This belongs to Polite Health & Work Check-ins — used for routine, ritual check-in questions about someone's health, work, or family that function as small talk rather than genuine requests for detailed information, not this context.\nSimilar chunks:\n- 工作忙不忙？ (Gōngzuò máng bu máng?)\n- 一切都还顺利吧？ (Yíqiè dōu hái shùnlì ba?)\n- 最近身体怎么样？ (Zuìjìn shēntǐ zěnmeyàng?)\n\n✗ 外面挺冷的，多穿点儿。 (Wàimiàn tǐng lěng de, duō chuān diǎnr.) — \"It's pretty cold out, dress warmly\". This belongs to Chatting About the Weather — used for casual small talk about the weather, a safe, low-stakes topic for filling conversational gaps, not this context.\nSimilar chunks:\n- 今天天气真好。 (Jīntiān tiānqì zhēn hǎo.)\n- 这几天热得受不了。 (Zhè jǐ tiān rè de shòubuliǎo.)\n- 最近老下雨，真麻烦。 (Zuìjìn lǎo xiàyǔ, zhēn máfan.)\n\n✓ Correct — 你家布置得真温馨。 (Nǐ jiā bùzhì de zhēn wēnxīn.) — \"Your place is decorated so cozily\". This is a chunk for Casual Compliments as Small Talk: used to pay a light, socially-expected compliment on someone's appearance or belongings as a way of being friendly, not necessarily a deeply sincere remark.\nSimilar chunks:\n- 这件衣服真好看，在哪儿买的？ (Zhè jiàn yīfu zhēn hǎokàn, zài nǎr mǎi de?)\n- 你怎么一点都没变啊。 (Nǐ zěnme yìdiǎn dōu méi biàn a.)\n- 你今天气色不错啊。 (Nǐ jīntiān qìsè búcuò a.)\n\n✗ 上哪儿去啊？ (Shàng nǎr qù a?) — \"Where are you headed?\". This belongs to \"Have You Eaten?\" Style Openers — used as a formulaic conversational opener (like asking if someone has eaten, or where they're headed) that functions purely as a greeting, not a real request for information, not this context.\nSimilar chunks:\n- 去买菜啊？ (Qù mǎi cài a?)\n- 吃了，你呢？ (Chī le, nǐ ne?)\n- 吃了吗？ (Chī le ma?)"
+    },
+    {
+      "id": 8,
+      "ka": "social-culture",
+      "kaName": "Social & Culture",
+      "question": "You want to break the ice with a lighthearted, friendly compliment about how someone looks or something they own. Which chunk fits best?",
+      "options": {
+        "A": "这件衣服真好看，在哪儿买的？ (Zhè jiàn yīfu zhēn hǎokàn, zài nǎr mǎi de?)",
+        "B": "去买菜啊？ (Qù mǎi cài a?)",
+        "C": "一切都还顺利吧？ (Yíqiè dōu hái shùnlì ba?)",
+        "D": "吃了吗？ (Chī le ma?)"
+      },
+      "correct": "A",
+      "explanation": "✓ Correct — 这件衣服真好看，在哪儿买的？ (Zhè jiàn yīfu zhēn hǎokàn, zài nǎr mǎi de?) — \"That outfit looks really nice, where'd you get it?\". This is a chunk for Casual Compliments as Small Talk: used to pay a light, socially-expected compliment on someone's appearance or belongings as a way of being friendly, not necessarily a deeply sincere remark.\nSimilar chunks:\n- 你家布置得真温馨。 (Nǐ jiā bùzhì de zhēn wēnxīn.)\n- 你怎么一点都没变啊。 (Nǐ zěnme yìdiǎn dōu méi biàn a.)\n- 你今天气色不错啊。 (Nǐ jīntiān qìsè búcuò a.)\n\n✗ 去买菜啊？ (Qù mǎi cài a?) — \"Off to buy groceries?\". This belongs to \"Have You Eaten?\" Style Openers — used as a formulaic conversational opener (like asking if someone has eaten, or where they're headed) that functions purely as a greeting, not a real request for information, not this context.\nSimilar chunks:\n- 吃了吗？ (Chī le ma?)\n- 上哪儿去啊？ (Shàng nǎr qù a?)\n- 忙着呢吧？ (Mángzhe ne ba?)\n\n✗ 一切都还顺利吧？ (Yíqiè dōu hái shùnlì ba?) — \"Everything going smoothly?\". This belongs to Polite Health & Work Check-ins — used for routine, ritual check-in questions about someone's health, work, or family that function as small talk rather than genuine requests for detailed information, not this context.\nSimilar chunks:\n- 家里人都好吧？ (Jiālǐ rén dōu hǎo ba?)\n- 最近在忙什么呢？ (Zuìjìn zài máng shénme ne?)\n- 最近身体怎么样？ (Zuìjìn shēntǐ zěnmeyàng?)\n\n✗ 吃了吗？ (Chī le ma?) — \"Have you eaten?\". This belongs to \"Have You Eaten?\" Style Openers — used as a formulaic conversational opener (like asking if someone has eaten, or where they're headed) that functions purely as a greeting, not a real request for information, not this context.\nSimilar chunks:\n- 上哪儿去啊？ (Shàng nǎr qù a?)\n- 去买菜啊？ (Qù mǎi cài a?)\n- 忙着呢吧？ (Mángzhe ne ba?)"
+    },
+    {
+      "id": 9,
+      "ka": "social-culture",
+      "kaName": "Social & Culture",
+      "question": "Someone just asked you one of those routine \"how's it going\" questions, and you need a natural, low-key reply. Which chunk fits best?",
+      "options": {
+        "A": "一切都还顺利吧？ (Yíqiè dōu hái shùnlì ba?)",
+        "B": "工作忙不忙？ (Gōngzuò máng bu máng?)",
+        "C": "还行，凑合过呗。 (Hái xíng, còuhe guò bei.)",
+        "D": "这件衣服真好看，在哪儿买的？ (Zhè jiàn yīfu zhēn hǎokàn, zài nǎr mǎi de?)"
+      },
+      "correct": "C",
+      "explanation": "✗ 一切都还顺利吧？ (Yíqiè dōu hái shùnlì ba?) — \"Everything going smoothly?\". This belongs to Polite Health & Work Check-ins — used for routine, ritual check-in questions about someone's health, work, or family that function as small talk rather than genuine requests for detailed information, not this context.\nSimilar chunks:\n- 最近在忙什么呢？ (Zuìjìn zài máng shénme ne?)\n- 家里人都好吧？ (Jiālǐ rén dōu hǎo ba?)\n- 最近身体怎么样？ (Zuìjìn shēntǐ zěnmeyàng?)\n\n✗ 工作忙不忙？ (Gōngzuò máng bu máng?) — \"Busy with work these days?\". This belongs to Polite Health & Work Check-ins — used for routine, ritual check-in questions about someone's health, work, or family that function as small talk rather than genuine requests for detailed information, not this context.\nSimilar chunks:\n- 家里人都好吧？ (Jiālǐ rén dōu hǎo ba?)\n- 一切都还顺利吧？ (Yíqiè dōu hái shùnlì ba?)\n- 最近身体怎么样？ (Zuìjìn shēntǐ zěnmeyàng?)\n\n✓ Correct — 还行，凑合过呗。 (Hái xíng, còuhe guò bei.) — \"It's alright, just getting by\". This is a chunk for Responding to Small Talk: used to give a brief, casual reply to a ritual check-in question, keeping the tone modest and understated rather than going into detail.\nSimilar chunks:\n- 老样子，没什么变化。 (Lǎo yàngzi, méi shénme biànhuà.)\n- 挺好的，谢谢关心。 (Tǐng hǎo de, xièxie guānxīn.)\n- 还不是老样子嘛。 (Hái búshì lǎo yàngzi ma.)\n\n✗ 这件衣服真好看，在哪儿买的？ (Zhè jiàn yīfu zhēn hǎokàn, zài nǎr mǎi de?) — \"That outfit looks really nice, where'd you get it?\". This belongs to Casual Compliments as Small Talk — used to pay a light, socially-expected compliment on someone's appearance or belongings as a way of being friendly, not necessarily a deeply sincere remark, not this context.\nSimilar chunks:\n- 你怎么一点都没变啊。 (Nǐ zěnme yìdiǎn dōu méi biàn a.)\n- 你今天气色不错啊。 (Nǐ jīntiān qìsè búcuò a.)\n- 你家布置得真温馨。 (Nǐ jiā bùzhì de zhēn wēnxīn.)"
+    },
+    {
+      "id": 10,
+      "ka": "social-culture",
+      "kaName": "Social & Culture",
+      "question": "Someone just asked you one of those routine \"how's it going\" questions, and you need a natural, low-key reply. Which chunk fits best?",
+      "options": {
+        "A": "这几天热得受不了。 (Zhè jǐ tiān rè de shòubuliǎo.)",
+        "B": "外面挺冷的，多穿点儿。 (Wàimiàn tǐng lěng de, duō chuān diǎnr.)",
+        "C": "老样子，没什么变化。 (Lǎo yàngzi, méi shénme biànhuà.)",
+        "D": "你家布置得真温馨。 (Nǐ jiā bùzhì de zhēn wēnxīn.)"
+      },
+      "correct": "C",
+      "explanation": "✗ 这几天热得受不了。 (Zhè jǐ tiān rè de shòubuliǎo.) — \"It's been unbearably hot these past few days\". This belongs to Chatting About the Weather — used for casual small talk about the weather, a safe, low-stakes topic for filling conversational gaps, not this context.\nSimilar chunks:\n- 外面挺冷的，多穿点儿。 (Wàimiàn tǐng lěng de, duō chuān diǎnr.)\n- 最近老下雨，真麻烦。 (Zuìjìn lǎo xiàyǔ, zhēn máfan.)\n- 今天天气真好。 (Jīntiān tiānqì zhēn hǎo.)\n\n✗ 外面挺冷的，多穿点儿。 (Wàimiàn tǐng lěng de, duō chuān diǎnr.) — \"It's pretty cold out, dress warmly\". This belongs to Chatting About the Weather — used for casual small talk about the weather, a safe, low-stakes topic for filling conversational gaps, not this context.\nSimilar chunks:\n- 这几天热得受不了。 (Zhè jǐ tiān rè de shòubuliǎo.)\n- 今天天气真好。 (Jīntiān tiānqì zhēn hǎo.)\n- 最近老下雨，真麻烦。 (Zuìjìn lǎo xiàyǔ, zhēn máfan.)\n\n✓ Correct — 老样子，没什么变化。 (Lǎo yàngzi, méi shénme biànhuà.) — \"Same as always, nothing new\". This is a chunk for Responding to Small Talk: used to give a brief, casual reply to a ritual check-in question, keeping the tone modest and understated rather than going into detail.\nSimilar chunks:\n- 还行，凑合过呗。 (Hái xíng, còuhe guò bei.)\n- 挺好的，谢谢关心。 (Tǐng hǎo de, xièxie guānxīn.)\n- 还不是老样子嘛。 (Hái búshì lǎo yàngzi ma.)\n\n✗ 你家布置得真温馨。 (Nǐ jiā bùzhì de zhēn wēnxīn.) — \"Your place is decorated so cozily\". This belongs to Casual Compliments as Small Talk — used to pay a light, socially-expected compliment on someone's appearance or belongings as a way of being friendly, not necessarily a deeply sincere remark, not this context.\nSimilar chunks:\n- 你今天气色不错啊。 (Nǐ jīntiān qìsè búcuò a.)\n- 你怎么一点都没变啊。 (Nǐ zěnme yìdiǎn dōu méi biàn a.)\n- 这件衣服真好看，在哪儿买的？ (Zhè jiàn yīfu zhēn hǎokàn, zài nǎr mǎi de?)"
+    }
+  ]
+}
