@@ -33,11 +33,14 @@ TOPICS = [
     ("tang-qua-phep-lich-su", "Gift-Giving Etiquette", "social-culture", "Social & Culture"),
     ("hoi-tham-gia-dinh-tan-gau", "Asking About Family & Everyday Chit-Chat", "social-culture", "Social & Culture"),
     ("an-ui-dong-cam", "Comforting & Expressing Empathy", "social-culture", "Social & Culture"),
+    ("xin-loi-phan-nan", "Apologizing & Making Complaints", "social-culture", "Social & Culture"),
 
     ("mua-sam-tra-gia", "Shopping & Bargaining", "everyday-practical", "Everyday Practical"),
     ("di-lai-hoi-duong", "Getting Around, Directions & Taxis", "everyday-practical", "Everyday Practical"),
     ("goi-mon-an-uong", "Ordering Food & Dining Out", "everyday-practical", "Everyday Practical"),
     ("ket-ban-hen-gap", "Making Friends & Making Plans", "everyday-practical", "Everyday Practical"),
+    ("kham-benh-hieu-thuoc", "Seeing a Doctor & Pharmacy Visits", "everyday-practical", "Everyday Practical"),
+    ("san-bay-khach-san", "Airport, Hotel & Travel Basics", "everyday-practical", "Everyday Practical"),
 
     ("cau-gio-suy-nghi", "Buying Time to Think", "improvising", "Improvising When Stuck"),
     ("dien-dat-lai-bi-tu", "Paraphrasing When You're Stuck", "improvising", "Improvising When Stuck"),

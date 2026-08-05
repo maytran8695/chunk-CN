@@ -1,0 +1,174 @@
+{
+  "examId": "kham-benh-hieu-thuoc",
+  "title": "Seeing a Doctor & Pharmacy Visits",
+  "questions": [
+    {
+      "id": 1,
+      "ka": "everyday-practical",
+      "kaName": "Everyday Practical",
+      "question": "You're at the doctor's office or pharmacy and need to describe what's wrong with you. Which chunk fits best?",
+      "options": {
+        "A": "我头很疼。 (Wǒ tóu hěn téng.)",
+        "B": "有没有治感冒的药？ (Yǒu méiyǒu zhì gǎnmào de yào?)",
+        "C": "麻烦开个发票。 (Máfan kāi ge fāpiào.)",
+        "D": "这个需要自费吗？ (Zhège xūyào zìfèi ma?)"
+      },
+      "correct": "A",
+      "explanation": "✓ Correct — 我头很疼。 (Wǒ tóu hěn téng.) — \"My head hurts a lot\". This is a chunk for Describing Symptoms: used to describe symptoms or how one is feeling to a doctor or pharmacist.\nSimilar chunks:\n- 我有点发烧。 (Wǒ yǒudiǎn fāshāo.)\n- 我肚子不舒服。 (Wǒ dùzi bù shūfu.)\n- 我从昨天开始就这样了。 (Wǒ cóng zuótiān kāishǐ jiù zhèyàng le.)\n\n✗ 有没有治感冒的药？ (Yǒu méiyǒu zhì gǎnmào de yào?) — \"Do you have any medicine for a cold?\". This belongs to At the Pharmacy — used when asking a pharmacist for medicine or how to take it, not this context.\nSimilar chunks:\n- 一天吃几次？ (Yì tiān chī jǐ cì?)\n- 饭前还是饭后吃？ (Fàn qián háishi fàn hòu chī?)\n- 这个药怎么吃？ (Zhège yào zěnme chī?)\n\n✗ 麻烦开个发票。 (Máfan kāi ge fāpiào.) — \"Could you issue a receipt, please?\". This belongs to Payment & Insurance — used when handling payment, insurance, or receipts related to medical visits, not this context.\nSimilar chunks:\n- 可以用医保吗？ (Kěyǐ yòng yībǎo ma?)\n- 这个需要自费吗？ (Zhège xūyào zìfèi ma?)\n\n✗ 这个需要自费吗？ (Zhège xūyào zìfèi ma?) — \"Do I need to pay for this out of pocket?\". This belongs to Payment & Insurance — used when handling payment, insurance, or receipts related to medical visits, not this context.\nSimilar chunks:\n- 可以用医保吗？ (Kěyǐ yòng yībǎo ma?)\n- 麻烦开个发票。 (Máfan kāi ge fāpiào.)"
+    },
+    {
+      "id": 2,
+      "ka": "everyday-practical",
+      "kaName": "Everyday Practical",
+      "question": "You're at the doctor's office or pharmacy and need to describe what's wrong with you. Which chunk fits best?",
+      "options": {
+        "A": "我肚子不舒服。 (Wǒ dùzi bù shūfu.)",
+        "B": "请问今天还能加号吗？ (Qǐngwèn jīntiān hái néng jiā hào ma?)",
+        "C": "多喝水，好好休息。 (Duō hē shuǐ, hǎohǎo xiūxi.)",
+        "D": "可以用医保吗？ (Kěyǐ yòng yībǎo ma?)"
+      },
+      "correct": "A",
+      "explanation": "✓ Correct — 我肚子不舒服。 (Wǒ dùzi bù shūfu.) — \"My stomach feels uncomfortable\". This is a chunk for Describing Symptoms: used to describe symptoms or how one is feeling to a doctor or pharmacist.\nSimilar chunks:\n- 我从昨天开始就这样了。 (Wǒ cóng zuótiān kāishǐ jiù zhèyàng le.)\n- 我头很疼。 (Wǒ tóu hěn téng.)\n- 我一直咳嗽。 (Wǒ yìzhí késou.)\n\n✗ 请问今天还能加号吗？ (Qǐngwèn jīntiān hái néng jiā hào ma?) — \"Excuse me, can I still get a same-day appointment slot?\". This belongs to Asking to See a Doctor — used when registering, booking, or asking to see a doctor, not this context.\nSimilar chunks:\n- 我想挂内科。 (Wǒ xiǎng guà nèikē.)\n- 大概要等多久？ (Dàgài yào děng duō jiǔ?)\n- 我想挂号。 (Wǒ xiǎng guàhào.)\n\n✗ 多喝水，好好休息。 (Duō hē shuǐ, hǎohǎo xiūxi.) — \"Drink more water and get plenty of rest\". This belongs to Doctor's Questions & Instructions — used by a doctor asking about symptoms or giving medical instructions, not this context.\nSimilar chunks:\n- 先量一下体温。 (Xiān liáng yíxià tǐwēn.)\n- 你哪里不舒服？ (Nǐ nǎlǐ bù shūfu?)\n- 你对什么过敏吗？ (Nǐ duì shénme guòmǐn ma?)\n\n✗ 可以用医保吗？ (Kěyǐ yòng yībǎo ma?) — \"Can I use my medical insurance?\". This belongs to Payment & Insurance — used when handling payment, insurance, or receipts related to medical visits, not this context.\nSimilar chunks:\n- 这个需要自费吗？ (Zhège xūyào zìfèi ma?)\n- 麻烦开个发票。 (Máfan kāi ge fāpiào.)"
+    },
+    {
+      "id": 3,
+      "ka": "everyday-practical",
+      "kaName": "Everyday Practical",
+      "question": "You need to arrange to see a doctor at a clinic or hospital. Which chunk fits best?",
+      "options": {
+        "A": "我头很疼。 (Wǒ tóu hěn téng.)",
+        "B": "我想挂号。 (Wǒ xiǎng guàhào.)",
+        "C": "这个需要自费吗？ (Zhège xūyào zìfèi ma?)",
+        "D": "一天吃几次？ (Yì tiān chī jǐ cì?)"
+      },
+      "correct": "B",
+      "explanation": "✗ 我头很疼。 (Wǒ tóu hěn téng.) — \"My head hurts a lot\". This belongs to Describing Symptoms — used to describe symptoms or how one is feeling to a doctor or pharmacist, not this context.\nSimilar chunks:\n- 我一直咳嗽。 (Wǒ yìzhí késou.)\n- 我从昨天开始就这样了。 (Wǒ cóng zuótiān kāishǐ jiù zhèyàng le.)\n- 我有点发烧。 (Wǒ yǒudiǎn fāshāo.)\n\n✓ Correct — 我想挂号。 (Wǒ xiǎng guàhào.) — \"I'd like to register for a doctor's visit\". This is a chunk for Asking to See a Doctor: used when registering, booking, or asking to see a doctor.\nSimilar chunks:\n- 大概要等多久？ (Dàgài yào děng duō jiǔ?)\n- 请问今天还能加号吗？ (Qǐngwèn jīntiān hái néng jiā hào ma?)\n- 我想挂内科。 (Wǒ xiǎng guà nèikē.)\n\n✗ 这个需要自费吗？ (Zhège xūyào zìfèi ma?) — \"Do I need to pay for this out of pocket?\". This belongs to Payment & Insurance — used when handling payment, insurance, or receipts related to medical visits, not this context.\nSimilar chunks:\n- 可以用医保吗？ (Kěyǐ yòng yībǎo ma?)\n- 麻烦开个发票。 (Máfan kāi ge fāpiào.)\n\n✗ 一天吃几次？ (Yì tiān chī jǐ cì?) — \"How many times a day do I take it?\". This belongs to At the Pharmacy — used when asking a pharmacist for medicine or how to take it, not this context.\nSimilar chunks:\n- 饭前还是饭后吃？ (Fàn qián háishi fàn hòu chī?)\n- 有没有治感冒的药？ (Yǒu méiyǒu zhì gǎnmào de yào?)\n- 这个药怎么吃？ (Zhège yào zěnme chī?)"
+    },
+    {
+      "id": 4,
+      "ka": "everyday-practical",
+      "kaName": "Everyday Practical",
+      "question": "You need to arrange to see a doctor at a clinic or hospital. Which chunk fits best?",
+      "options": {
+        "A": "我想挂内科。 (Wǒ xiǎng guà nèikē.)",
+        "B": "我有点发烧。 (Wǒ yǒudiǎn fāshāo.)",
+        "C": "我头很疼。 (Wǒ tóu hěn téng.)",
+        "D": "你哪里不舒服？ (Nǐ nǎlǐ bù shūfu?)"
+      },
+      "correct": "A",
+      "explanation": "✓ Correct — 我想挂内科。 (Wǒ xiǎng guà nèikē.) — \"I'd like to see internal medicine\". This is a chunk for Asking to See a Doctor: used when registering, booking, or asking to see a doctor.\nSimilar chunks:\n- 请问今天还能加号吗？ (Qǐngwèn jīntiān hái néng jiā hào ma?)\n- 大概要等多久？ (Dàgài yào děng duō jiǔ?)\n- 我想挂号。 (Wǒ xiǎng guàhào.)\n\n✗ 我有点发烧。 (Wǒ yǒudiǎn fāshāo.) — \"I have a bit of a fever\". This belongs to Describing Symptoms — used to describe symptoms or how one is feeling to a doctor or pharmacist, not this context.\nSimilar chunks:\n- 我一直咳嗽。 (Wǒ yìzhí késou.)\n- 我肚子不舒服。 (Wǒ dùzi bù shūfu.)\n- 我从昨天开始就这样了。 (Wǒ cóng zuótiān kāishǐ jiù zhèyàng le.)\n\n✗ 我头很疼。 (Wǒ tóu hěn téng.) — \"My head hurts a lot\". This belongs to Describing Symptoms — used to describe symptoms or how one is feeling to a doctor or pharmacist, not this context.\nSimilar chunks:\n- 我一直咳嗽。 (Wǒ yìzhí késou.)\n- 我有点发烧。 (Wǒ yǒudiǎn fāshāo.)\n- 我肚子不舒服。 (Wǒ dùzi bù shūfu.)\n\n✗ 你哪里不舒服？ (Nǐ nǎlǐ bù shūfu?) — \"Where does it hurt / what's wrong?\". This belongs to Doctor's Questions & Instructions — used by a doctor asking about symptoms or giving medical instructions, not this context.\nSimilar chunks:\n- 你对什么过敏吗？ (Nǐ duì shénme guòmǐn ma?)\n- 多喝水，好好休息。 (Duō hē shuǐ, hǎohǎo xiūxi.)\n- 先量一下体温。 (Xiān liáng yíxià tǐwēn.)"
+    },
+    {
+      "id": 5,
+      "ka": "everyday-practical",
+      "kaName": "Everyday Practical",
+      "question": "You're at the pharmacy asking about medicine. Which chunk fits best?",
+      "options": {
+        "A": "我一直咳嗽。 (Wǒ yìzhí késou.)",
+        "B": "饭前还是饭后吃？ (Fàn qián háishi fàn hòu chī?)",
+        "C": "你哪里不舒服？ (Nǐ nǎlǐ bù shūfu?)",
+        "D": "请问今天还能加号吗？ (Qǐngwèn jīntiān hái néng jiā hào ma?)"
+      },
+      "correct": "B",
+      "explanation": "✗ 我一直咳嗽。 (Wǒ yìzhí késou.) — \"I've been coughing constantly\". This belongs to Describing Symptoms — used to describe symptoms or how one is feeling to a doctor or pharmacist, not this context.\nSimilar chunks:\n- 我有点发烧。 (Wǒ yǒudiǎn fāshāo.)\n- 我头很疼。 (Wǒ tóu hěn téng.)\n- 我从昨天开始就这样了。 (Wǒ cóng zuótiān kāishǐ jiù zhèyàng le.)\n\n✓ Correct — 饭前还是饭后吃？ (Fàn qián háishi fàn hòu chī?) — \"Before or after meals?\". This is a chunk for At the Pharmacy: used when asking a pharmacist for medicine or how to take it.\nSimilar chunks:\n- 一天吃几次？ (Yì tiān chī jǐ cì?)\n- 这个药怎么吃？ (Zhège yào zěnme chī?)\n- 有没有治感冒的药？ (Yǒu méiyǒu zhì gǎnmào de yào?)\n\n✗ 你哪里不舒服？ (Nǐ nǎlǐ bù shūfu?) — \"Where does it hurt / what's wrong?\". This belongs to Doctor's Questions & Instructions — used by a doctor asking about symptoms or giving medical instructions, not this context.\nSimilar chunks:\n- 先量一下体温。 (Xiān liáng yíxià tǐwēn.)\n- 多喝水，好好休息。 (Duō hē shuǐ, hǎohǎo xiūxi.)\n- 你对什么过敏吗？ (Nǐ duì shénme guòmǐn ma?)\n\n✗ 请问今天还能加号吗？ (Qǐngwèn jīntiān hái néng jiā hào ma?) — \"Excuse me, can I still get a same-day appointment slot?\". This belongs to Asking to See a Doctor — used when registering, booking, or asking to see a doctor, not this context.\nSimilar chunks:\n- 我想挂号。 (Wǒ xiǎng guàhào.)\n- 我想挂内科。 (Wǒ xiǎng guà nèikē.)\n- 大概要等多久？ (Dàgài yào děng duō jiǔ?)"
+    },
+    {
+      "id": 6,
+      "ka": "everyday-practical",
+      "kaName": "Everyday Practical",
+      "question": "You're at the pharmacy asking about medicine. Which chunk fits best?",
+      "options": {
+        "A": "这个药怎么吃？ (Zhège yào zěnme chī?)",
+        "B": "多喝水，好好休息。 (Duō hē shuǐ, hǎohǎo xiūxi.)",
+        "C": "我一直咳嗽。 (Wǒ yìzhí késou.)",
+        "D": "可以用医保吗？ (Kěyǐ yòng yībǎo ma?)"
+      },
+      "correct": "A",
+      "explanation": "✓ Correct — 这个药怎么吃？ (Zhège yào zěnme chī?) — \"How do I take this medicine?\". This is a chunk for At the Pharmacy: used when asking a pharmacist for medicine or how to take it.\nSimilar chunks:\n- 一天吃几次？ (Yì tiān chī jǐ cì?)\n- 饭前还是饭后吃？ (Fàn qián háishi fàn hòu chī?)\n- 有没有治感冒的药？ (Yǒu méiyǒu zhì gǎnmào de yào?)\n\n✗ 多喝水，好好休息。 (Duō hē shuǐ, hǎohǎo xiūxi.) — \"Drink more water and get plenty of rest\". This belongs to Doctor's Questions & Instructions — used by a doctor asking about symptoms or giving medical instructions, not this context.\nSimilar chunks:\n- 你哪里不舒服？ (Nǐ nǎlǐ bù shūfu?)\n- 你对什么过敏吗？ (Nǐ duì shénme guòmǐn ma?)\n- 先量一下体温。 (Xiān liáng yíxià tǐwēn.)\n\n✗ 我一直咳嗽。 (Wǒ yìzhí késou.) — \"I've been coughing constantly\". This belongs to Describing Symptoms — used to describe symptoms or how one is feeling to a doctor or pharmacist, not this context.\nSimilar chunks:\n- 我头很疼。 (Wǒ tóu hěn téng.)\n- 我有点发烧。 (Wǒ yǒudiǎn fāshāo.)\n- 我肚子不舒服。 (Wǒ dùzi bù shūfu.)\n\n✗ 可以用医保吗？ (Kěyǐ yòng yībǎo ma?) — \"Can I use my medical insurance?\". This belongs to Payment & Insurance — used when handling payment, insurance, or receipts related to medical visits, not this context.\nSimilar chunks:\n- 麻烦开个发票。 (Máfan kāi ge fāpiào.)\n- 这个需要自费吗？ (Zhège xūyào zìfèi ma?)"
+    },
+    {
+      "id": 7,
+      "ka": "everyday-practical",
+      "kaName": "Everyday Practical",
+      "question": "The doctor or pharmacist is asking you questions or giving instructions, and you need to understand or respond. Which chunk fits best?",
+      "options": {
+        "A": "一天吃几次？ (Yì tiān chī jǐ cì?)",
+        "B": "我从昨天开始就这样了。 (Wǒ cóng zuótiān kāishǐ jiù zhèyàng le.)",
+        "C": "多喝水，好好休息。 (Duō hē shuǐ, hǎohǎo xiūxi.)",
+        "D": "这个需要自费吗？ (Zhège xūyào zìfèi ma?)"
+      },
+      "correct": "C",
+      "explanation": "✗ 一天吃几次？ (Yì tiān chī jǐ cì?) — \"How many times a day do I take it?\". This belongs to At the Pharmacy — used when asking a pharmacist for medicine or how to take it, not this context.\nSimilar chunks:\n- 有没有治感冒的药？ (Yǒu méiyǒu zhì gǎnmào de yào?)\n- 饭前还是饭后吃？ (Fàn qián háishi fàn hòu chī?)\n- 这个药怎么吃？ (Zhège yào zěnme chī?)\n\n✗ 我从昨天开始就这样了。 (Wǒ cóng zuótiān kāishǐ jiù zhèyàng le.) — \"I've been like this since yesterday\". This belongs to Describing Symptoms — used to describe symptoms or how one is feeling to a doctor or pharmacist, not this context.\nSimilar chunks:\n- 我肚子不舒服。 (Wǒ dùzi bù shūfu.)\n- 我头很疼。 (Wǒ tóu hěn téng.)\n- 我一直咳嗽。 (Wǒ yìzhí késou.)\n\n✓ Correct — 多喝水，好好休息。 (Duō hē shuǐ, hǎohǎo xiūxi.) — \"Drink more water and get plenty of rest\". This is a chunk for Doctor's Questions & Instructions: used by a doctor asking about symptoms or giving medical instructions.\nSimilar chunks:\n- 你哪里不舒服？ (Nǐ nǎlǐ bù shūfu?)\n- 你对什么过敏吗？ (Nǐ duì shénme guòmǐn ma?)\n- 先量一下体温。 (Xiān liáng yíxià tǐwēn.)\n\n✗ 这个需要自费吗？ (Zhège xūyào zìfèi ma?) — \"Do I need to pay for this out of pocket?\". This belongs to Payment & Insurance — used when handling payment, insurance, or receipts related to medical visits, not this context.\nSimilar chunks:\n- 麻烦开个发票。 (Máfan kāi ge fāpiào.)\n- 可以用医保吗？ (Kěyǐ yòng yībǎo ma?)"
+    },
+    {
+      "id": 8,
+      "ka": "everyday-practical",
+      "kaName": "Everyday Practical",
+      "question": "The doctor or pharmacist is asking you questions or giving instructions, and you need to understand or respond. Which chunk fits best?",
+      "options": {
+        "A": "你对什么过敏吗？ (Nǐ duì shénme guòmǐn ma?)",
+        "B": "饭前还是饭后吃？ (Fàn qián háishi fàn hòu chī?)",
+        "C": "我从昨天开始就这样了。 (Wǒ cóng zuótiān kāishǐ jiù zhèyàng le.)",
+        "D": "有没有治感冒的药？ (Yǒu méiyǒu zhì gǎnmào de yào?)"
+      },
+      "correct": "A",
+      "explanation": "✓ Correct — 你对什么过敏吗？ (Nǐ duì shénme guòmǐn ma?) — \"Are you allergic to anything?\". This is a chunk for Doctor's Questions & Instructions: used by a doctor asking about symptoms or giving medical instructions.\nSimilar chunks:\n- 多喝水，好好休息。 (Duō hē shuǐ, hǎohǎo xiūxi.)\n- 先量一下体温。 (Xiān liáng yíxià tǐwēn.)\n- 你哪里不舒服？ (Nǐ nǎlǐ bù shūfu?)\n\n✗ 饭前还是饭后吃？ (Fàn qián háishi fàn hòu chī?) — \"Before or after meals?\". This belongs to At the Pharmacy — used when asking a pharmacist for medicine or how to take it, not this context.\nSimilar chunks:\n- 一天吃几次？ (Yì tiān chī jǐ cì?)\n- 这个药怎么吃？ (Zhège yào zěnme chī?)\n- 有没有治感冒的药？ (Yǒu méiyǒu zhì gǎnmào de yào?)\n\n✗ 我从昨天开始就这样了。 (Wǒ cóng zuótiān kāishǐ jiù zhèyàng le.) — \"I've been like this since yesterday\". This belongs to Describing Symptoms — used to describe symptoms or how one is feeling to a doctor or pharmacist, not this context.\nSimilar chunks:\n- 我有点发烧。 (Wǒ yǒudiǎn fāshāo.)\n- 我一直咳嗽。 (Wǒ yìzhí késou.)\n- 我头很疼。 (Wǒ tóu hěn téng.)\n\n✗ 有没有治感冒的药？ (Yǒu méiyǒu zhì gǎnmào de yào?) — \"Do you have any medicine for a cold?\". This belongs to At the Pharmacy — used when asking a pharmacist for medicine or how to take it, not this context.\nSimilar chunks:\n- 饭前还是饭后吃？ (Fàn qián háishi fàn hòu chī?)\n- 这个药怎么吃？ (Zhège yào zěnme chī?)\n- 一天吃几次？ (Yì tiān chī jǐ cì?)"
+    },
+    {
+      "id": 9,
+      "ka": "everyday-practical",
+      "kaName": "Everyday Practical",
+      "question": "You need to sort out payment or insurance at the clinic or pharmacy. Which chunk fits best?",
+      "options": {
+        "A": "饭前还是饭后吃？ (Fàn qián háishi fàn hòu chī?)",
+        "B": "我从昨天开始就这样了。 (Wǒ cóng zuótiān kāishǐ jiù zhèyàng le.)",
+        "C": "可以用医保吗？ (Kěyǐ yòng yībǎo ma?)",
+        "D": "我有点发烧。 (Wǒ yǒudiǎn fāshāo.)"
+      },
+      "correct": "C",
+      "explanation": "✗ 饭前还是饭后吃？ (Fàn qián háishi fàn hòu chī?) — \"Before or after meals?\". This belongs to At the Pharmacy — used when asking a pharmacist for medicine or how to take it, not this context.\nSimilar chunks:\n- 一天吃几次？ (Yì tiān chī jǐ cì?)\n- 有没有治感冒的药？ (Yǒu méiyǒu zhì gǎnmào de yào?)\n- 这个药怎么吃？ (Zhège yào zěnme chī?)\n\n✗ 我从昨天开始就这样了。 (Wǒ cóng zuótiān kāishǐ jiù zhèyàng le.) — \"I've been like this since yesterday\". This belongs to Describing Symptoms — used to describe symptoms or how one is feeling to a doctor or pharmacist, not this context.\nSimilar chunks:\n- 我有点发烧。 (Wǒ yǒudiǎn fāshāo.)\n- 我肚子不舒服。 (Wǒ dùzi bù shūfu.)\n- 我一直咳嗽。 (Wǒ yìzhí késou.)\n\n✓ Correct — 可以用医保吗？ (Kěyǐ yòng yībǎo ma?) — \"Can I use my medical insurance?\". This is a chunk for Payment & Insurance: used when handling payment, insurance, or receipts related to medical visits.\nSimilar chunks:\n- 麻烦开个发票。 (Máfan kāi ge fāpiào.)\n- 这个需要自费吗？ (Zhège xūyào zìfèi ma?)\n\n✗ 我有点发烧。 (Wǒ yǒudiǎn fāshāo.) — \"I have a bit of a fever\". This belongs to Describing Symptoms — used to describe symptoms or how one is feeling to a doctor or pharmacist, not this context.\nSimilar chunks:\n- 我肚子不舒服。 (Wǒ dùzi bù shūfu.)\n- 我一直咳嗽。 (Wǒ yìzhí késou.)\n- 我从昨天开始就这样了。 (Wǒ cóng zuótiān kāishǐ jiù zhèyàng le.)"
+    },
+    {
+      "id": 10,
+      "ka": "everyday-practical",
+      "kaName": "Everyday Practical",
+      "question": "You need to sort out payment or insurance at the clinic or pharmacy. Which chunk fits best?",
+      "options": {
+        "A": "你对什么过敏吗？ (Nǐ duì shénme guòmǐn ma?)",
+        "B": "饭前还是饭后吃？ (Fàn qián háishi fàn hòu chī?)",
+        "C": "麻烦开个发票。 (Máfan kāi ge fāpiào.)",
+        "D": "还需要复诊吗？ (Hái xūyào fùzhěn ma?)"
+      },
+      "correct": "C",
+      "explanation": "✗ 你对什么过敏吗？ (Nǐ duì shénme guòmǐn ma?) — \"Are you allergic to anything?\". This belongs to Doctor's Questions & Instructions — used by a doctor asking about symptoms or giving medical instructions, not this context.\nSimilar chunks:\n- 多喝水，好好休息。 (Duō hē shuǐ, hǎohǎo xiūxi.)\n- 你哪里不舒服？ (Nǐ nǎlǐ bù shūfu?)\n- 先量一下体温。 (Xiān liáng yíxià tǐwēn.)\n\n✗ 饭前还是饭后吃？ (Fàn qián háishi fàn hòu chī?) — \"Before or after meals?\". This belongs to At the Pharmacy — used when asking a pharmacist for medicine or how to take it, not this context.\nSimilar chunks:\n- 有没有治感冒的药？ (Yǒu méiyǒu zhì gǎnmào de yào?)\n- 这个药怎么吃？ (Zhège yào zěnme chī?)\n- 一天吃几次？ (Yì tiān chī jǐ cì?)\n\n✓ Correct — 麻烦开个发票。 (Máfan kāi ge fāpiào.) — \"Could you issue a receipt, please?\". This is a chunk for Payment & Insurance: used when handling payment, insurance, or receipts related to medical visits.\nSimilar chunks:\n- 可以用医保吗？ (Kěyǐ yòng yībǎo ma?)\n- 这个需要自费吗？ (Zhège xūyào zìfèi ma?)\n\n✗ 还需要复诊吗？ (Hái xūyào fùzhěn ma?) — \"Do I need a follow-up visit?\". This belongs to Follow-up & Recovery — used when discussing recovery progress or arranging a follow-up visit, not this context.\nSimilar chunks:\n- 我感觉好多了。 (Wǒ gǎnjué hǎo duō le.)\n- 药吃完了要不要再来拿？ (Yào chī wán le yào bú yào zài lái ná?)"
+    },
+    {
+      "id": 11,
+      "ka": "everyday-practical",
+      "kaName": "Everyday Practical",
+      "question": "You're discussing recovery, follow-up visits, or how you're feeling after treatment. Which chunk fits best?",
+      "options": {
+        "A": "先量一下体温。 (Xiān liáng yíxià tǐwēn.)",
+        "B": "我感觉好多了。 (Wǒ gǎnjué hǎo duō le.)",
+        "C": "麻烦开个发票。 (Máfan kāi ge fāpiào.)",
+        "D": "这个需要自费吗？ (Zhège xūyào zìfèi ma?)"
+      },
+      "correct": "B",
+      "explanation": "✗ 先量一下体温。 (Xiān liáng yíxià tǐwēn.) — \"Let's take your temperature first\". This belongs to Doctor's Questions & Instructions — used by a doctor asking about symptoms or giving medical instructions, not this context.\nSimilar chunks:\n- 多喝水，好好休息。 (Duō hē shuǐ, hǎohǎo xiūxi.)\n- 你对什么过敏吗？ (Nǐ duì shénme guòmǐn ma?)\n- 你哪里不舒服？ (Nǐ nǎlǐ bù shūfu?)\n\n✓ Correct — 我感觉好多了。 (Wǒ gǎnjué hǎo duō le.) — \"I feel a lot better\". This is a chunk for Follow-up & Recovery: used when discussing recovery progress or arranging a follow-up visit.\nSimilar chunks:\n- 药吃完了要不要再来拿？ (Yào chī wán le yào bú yào zài lái ná?)\n- 还需要复诊吗？ (Hái xūyào fùzhěn ma?)\n\n✗ 麻烦开个发票。 (Máfan kāi ge fāpiào.) — \"Could you issue a receipt, please?\". This belongs to Payment & Insurance — used when handling payment, insurance, or receipts related to medical visits, not this context.\nSimilar chunks:\n- 这个需要自费吗？ (Zhège xūyào zìfèi ma?)\n- 可以用医保吗？ (Kěyǐ yòng yībǎo ma?)\n\n✗ 这个需要自费吗？ (Zhège xūyào zìfèi ma?) — \"Do I need to pay for this out of pocket?\". This belongs to Payment & Insurance — used when handling payment, insurance, or receipts related to medical visits, not this context.\nSimilar chunks:\n- 麻烦开个发票。 (Máfan kāi ge fāpiào.)\n- 可以用医保吗？ (Kěyǐ yòng yībǎo ma?)"
+    },
+    {
+      "id": 12,
+      "ka": "everyday-practical",
+      "kaName": "Everyday Practical",
+      "question": "You're discussing recovery, follow-up visits, or how you're feeling after treatment. Which chunk fits best?",
+      "options": {
+        "A": "我肚子不舒服。 (Wǒ dùzi bù shūfu.)",
+        "B": "药吃完了要不要再来拿？ (Yào chī wán le yào bú yào zài lái ná?)",
+        "C": "你对什么过敏吗？ (Nǐ duì shénme guòmǐn ma?)",
+        "D": "这个需要自费吗？ (Zhège xūyào zìfèi ma?)"
+      },
+      "correct": "B",
+      "explanation": "✗ 我肚子不舒服。 (Wǒ dùzi bù shūfu.) — \"My stomach feels uncomfortable\". This belongs to Describing Symptoms — used to describe symptoms or how one is feeling to a doctor or pharmacist, not this context.\nSimilar chunks:\n- 我有点发烧。 (Wǒ yǒudiǎn fāshāo.)\n- 我一直咳嗽。 (Wǒ yìzhí késou.)\n- 我从昨天开始就这样了。 (Wǒ cóng zuótiān kāishǐ jiù zhèyàng le.)\n\n✓ Correct — 药吃完了要不要再来拿？ (Yào chī wán le yào bú yào zài lái ná?) — \"Once the medicine runs out, should I come get more?\". This is a chunk for Follow-up & Recovery: used when discussing recovery progress or arranging a follow-up visit.\nSimilar chunks:\n- 还需要复诊吗？ (Hái xūyào fùzhěn ma?)\n- 我感觉好多了。 (Wǒ gǎnjué hǎo duō le.)\n\n✗ 你对什么过敏吗？ (Nǐ duì shénme guòmǐn ma?) — \"Are you allergic to anything?\". This belongs to Doctor's Questions & Instructions — used by a doctor asking about symptoms or giving medical instructions, not this context.\nSimilar chunks:\n- 多喝水，好好休息。 (Duō hē shuǐ, hǎohǎo xiūxi.)\n- 你哪里不舒服？ (Nǐ nǎlǐ bù shūfu?)\n- 先量一下体温。 (Xiān liáng yíxià tǐwēn.)\n\n✗ 这个需要自费吗？ (Zhège xūyào zìfèi ma?) — \"Do I need to pay for this out of pocket?\". This belongs to Payment & Insurance — used when handling payment, insurance, or receipts related to medical visits, not this context.\nSimilar chunks:\n- 可以用医保吗？ (Kěyǐ yòng yībǎo ma?)\n- 麻烦开个发票。 (Máfan kāi ge fāpiào.)"
+    }
+  ]
+}

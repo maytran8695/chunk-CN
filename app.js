@@ -20,11 +20,14 @@
     { id: "tang-qua-phep-lich-su", label: "Gift-Giving Etiquette", tier: "Social & Culture" },
     { id: "hoi-tham-gia-dinh-tan-gau", label: "Asking About Family & Everyday Chit-Chat", tier: "Social & Culture" },
     { id: "an-ui-dong-cam", label: "Comforting & Expressing Empathy", tier: "Social & Culture" },
+    { id: "xin-loi-phan-nan", label: "Apologizing & Making Complaints", tier: "Social & Culture" },
 
     { id: "mua-sam-tra-gia", label: "Shopping & Bargaining", tier: "Everyday Practical" },
     { id: "di-lai-hoi-duong", label: "Getting Around, Directions & Taxis", tier: "Everyday Practical" },
     { id: "goi-mon-an-uong", label: "Ordering Food & Dining Out", tier: "Everyday Practical" },
     { id: "ket-ban-hen-gap", label: "Making Friends & Making Plans", tier: "Everyday Practical" },
+    { id: "kham-benh-hieu-thuoc", label: "Seeing a Doctor & Pharmacy Visits", tier: "Everyday Practical" },
+    { id: "san-bay-khach-san", label: "Airport, Hotel & Travel Basics", tier: "Everyday Practical" },
 
     { id: "cau-gio-suy-nghi", label: "Buying Time to Think", tier: "Improvising When Stuck" },
     { id: "dien-dat-lai-bi-tu", label: "Paraphrasing When You're Stuck", tier: "Improvising When Stuck" },
